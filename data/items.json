@@ -1,5 +1,181 @@
 [
   {
+    "guid": "https://www.polygon.com/alan-ritchson-helldivers-movie-sony/",
+    "title": "Alan Ritchson Officially Replaces Jason Momoa in New Sci-Fi Action Movie",
+    "link": "https://www.polygon.com/alan-ritchson-helldivers-movie-sony/",
+    "creator": "Elijah Gonzalez",
+    "pubDate": "Sun, 29 Nov 2026 02:45:17 GMT",
+    "categories": [
+      "Movies"
+    ],
+    "description": "Reacher star Alan Ritchson is in talks to become the Helldivers movie's leading man, officially replacing Jason Momoa in the sci-fi action adaptation.",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/reacher-fans-wont-have-to-wait-long-for-his-next-adventure/\" target=\"_blank\"><em>Reacher</em></a> star Alan Ritchson has carved out a niche as Hollywood's most lovable big guy, starring in one of Prime Video's biggest streaming hits and unapologetic action fare like <em>The Ministry of Ungentlemanly Warfare</em>, <em>Motor City</em>, and <em>Runner</em>. </p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/wm_unit_66392_r.jpg",
+      "type": "image/jpeg",
+      "length": "2294"
+    },
+    "decision": "toss",
+    "reason": "Generic action movie casting news, not prestige or genuinely anticipated.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-11-29T02:57:41.643Z"
+  },
+  {
+    "guid": "https://www.polygon.com/fight-club-free-to-stream/",
+    "title": "David Fincher's Misunderstood Cult Classic Thriller Is Officially Free on Streaming",
+    "link": "https://www.polygon.com/fight-club-free-to-stream/",
+    "creator": "Brian VanHooker",
+    "pubDate": "Sun, 29 Nov 2026 02:00:17 GMT",
+    "categories": [
+      "What to Watch",
+      "Fight Club"
+    ],
+    "description": "Fight Club has only become more relevant in the 27 years since its release",
+    "contentEncoded": "<p>If you look at the box office numbers for 1999, <em>Star Wars: Episode I - The Phantom Menace</em> was the biggest movie of the year, followed by <em>The Sixth Sense</em>, <em>Austin Powers: The Spy Who Shagged Me</em>, and <em>Toy Story 2</em>. After that, the fifth-highest grossing movie of that year was <em>The Matrix</em>, which was known to be a revolutionary film pretty much the moment it was released.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/mcdficl_fe019.jpg",
+      "type": "image/jpeg",
+      "length": "504"
+    },
+    "decision": "toss",
+    "reason": "Streaming clickbait: 'free on streaming' article about older film.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-11-29T02:57:41.643Z"
+  },
+  {
+    "guid": "https://www.polygon.com/netflix-persona-tv-show-live-action/",
+    "title": "Netflix's Next Big Video Game Adaptation Officially Brings a 30-Year-Old Supernatural Series to Life",
+    "link": "https://www.polygon.com/netflix-persona-tv-show-live-action/",
+    "creator": "Michael McWhertor",
+    "pubDate": "Sun, 29 Nov 2026 01:33:17 GMT",
+    "categories": [
+      "News"
+    ],
+    "description": "Atlus' Persona RPG franchise is getting a live-action adaptation from Netflix and Stranger Things, Star Trek Picard, and VisionQuest producers.",
+    "contentEncoded": "<p>Netflix is developing a live-action <a href=\"http://polygon.com/tv\" target=\"_blank\">TV</a> series based on Atlus' Persona role-playing game franchise. The series is being developed by production company <a href=\"https://www.polygon.com/movies/556979/video-game-movies-tv-shows-story-kitchen-sonic-sega/\" target=\"_blank\">Story Kitchen</a>, which produces the <a href=\"https://www.polygon.com/2020/2/13/21136742/sonic-the-hedgehog-movie-review/\" target=\"_blank\">Sonic the Hedgehog film franchise</a> for Sega, and 21 Laps, the production company founded by Shawn Levy (<a href=\"https://www.polygon.com/review/24204724/deadpool-and-wolverine-review-mcu-x-men/\" target=\"_blank\"><em>Deadpool & Wolverine</em></a>, <a href=\"https://www.polygon.com/reviews/22611267/free-guy-review/\" target=\"_blank\"><em>Free Guy</em></a>), who produced <a href=\"https://www.polygon.com/stranger-things/\" target=\"_blank\"><em>Stranger Things</em></a>.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22289302/P5S_Action_US_0_9_screenshot.png",
+      "type": "image/jpeg",
+      "length": "2943782"
+    },
+    "decision": "keep",
+    "reason": "Video game-to-TV adaptation news about Persona RPG franchise.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-11-29T02:57:41.643Z"
+  },
+  {
+    "guid": "https://www.polygon.com/driving-rogue-steam-racing-game/",
+    "title": "Balatro Meets Burnout in Steam's Latest 'Overwhelmingly Positive' Sleeper Hit",
+    "link": "https://www.polygon.com/driving-rogue-steam-racing-game/",
+    "creator": "Jason Venter",
+    "pubDate": "Sun, 29 Nov 2026 01:00:17 GMT",
+    "categories": [
+      "FYI",
+      "Steam"
+    ],
+    "description": "Driving Rogue is a stunning new Steam roguelike driving game that's become one of the best-rated new Steam games.",
+    "contentEncoded": "<p>A lot of us have been busy playing <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> for a week and counting now, which has been quite the ride. But honestly, sometimes it all gets to be a bit much. However exciting that other game’s robberies, carjackings, scuba diving, and shopping excursions might be, sometimes a person just wants a few minutes of pure adrenaline.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/driving-rogue-1.jpg",
+      "type": "image/jpeg",
+      "length": "627"
+    },
+    "decision": "keep",
+    "reason": "New video game release with strong reviews and player interest.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-11-29T02:57:41.643Z"
+  },
+  {
+    "guid": "https://www.polygon.com/game-of-thrones-knight-of-seven-kingdoms-season-2-date-hbo/",
+    "title": "Game of Thrones Sets Official Return to HBO for 2027",
+    "link": "https://www.polygon.com/game-of-thrones-knight-of-seven-kingdoms-season-2-date-hbo/",
+    "creator": "Willa Rowe",
+    "pubDate": "Sun, 29 Nov 2026 00:21:17 GMT",
+    "categories": [
+      "News",
+      "A Knight Of The Seven Kingdoms"
+    ],
+    "description": "Game of Thrones prequel A Knight of the Seven will get a season 2 in the first half of 2027, HBO has confirmed.",
+    "contentEncoded": "<p>With the first season of <a href=\"https://www.polygon.com/a-knight-of-the-seven-kingdoms-game-of-thrones-darkness/\" target=\"_blank\"><em>A Knight of the Seven Kingdoms</em></a> and the third season of <a href=\"https://www.polygon.com/house-of-the-dragon-the-cannibal-grey-ghost/\" target=\"_blank\"><em>House of the Dragon</em></a> airing this year, Game of Thrones fans could potentially be left out in the cold in 2027. Sure, <a href=\"https://www.polygon.com/game-of-thrones-the-mad-king-play-announces-2027-london-production/\" target=\"_blank\"><em>The Mad King</em></a> stage play will have a production in London next year, but what about television audiences? Luckily, HBO has confirmed the state of Game of Thrones prequel <em>A Knight of the Seven Kingdoms</em>' future.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/peter-claffey_5.jpg",
+      "type": "image/jpeg",
+      "length": "1017"
+    },
+    "decision": "keep",
+    "reason": "Game of Thrones sequel season announcement with release date.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-11-29T02:57:41.643Z"
+  },
+  {
+    "guid": "https://www.polygon.com/lucy-loses-peanuts/",
+    "title": "51 years later, the Most Unhinged Lucy 'Peanuts' Quote Is a Forgotten Masterpiece",
+    "link": "https://www.polygon.com/lucy-loses-peanuts/",
+    "creator": "Thomas Hindmarch",
+    "pubDate": "Sun, 29 Nov 2026 00:00:17 GMT",
+    "categories": [
+      "Comics",
+      "Peanuts",
+      "comic strip"
+    ],
+    "description": "This Peanuts comic strip should be a meme. Maybe now it will be",
+    "contentEncoded": "<p><em>Peanuts</em> never had many actual villains (besides the <a href=\"https://www.polygon.com/kite-eating-tree-peanuts/\" target=\"_blank\">Kite-Eating Tree</a>), but Lucy Van Pelt was its most consistent antagonist. Whether it was by bullying her brother, harassing <a href=\"https://www.polygon.com/best-schroeder-bits-peanuts/\" target=\"_blank\">Schroeder</a>, or delivering yet another top-rope slam to Charlie Brown's sense of self-worth, Lucy is in <em>Peanuts</em> to be mean. While she does get the occasional <a href=\"https://www.polygon.com/lucy-peanuts-best-line/\" target=\"_blank\">moment of sympathy</a> and she takes a couple of fat L’s along the way, Lucy being terrible is one of the comedic engines that powers the comic.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/lucy-peanuts.jpeg",
+      "type": "image/jpeg",
+      "length": "169"
+    },
+    "decision": "toss",
+    "reason": "Nostalgia retrospective about comic strip from 51 years ago.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-11-29T02:57:41.643Z"
+  },
+  {
+    "guid": "https://www.polygon.com/werecleaner-steam-free-stealth-game/",
+    "title": "Steam's 20th Best-Rated Game Ever Is a Free Stealth Sim You've Never Played",
+    "link": "https://www.polygon.com/werecleaner-steam-free-stealth-game/",
+    "creator": "Ford James",
+    "pubDate": "Sat, 28 Nov 2026 23:00:17 GMT",
+    "categories": [
+      "What to Play",
+      "Steam",
+      "Steam"
+    ],
+    "description": "The WereCleaner is the 20th highest rated game on Steam, but chances are you haven't played it. Oh, and it's also free.",
+    "contentEncoded": "<p>There are more than 12,000 free games on <a href=\"https://www.polygon.com/tag/steam/\" target=\"_blank\">Steam</a>. Some of them are incredibly popular — <a href=\"https://www.polygon.com/game/apex-legends/40486/\" target=\"_blank\"><em>Apex Legends</em></a>, <a href=\"https://www.polygon.com/game/dota-2/2243/\" target=\"_blank\"><em>Dota 2</em></a>, and <a href=\"https://www.polygon.com/game/marvel-rivals/443869/\" target=\"_blank\"><em>Marvel Rivals</em></a>, to name a few — and for good reason. However, Steam is also often flooded with thousands of free games that aren't worth the time of day. Then there's a third category, which is where <em>The WereCleaner </em>fits: phenomenal free games that, for one reason or another, didn't get the attention they deserved on launch.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/the-werecleaner-rec.jpg",
+      "type": "image/jpeg",
+      "length": "125"
+    },
+    "decision": "keep",
+    "reason": "New video game recommendation for highly-rated free Steam title.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-11-29T02:57:41.643Z"
+  },
+  {
+    "guid": "https://www.polygon.com/fortnite-out-of-time-event-teaser-captain-x-reveal/",
+    "title": "Fortnite Officially Teases Its Biggest Live Event Yet with Surprise Guest",
+    "link": "https://www.polygon.com/fortnite-out-of-time-event-teaser-captain-x-reveal/",
+    "creator": "Ashely Claudino",
+    "pubDate": "Sat, 28 Nov 2026 22:15:38 GMT",
+    "categories": [
+      "Gaming",
+      "Fortnite"
+    ],
+    "description": "Epic Games will reveal the identity of Captain X before he performs a one-of-a-kind live show during Fortnite's Out of Time event.",
+    "contentEncoded": "<p>The end of a chapter is arguably the biggest day of the year for <a href=\"https://www.polygon.com/fortnite/\" target=\"_blank\"><em>Fortnite</em></a> players. It not only means the current season and <a href=\"https://www.polygon.com/fortnite-chapter-7-mini-season-pirate-battle-pass-skins-outfits/\" target=\"_blank\">Battle Pass</a> will be renewed, but it also resets Battle Royale as <em>Fortnite</em> enters a new stage of its story. The island is replaced, and players get to see the map that they'll play on for the entirety of the year.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/fortnite-override-1.jpg",
+      "type": "image/jpeg",
+      "length": "452"
+    },
+    "decision": "keep",
+    "reason": "Fortnite game event announcement with live performance news.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-11-29T02:57:41.643Z"
+  },
+  {
     "guid": "https://www.polygon.com/fortnite-pirate-shop-token-odd-boost-out-of-time-event/",
     "title": "Fortnite Pirate Shop Token Gets Highest Odds Yet Ahead of End of Chapter Live Event",
     "link": "https://www.polygon.com/fortnite-pirate-shop-token-odd-boost-out-of-time-event/",
