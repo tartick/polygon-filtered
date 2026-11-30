@@ -1,5 +1,181 @@
 [
   {
+    "guid": "https://www.polygon.com/simon-pegg-defends-ring-of-power/",
+    "title": "Simon Pegg Speaks Up for Rings of Power as Fans Split Over the Fantasy Series",
+    "link": "https://www.polygon.com/simon-pegg-defends-ring-of-power/",
+    "creator": "Aimee Hart",
+    "pubDate": "Mon, 30 Nov 2026 12:04:24 GMT",
+    "categories": [
+      "News",
+      "The Lord of the Rings: The Rings of Power"
+    ],
+    "description": "Balrog actor for 'Rings of Power' addresses fan controversy over the creative differences of Amazon's fantasy series.",
+    "contentEncoded": "<p><a id=\"pwos-end-7489\" target=\"_blank\"></a>The vast world of <a href=\"https://www.polygon.com/lord-of-the-rings/\" target=\"_blank\">The Lord of the Rings</a> and Middle-earth, created by J.R.R. Tolkien, <span>returned to screens amid great excitement in 2026</span>, with season 3 of <em><span><a href=\"https://www.polygon.com/lotr-rings-of-power/\" target=\"_blank\">The Lord of the Rings: The Rings of Power</a></span></em>from showrunners J. D. Payne and Patrick McKay. In episode 7, Sauron (Charlie Vickers) turns to a <span>familiar, ominous figure</span>for help: the Balrog, voiced by Simon Pegg.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/sauron-balrog.jpg",
+      "type": "image/jpeg",
+      "length": "152"
+    },
+    "decision": "toss",
+    "reason": "Big-franchise churn: Lord of the Rings fan controversy and defensiveness.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-11-30T12:11:04.684Z"
+  },
+  {
+    "guid": "https://www.polygon.com/severance-season-2-best-tv-seasons/",
+    "title": "Apple’s Sci-Fi Thriller Masterpiece Has One of the Best Follow-up Seasons of TV Ever",
+    "link": "https://www.polygon.com/severance-season-2-best-tv-seasons/",
+    "creator": "Aimee Hart",
+    "pubDate": "Mon, 30 Nov 2026 11:00:17 GMT",
+    "categories": [
+      "What to Watch",
+      "Severance",
+      "Sci-Fi"
+    ],
+    "description": "Dan Erickson's 2022 sci-fi thriller gave us one of the best seasons in TV history. Then he did it again in 2025.",
+    "contentEncoded": "<p>Before 2022, <a href=\"https://www.polygon.com/23010270/severance-season-finale-explained-questions-creator/\" target=\"_blank\">Dan Erickson</a>'s only real success as a television writer was a two-year stint on Lip Sync Battle Preshow. Then he brought the streaming service Apple TV into the limelight in the most startling way possible: with a nine-episode sci-fi thriller in which a “work-first” attitude is taken to a shocking extreme.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/03/Severance_Photo_021014.jpg",
+      "type": "image/jpeg",
+      "length": "1381729"
+    },
+    "decision": "keep",
+    "reason": "Prestige TV series with genuine substance and acclaim.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-11-30T12:11:04.684Z"
+  },
+  {
+    "guid": "https://www.polygon.com/fortnite-event-captain-x-teaser-toronto-drake/",
+    "title": "Fortnite Event Teaser Might Officially Give Away Captain X's True Identity",
+    "link": "https://www.polygon.com/fortnite-event-captain-x-teaser-toronto-drake/",
+    "creator": "Ashely Claudino",
+    "pubDate": "Mon, 30 Nov 2026 10:26:41 GMT",
+    "categories": [
+      "News",
+      "Fortnite"
+    ],
+    "description": "Epic Games put a billboard in Toronto to promote the upcoming Fortnite live event, but it may have just unveiled Captain X's true self.",
+    "contentEncoded": "<p>The build-up to Dec. 5 has been unlike anything the <a href=\"https://www.polygon.com/fortnite/\" target=\"_blank\"><em>Fortnite</em></a> community has seen. Fans all over the world have been eagerly awaiting this day, not only because it marks the start of a new chapter in <em>Fortnite</em> or because Pirate Shop Access token odds will be at an all-time high, but also because the identity of Captain X, the mysterious antagonist in Fortnite Treasure Hunters, will finally be revealed with a spectacular end-of-season live event.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/captain-x-fortnite-teaser.jpg",
+      "type": "image/jpeg",
+      "length": "190"
+    },
+    "decision": "keep",
+    "reason": "Fortnite game news and live event announcement.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-11-30T12:11:04.684Z"
+  },
+  {
+    "guid": "https://www.polygon.com/true-grit-1969-free-on-streaming/",
+    "title": "57 Years Later, One of John Wayne’s Greatest Westerns Is Streaming for Free",
+    "link": "https://www.polygon.com/true-grit-1969-free-on-streaming/",
+    "creator": "Brian VanHooker",
+    "pubDate": "Mon, 30 Nov 2026 09:00:18 GMT",
+    "categories": [
+      "What to Watch",
+      "True Grit"
+    ],
+    "description": "The 1969 John Wayne Western True Grit is free to stream on Pluto TV. Check out the Oscar-winning film with one of cinema’s best heroes",
+    "contentEncoded": "<p>At least since I was a teenager, I’ve loved old movies and old Hollywood actors. It started with comedies — particularly <span>Marx Brothers films</span> — but eventually extended to dramas as well. I was drawn to <a href=\"https://www.polygon.com/movies/\" target=\"_blank\">movies</a> starring guys like Jimmy Stewart, Humphrey Bogart, and <a href=\"https://www.polygon.com/12-angry-men-free-youtube/\" target=\"_blank\">Henry Fonda</a>, but for a long time there was one old Hollywood star I just had no interest in: John Wayne.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/true-grit.jpg",
+      "type": "image/jpeg",
+      "length": "64"
+    },
+    "decision": "toss",
+    "reason": "Rule: streaming clickbait headline",
+    "decidedBy": "rule",
+    "firstSeen": "2026-11-30T12:11:04.684Z"
+  },
+  {
+    "guid": "https://www.polygon.com/mortal-kombat-fight4-raiden-charity-auction/",
+    "title": "Mortal Kombat Creators Join Forces to Save a Real 6-Year-Old Boy Named Raiden",
+    "link": "https://www.polygon.com/mortal-kombat-fight4-raiden-charity-auction/",
+    "creator": "Tomas Franzese",
+    "pubDate": "Mon, 30 Nov 2026 07:11:09 GMT",
+    "categories": [
+      "Gaming",
+      "Mortal Kombat"
+    ],
+    "description": "The Raiden Science Foundation's Mortal Kombat-themed auction and fundraiser aims to raise at least $500,000 by the end of the year",
+    "contentEncoded": "<p>Ed Boon and John Tobias, co-creators of the Mortal Kombat franchise, are putting their support behind the <a href=\"https://fight4raiden.org\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Fight4Raiden charity auction</a>. The Raiden Science Foundation is holding the auction to raise money for gene therapy research.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/raiden-with-mk.png",
+      "type": "image/jpeg",
+      "length": "2378"
+    },
+    "decision": "keep",
+    "reason": "Mortal Kombat game-related news with charitable angle.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-11-30T12:11:04.684Z"
+  },
+  {
+    "guid": "https://www.polygon.com/sekiro-no-defeat-anime-movie-2027-release-series/",
+    "title": "Crunchyroll's Confirms Its Samurai-Action Anime Will Get an Official Format Change for Global Release",
+    "link": "https://www.polygon.com/sekiro-no-defeat-anime-movie-2027-release-series/",
+    "creator": "Michael McWhertor",
+    "pubDate": "Mon, 30 Nov 2026 04:08:17 GMT",
+    "categories": [
+      "Animation"
+    ],
+    "description": "Sekiro: No Defeat has a new confirmed streaming date on Crunchyroll, where it will be released as an 8-episode anime — not a movie.",
+    "contentEncoded": "<p>The <a href=\"http://polygon.com/anime\" target=\"_blank\">anime</a> adaptation of FromSoftware's <a href=\"https://www.polygon.com/game/sekiro-shadows-die-twice/40383/\" target=\"_blank\"><em>Sekiro: Shadows Die Twice</em></a> finally has a streaming release date. Crunchyroll <a href=\"https://www.crunchyroll.com/news/latest/2026/9/24/sekiro-no-defeat-anime-series-january-2027-premiere\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">announced</a> in September that <a href=\"https://www.polygon.com/sekiro-anime-trailer-studio-ghibli-influence/\" target=\"_blank\"><em>Sekiro: No Defeat</em></a> will begin streaming on the anime platform in January 2027, but it will arrive on streaming in a substantially different form: as an eight-episode series, not a film.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/15977804/cover.jpg",
+      "type": "image/jpeg",
+      "length": "2474319"
+    },
+    "decision": "toss",
+    "reason": "Anime news; Sekiro is a game but this is anime adaptation focus.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-11-30T12:11:04.684Z"
+  },
+  {
+    "guid": "https://www.polygon.com/marvel-eternals-kit-harrington-black-knight-blade-mcu/",
+    "title": "Game of Thrones Star Officially Confirms His Marvel Character's Fate in the MCU",
+    "link": "https://www.polygon.com/marvel-eternals-kit-harrington-black-knight-blade-mcu/",
+    "creator": "Michael McWhertor",
+    "pubDate": "Mon, 30 Nov 2026 03:38:17 GMT",
+    "categories": [
+      "No social"
+    ],
+    "description": "Kit Harington's Black Knight isn't returning to the MCU any time soon, the actor says, shooting down rumors of a Midnight Sons Marvel movie.",
+    "contentEncoded": "<p>Of the many <a href=\"https://www.polygon.com/24065485/mcu-post-credits-teases-sequels-rumors/\" target=\"_blank\">post-credits scene teases in the Marvel Cinematic Universe</a>, one movie may have the lowest hit rate when it comes to fulfilling its promises: 2021's <a href=\"https://www.polygon.com/reviews/22741019/eternals-review-marvel/\" target=\"_blank\"><em>Eternals</em></a>. The end of that movie set up some major expansions to the MCU, including the reveal of Harry Styles as Thanos' brother Eros and the <a href=\"https://www.polygon.com/22765964/eternals-post-credit-voice-mahershala-ali-blade/\" target=\"_blank\">briefest tease</a> of Mahershala Ali's Blade and Kit Harington's Black Knight. There was also the giant marble Celestial in the Indian Ocean, but that was nominally addressed in last year's <a href=\"https://www.polygon.com/review/522443/captain-america-brave-new-world-review-harrison-ford/\" target=\"_blank\"><em>Captain America: Brave New World</em></a>.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22948606/MES7050_comp_v151.1034_R2_COMP.jpg",
+      "type": "image/jpeg",
+      "length": "938456"
+    },
+    "decision": "toss",
+    "reason": "Big-franchise churn: MCU casting gossip and character fate rumors.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-11-30T12:11:04.684Z"
+  },
+  {
+    "guid": "https://www.polygon.com/david-fincher-seven-free-to-stream/",
+    "title": "31 Years Later, Brad Pitt’s Greatest Crime Thriller Is Free to Stream",
+    "link": "https://www.polygon.com/david-fincher-seven-free-to-stream/",
+    "creator": "Brian VanHooker",
+    "pubDate": "Mon, 30 Nov 2026 03:00:27 GMT",
+    "categories": [
+      "What to Watch",
+      "Se7en",
+      "Thriller"
+    ],
+    "description": "David Fincher's noir detective thriller Seven is free to stream on Pluto TV, starring Brad Pitt and Morgan Freeman",
+    "contentEncoded": "<p>From Liam Neeson’s threatening phone call scene in <em>Taken</em> where he talks about his “particular set of skills,” to Jack Nicholson’s “You can’t handle the truth” in <em>A Few Good Men</em>, there are some <a href=\"https://www.polygon.com/movies/\" target=\"_blank\">movies</a> that just get remembered for one outstanding scene. In both of those cases, the rest of the movie is <span>incredibly good, too; there’s</span> just a particularly memorable bit of magic about those moments that outshines everything else.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/msdseve_ec005.jpg",
+      "type": "image/jpeg",
+      "length": "3325"
+    },
+    "decision": "toss",
+    "reason": "Streaming clickbait: older film now free to watch on platform.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-11-30T12:11:04.684Z"
+  },
+  {
     "guid": "https://www.polygon.com/bart-simpson-best-quote-the-simpsons/",
     "title": "37 Years Later, Bart Simpson’s Best Quote is Still an Undeniable Fan Favorite",
     "link": "https://www.polygon.com/bart-simpson-best-quote-the-simpsons/",
@@ -16703,251 +16879,5 @@
     "reason": "Video game news: PS5 releases including GTA 6.",
     "decidedBy": "claude",
     "firstSeen": "2026-10-31T13:49:22.505Z"
-  },
-  {
-    "guid": "https://www.polygon.com/sofia-coppola-the-little-mermaid-story/",
-    "title": "12 Years Later, Sofia Coppola's Unmade Epic Fantasy Still Lives Rent Free in My Head",
-    "link": "https://www.polygon.com/sofia-coppola-the-little-mermaid-story/",
-    "creator": "Maria Loreto",
-    "pubDate": "Sat, 31 Oct 2026 12:00:17 GMT",
-    "categories": [
-      "Opinion",
-      "Movies",
-      "The Little Mermaid",
-      "The Little Mermaid"
-    ],
-    "description": "Sofia Coppola, it’s not too late to make your dark take on The Little Mermaid",
-    "contentEncoded": "<p>The year was 2014. The live-action Disney remake craze had already begun thanks to the success of Tim Burton's <em>Alice in Wonderland</em>, but it hadn’t reached its box office peak. Meanwhile, on the other side of Hollywood, Sofia Coppola was attached to a movie bursting at the seams with possibilities: a live-action <em>The Little Mermaid, </em>not based on the 1998 Disney animated classic, but on the original Hans Christian Andersen fairy tale, where (spoiler alert) the brokenhearted mermaid dies by flinging herself into the ocean and dissolving into sea foam. I can picture Coppola’s compositions clearly in my mind: the mermaid (Elle Fanning) shot in pastel colors, thoughtfully looking out at the horizon. A song by The Strokes or Phoenix plays in the background.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/sofia-coppola.jpg",
-      "type": "image/jpeg",
-      "length": "9420"
-    },
-    "decision": "toss",
-    "reason": "Nostalgia retrospective about unmade project, not substantive.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-10-31T13:49:22.505Z"
-  },
-  {
-    "guid": "https://www.polygon.com/werewolves-within-free/",
-    "title": "5 Years Later, a Dropout Star's Breakout Thriller Is Officially Free on Streaming",
-    "link": "https://www.polygon.com/werewolves-within-free/",
-    "creator": "Thomas Hindmarch",
-    "pubDate": "Sat, 31 Oct 2026 12:00:17 GMT",
-    "categories": [
-      "What to Watch",
-      "Werewolves Within",
-      "Movies",
-      "Horror"
-    ],
-    "description": "Can Josh Ruben make a funny movie about a murderous lycanthrope? No Problem",
-    "contentEncoded": "<p>It's possible that you might associate the name Josh Ruben with the streaming service Dropout, or with one of Dropout's viral videos. For the last few years, Ruben has been one of the more reliable improv performers on shows like <em>Make Some Noise</em> and <em>Game Changer</em>, with a gift for celebrity impersonations and coming up with strange characters on the fly.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/werewolves-withing.jpg",
-      "type": "image/jpeg",
-      "length": "3131"
-    },
-    "decision": "keep",
-    "reason": "Horror movie is free on streaming; horror content kept.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-10-31T13:49:22.505Z"
-  },
-  {
-    "guid": "https://www.polygon.com/logan-paul-pokemon-tcg-pikachu-illustrator-money-spent-youtube/",
-    "title": "Logan Paul Just Proved His 'Pokémon' Haters Wrong",
-    "link": "https://www.polygon.com/logan-paul-pokemon-tcg-pikachu-illustrator-money-spent-youtube/",
-    "creator": "Patricia Hernandez",
-    "pubDate": "Sat, 31 Oct 2026 11:38:17 GMT",
-    "categories": [
-      "Tabletop Games"
-    ],
-    "description": "The YouTube personality and his ongoing Pokémon money-making schemes is still flawed, but Logan Paul's actually into the trading card game.",
-    "contentEncoded": "<p>YouTuber <a href=\"https://www.polygon.com/logan-paul-pokemon-youtube-livestream-corocoro-sticker-sheet-grade-worth/\" target=\"_blank\">Logan Paul</a> has been accused of a lot of things: ruining the <a href=\"http://polygon.com/pokemon\" target=\"_blank\">Pokémon</a> trading card hobby, clickbait, greed, thoughtlessness. Maybe some of these condemnations are true. A recent revelation by the blonde provocateur has started to convince me that he may not, in fact, <a href=\"https://www.polygon.com/logan-paul-pokemon-gengar-tcg-prices-chatgpt-ai-accusation/\" target=\"_blank\">be a larper</a>. Actually, I'm starting to believe the boisterous influencer might legitimately <em>like </em>Pokémon.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/pokemonpaul.JPG",
-      "type": "image/jpeg",
-      "length": "83"
-    },
-    "decision": "toss",
-    "reason": "Pokémon TCG retail/personality story, not substantive news.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-10-31T13:49:22.505Z"
-  },
-  {
-    "guid": "https://www.polygon.com/bully-20-years-later-sequel-retrospective/",
-    "title": "20 Years Later, Rockstar’s Best Game Still Doesn’t Have the Sequel It Deserved",
-    "link": "https://www.polygon.com/bully-20-years-later-sequel-retrospective/",
-    "creator": "Ford James",
-    "pubDate": "Sat, 31 Oct 2026 11:00:19 GMT",
-    "categories": [
-      "Opinion",
-      "Grand Theft Auto",
-      "Bully"
-    ],
-    "description": "Bully, or Canis Canem Edit, was one of Rockstar's most innovative and unique games, and it's about time we got a sequel.",
-    "contentEncoded": "<p>These days, Rockstar Games is one of the most famous developers in the world. That’s primarily thanks to their magnum opus, the <a href=\"https://www.polygon.com/game/grand-theft-auto/8724/\" target=\"_blank\">Grand Theft Auto</a> series, but also the <a href=\"https://www.polygon.com/red-dead-redemption/\" target=\"_blank\">Red Dead Redemption</a> games, and to a lesser extent, <em><a href=\"https://www.polygon.com/game/l-a-noire/1301/\" target=\"_blank\">L.A. Noire</a></em>and the <a href=\"https://www.polygon.com/game/max-payne/5974/\" target=\"_blank\">Max Payne</a> series. In just a few short weeks, <em><a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\">Grand Theft Auto 6</a></em>will finally be here, a game that has felt like a distant dream for so long, after delays and a slow trickle of new information. But 20 years ago, Rockstar released one of its most unique games that has hints of the classic GTA formula, and it's a crying shame that there is still no sign of a sequel.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/bully-retrospective-1.jpg",
-      "type": "image/jpeg",
-      "length": "190605"
-    },
-    "decision": "toss",
-    "reason": "Nostalgia retrospective; not a new sequel announcement.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-10-31T13:49:22.505Z"
-  },
-  {
-    "guid": "https://www.polygon.com/messiah-of-evil/",
-    "title": "Star Wars' Secret Writers Quietly Made the Strangest, Scariest Zombie Movies of All Time",
-    "link": "https://www.polygon.com/messiah-of-evil/",
-    "creator": "Matt Patches",
-    "pubDate": "Sat, 31 Oct 2026 10:01:20 GMT",
-    "categories": [
-      "Horror",
-      "Horror"
-    ],
-    "description": "Messiah of Evil might be the ultimate Halloween horror movie",
-    "contentEncoded": "<p>Besides the occasional <a href=\"https://www.reddit.com/r/LucidDreaming/comments/13txkc/why_does_everyone_see_the_same_black_shadowy/\" target=\"_blank\">shadow person</a> who creeps into my room once a fortnight, nothing paralyzes me quite like deciding what to watch on Oct. 31. In my mind, Halloween is a horror movie marathon month where veering in and out of subgenres and quality metrics is highly encouraged. So how do you close it out on actual Halloween?</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/heroimage_messiahofevil.jpg",
-      "type": "image/jpeg",
-      "length": "190"
-    },
-    "decision": "keep",
-    "reason": "Horror movie recommendation/analysis; horror content kept.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-10-31T13:49:22.505Z"
-  },
-  {
-    "guid": "https://www.polygon.com/best-peanuts-quote-ever-charlie-brown-charles-schulz/",
-    "title": "60 Years Later, the Best 'Peanuts' Quote of All Time Still Doesn't Get the Credit it Deserves",
-    "link": "https://www.polygon.com/best-peanuts-quote-ever-charlie-brown-charles-schulz/",
-    "creator": "Corey Plante",
-    "pubDate": "Sat, 31 Oct 2026 08:04:17 GMT",
-    "categories": [
-      "Opinion",
-      "comic strip"
-    ],
-    "description": "In addition to being sweet and funny, Charles Schulz's Peanuts comic strip could be profound at time. The best example comes from 1966.",
-    "contentEncoded": "<p>One of the best examples comes from a Feb. 3, 1966, <a href=\"https://www.polygon.com/comics/\" target=\"_blank\">comic strip</a> in which Lucy mocks him for volunteering for a school spelling bee. Charlie Brown’s response contains some of the best advice Schulz ever put on the page. Sixty years later, it’s still something we can all stand to remember.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/peppermint-patty-charlie-brown-a-charlie-brown-valentine.jpg",
-      "type": "image/jpeg",
-      "length": "179"
-    },
-    "decision": "toss",
-    "reason": "Nostalgia retrospective about old comic strip quote.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-10-31T13:49:22.505Z"
-  },
-  {
-    "guid": "https://www.polygon.com/new-xbox-games-november-2026/",
-    "title": "5 Must-Play New Xbox Games Coming in November, Including GTA 6",
-    "link": "https://www.polygon.com/new-xbox-games-november-2026/",
-    "creator": "Giovanni Colantonio",
-    "pubDate": "Sat, 31 Oct 2026 04:00:18 GMT",
-    "categories": [
-      "What to Play",
-      "Xbox Series X"
-    ],
-    "description": "Xbox Series X is getting a lot of hidden gems in November, alongside Grand Theft Auto 6.",
-    "contentEncoded": "<p>If you only took a quick glance at November’s release date calendar, you might walk away with the idea that Xbox players are only getting one game this month: <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a>. While that’s certainly the only <em>big </em>game coming to Series X, the first few weeks of November are <a href=\"https://www.polygon.com/november-2026-game-releases/\" target=\"_blank\">deceptively crowded</a>. A stack of indie hidden gems and nostalgic remasters are here to make sure you have something to play while you wait for your return to Vice City.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/grassrivers_06.jpg",
-      "type": "image/jpeg",
-      "length": "881"
-    },
-    "decision": "keep",
-    "reason": "Video game announcements and recommendations for upcoming releases.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-10-31T07:27:22.579Z"
-  },
-  {
-    "guid": "https://www.polygon.com/spider-man-brand-new-day-rerelease-extended-new-footage-cameos/",
-    "title": "Sony's Bringing Back Spider-Man $2.5 Billion Hit With New Footage",
-    "link": "https://www.polygon.com/spider-man-brand-new-day-rerelease-extended-new-footage-cameos/",
-    "creator": "Michael McWhertor",
-    "pubDate": "Sat, 31 Oct 2026 03:09:18 GMT",
-    "categories": [
-      "Marvel",
-      "Spider-Man: Brand New Day",
-      "Spider-Man"
-    ],
-    "description": "Spider-Man: Brand New Day isn't done dominating movie theaters, with Sony planning an extended rerelease of 2026's Spider-Man cinematic feat.",
-    "contentEncoded": "<p>As Marvel Studios' release of <a href=\"https://www.polygon.com/avengers-endgame-encore-extra-footage-runtime-doomsday/\" target=\"_blank\"><em>Avengers Endgame: Encore</em></a> proves, blockbuster movies can still <a href=\"https://www.polygon.com/avengers-endgame-encore-box-office/\" target=\"_blank\">dominate the box office</a>, even after a multibillion dollar run. Sony is reportedly planning a rerelease of <a href=\"https://www.polygon.com/spider-man-brand-new-day/\" target=\"_blank\"><em>Spider-Man: Brand New Day</em></a> to bring web-head-heads back to movie theaters — and like <a href=\"https://www.polygon.com/avengers-endgame-encore-leaks-doomsday-spoilers/\" target=\"_blank\"><em>Endgame: Encore</em></a>, the studio is adding new footage of <a href=\"https://www.polygon.com/tag/spider-man/\" target=\"_blank\">Spider-Man</a>'s latest flick as an incentive.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/mcdspma_co009.jpg",
-      "type": "image/jpeg",
-      "length": "477134"
-    },
-    "decision": "toss",
-    "reason": "Big-franchise churn: Spider-Man casting/sequel gossip and rerelease hype.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-10-31T07:27:22.579Z"
-  },
-  {
-    "guid": "https://www.polygon.com/classic-games-bad-graphics-good-gameplay/",
-    "title": "15 Classic Games That Prove Gameplay Is More Important Than Graphics",
-    "link": "https://www.polygon.com/classic-games-bad-graphics-good-gameplay/",
-    "creator": "Jason Venter",
-    "pubDate": "Sat, 31 Oct 2026 02:36:37 GMT",
-    "categories": [
-      "Polygon Lists"
-    ],
-    "description": "Great visuals never hurt, but these 15 classic games prove that gameplay is the more important factor for timelessness.",
-    "contentEncoded": "<p>There’s no getting around it: graphics matter a great deal for video games. For many years, visual fidelity alone was one of the best reasons to invest in new consoles and better gaming PCs. There have always been games that didn’t compete for a position at the head of the pack, though. Their developers recognized the importance of compelling gameplay loops, fiendish difficulty, multiplayer appeal, and innovation long before such priorities reliably drew crowds.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25068419/wind_waker_hd_sailing.jpg",
-      "type": "image/jpeg",
-      "length": "283739"
-    },
-    "decision": "keep",
-    "reason": "Game analysis and feature about gameplay fundamentals across classic titles.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-10-31T07:27:22.579Z"
-  },
-  {
-    "guid": "https://www.polygon.com/top-10-pokemon-cards-most-likely-to-be-fake-how-to-tell/",
-    "title": "Top 10 Pokémon Cards Most Likely to Be Fake",
-    "link": "https://www.polygon.com/top-10-pokemon-cards-most-likely-to-be-fake-how-to-tell/",
-    "creator": "Patricia Hernandez",
-    "pubDate": "Sat, 31 Oct 2026 02:22:17 GMT",
-    "categories": [
-      "News"
-    ],
-    "description": "Counterfeit Pokémon cards is a big business, but some TCG cards are more suspicious than others. Here's how to tell fakes from legit Pokémon cards.",
-    "contentEncoded": "<p>The more <a href=\"https://www.polygon.com/pokemon-card-game-show-feel-good-gaming-tcg-etb-resale-ban/\" target=\"_blank\">Pokémon trading cards pop off</a>, the more potential players and collectors have to worry about one thing: counterfeit cards. Sometimes, a fake card will be obvious. As <a href=\"https://www.polygon.com/who-is-jolina-gisele-biggest-most-expensive-pokemon-card-collection-value/\" target=\"_blank\">more money pours into the hobby</a>, however, there's more incentive than ever to pull a fast one on people. Fakes are getting harder to tell from authentic ones, but it helps to know what <a href=\"http://polygon.com/pokemon\" target=\"_blank\">Pokémon</a> cards are the most likely targets — and what you should look out for in general while inspecting singles.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/polygon-gradiant-3.jpg",
-      "type": "image/jpeg",
-      "length": "195"
-    },
-    "decision": "toss",
-    "reason": "Pokémon TCG retail/counterfeit story, not video game related.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-10-31T07:27:22.579Z"
-  },
-  {
-    "guid": "https://www.polygon.com/mike-flanagan-series-ranked/",
-    "title": "Every Mike Flanagan TV Series, Ranked",
-    "link": "https://www.polygon.com/mike-flanagan-series-ranked/",
-    "creator": "Rachel Tolleson",
-    "pubDate": "Sat, 31 Oct 2026 02:10:17 GMT",
-    "categories": [
-      "No social",
-      "TV",
-      "Carrie"
-    ],
-    "description": "Explore the top-ranked TV series by Mike Flanagan, showcasing horror's human side and captivating storytelling.",
-    "contentEncoded": "<p>Mike Flanagan is certainly <a href=\"https://www.polygon.com/dark-tower-tv-series-update-mike-flanagan-faithful-books/\" target=\"_blank\">having a moment</a> this year. After the success of Prime Video's <em><a href=\"https://www.polygon.com/search/?q=carrie\" target=\"_blank\">Carrie</a> — </em>and its season two renewal — more eyes are on him and his works than ever before. Luckily, he has a fairly solid backlog of <a href=\"https://www.polygon.com/tv\" target=\"_blank\">TV shows</a> and films for viewers to peruse. In fact, hardly anybody is creating consistent, high-quality horror for film and television like Flanagan is.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/fall-of-the-house-of-usher.jpg",
-      "type": "image/jpeg",
-      "length": "360"
-    },
-    "decision": "keep",
-    "reason": "Horror TV ranking from acclaimed director Steven loves.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-10-31T07:27:22.579Z"
   }
 ]
