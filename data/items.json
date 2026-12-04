@@ -1,5 +1,237 @@
 [
   {
+    "guid": "https://www.polygon.com/hunger-games-movies-leaving-hulu-peacock-december-2026/",
+    "title": "The Hunger Games Movies Are Officially Being Cut From Streaming on Peacock and Hulu",
+    "link": "https://www.polygon.com/hunger-games-movies-leaving-hulu-peacock-december-2026/",
+    "creator": "Sam Hill",
+    "pubDate": "Fri, 04 Dec 2026 18:39:10 GMT",
+    "categories": [
+      "News",
+      "The Hunger Games",
+      "The Hunger Games: Catching Fire",
+      "The Hunger Games: Mockingjay - Part 1",
+      "The Hunger Games: Mockingjay - Part 2",
+      "The Hunger Games: The Ballad of Songbirds and Snakes",
+      "The Hunger Games: Sunrise on the Reaping"
+    ],
+    "description": "All five Hunger Games films are leaving Hulu and Peacock this December, giving fans limited time for a franchise rewatch.",
+    "contentEncoded": "<p>If you were planning to revisit Panem before heading to the theater for <a href=\"https://www.polygon.com/hunger-games-sunrise-on-the-reaping-review/\" target=\"_blank\"><em>The Hunger Games: Sunrise on the Reaping</em></a>, you might want to move that movie marathon up on your calendar. All of the previous <em>Hunger Games</em> films are scheduled to leave Hulu and Peacock on Dec. 13, giving fans just a little more time to catch up before the franchise's latest installment disappears <a href=\"https://www.polygon.com/the-hunger-games-sunrise-on-the-reaping-box-office/\" target=\"_blank\">from theaters' opening-week buzz</a>.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hunger-games-katniss-everdeen.jpg",
+      "type": "image/jpeg",
+      "length": "283"
+    },
+    "decision": "toss",
+    "reason": "Streaming departure clickbait, not prestige or genuinely anticipated film news.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-04T18:55:29.347Z"
+  },
+  {
+    "guid": "https://www.polygon.com/cult-lamb-cozy-game/",
+    "title": "Animal Crossing Meets Hades in a Still Underrated Game",
+    "link": "https://www.polygon.com/cult-lamb-cozy-game/",
+    "creator": "Ari Notis",
+    "pubDate": "Fri, 04 Dec 2026 18:30:19 GMT",
+    "categories": [
+      "Cozy Gaming",
+      "Cult of the Lamb",
+      "Cozy Gaming Week"
+    ],
+    "description": "Can cozy games be violent? One cult classic game about cute animals in a forest village makes a solid case.",
+    "contentEncoded": "<p>But where’s the line? Are cozy games allowed to be... violent? How close can one toe that line before it loses the “cozy” moniker entirely? One 2022 game might’ve gotten as close as possible, though it all depends on how you define “cozy game.”</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25123060/vlcsnap_2023_11_30_13h07m17s053.png",
+      "type": "image/jpeg",
+      "length": "819082"
+    },
+    "decision": "keep",
+    "reason": "Game analysis and recommendation piece about cult classic game.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-04T18:55:29.347Z"
+  },
+  {
+    "guid": "https://www.polygon.com/free-star-wars-galactic-racer-update/",
+    "title": "Star Wars Galactic Racer Update Officially Brings Iconic Legends to The Game",
+    "link": "https://www.polygon.com/free-star-wars-galactic-racer-update/",
+    "creator": "Aimee Hart",
+    "pubDate": "Fri, 04 Dec 2026 18:23:20 GMT",
+    "categories": [
+      "News",
+      "Star Wars",
+      "Star Wars: Galactic Racer"
+    ],
+    "description": "If you needed an excuse to jump back into Star Wars: Galactic Racer, Fuse Games is happy to oblige with the new update, Speed Legends.",
+    "contentEncoded": "<p>Though <a href=\"http://polygon.com/star-wars\" target=\"_blank\">Star Wars</a> hasn’t had a particularly strong year on TV or in movies, gamers who love a galaxy far, far away have been eating well. That’s especially true for racing fans: Fuse Games’ roguelite arcade racer, <a href=\"https://www.polygon.com/star-wars-galactic-racer-review-best-arcade-racing-game-in-a-generation/\" target=\"_blank\"><em>Star Wars: Galactic Racer</em></a>, shows just how fun it is to hop into a battered landspeeder and race against the biggest names in Star Wars racing history.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/star-wars_-galactic-racer-launch-screenshot-2.png",
+      "type": "image/jpeg",
+      "length": "15245"
+    },
+    "decision": "toss",
+    "reason": "Star Wars big-franchise churn; game update is routine news.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-04T18:55:29.347Z"
+  },
+  {
+    "guid": "https://www.polygon.com/marvels-wolverine-new-update-combat-permadeath/",
+    "title": "Marvel’s Wolverine Officially Gets Huge Update That Overhauls Combat",
+    "link": "https://www.polygon.com/marvels-wolverine-new-update-combat-permadeath/",
+    "creator": "Elijah Gonzalez",
+    "pubDate": "Fri, 04 Dec 2026 18:01:03 GMT",
+    "categories": [
+      "Gaming",
+      "Marvel's Wolverine"
+    ],
+    "description": "Marvel’s Wolverine just got a big new update that expands combat, adds new modes, and more.",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/marvels-wolverine-game/\" target=\"_blank\"><em>Marvel’s Wolverine</em></a> inspired divisive reactions when it came to PlayStation 5 earlier this year, with many critics <a href=\"https://www.polygon.com/marvels-wolverine-review/\" target=\"_blank\">dissatisfied with its shallow action and weak storytelling</a>. It seems that developer Insomniac Games is trying to address at least one of those issues. On Friday, the studio released a major update that expands combat, adds new modes, and introduces several quality-of-life changes.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/marvel-s-wolverine-attack-1080p.jpg",
+      "type": "image/jpeg",
+      "length": "579"
+    },
+    "decision": "toss",
+    "reason": "Marvel big-franchise churn; game update lacks substantive analysis.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-04T18:55:29.347Z"
+  },
+  {
+    "guid": "https://www.polygon.com/best-christmas-movie-2026-rex-dinosaur-story/",
+    "title": "2026's Best Christmas Movie Has Dinosaurs and Japanese Magic",
+    "link": "https://www.polygon.com/best-christmas-movie-2026-rex-dinosaur-story/",
+    "creator": "Matt Patches",
+    "pubDate": "Fri, 04 Dec 2026 18:00:18 GMT",
+    "categories": [
+      "What to Watch",
+      "Movies"
+    ],
+    "description": "Rex: A Dinosaur Story releases on December 11, reviving Japan's ET and Jurassic Park hybrid previously lost to time.",
+    "contentEncoded": "<p>Director Haruki Kadokawa probably hoped his 1993 film was Japan’s answer to <a href=\"https://www.polygon.com/game/e-t-the-extra-terrestrial/37302/\" target=\"_blank\"><em>E.T.</em></a> and <a href=\"https://www.polygon.com/tag/jurassic-park/\" target=\"_blank\"><em>Jurassic Park</em></a> all in one swing. The end product is more like… <a href=\"https://www.thrillist.com/entertainment/nation/mcdonalds-mac-and-me-paul-rudd-movie-et-spinoff\" target=\"_blank\"><em>Mac and Me</em></a>. Kani’s previous releases include everything from Japanese pink films to Southeast Asian indies — so why is the company invested in bringing a notorious fantasy drama back to theaters this holiday season? Founders Ariel Esteban Cayer and Pearl Chan simply believe everyone on Earth should be able to see this strange, earnest Christmas dinosaur movie.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/kani-rex-stills-altmain.png",
+      "type": "image/jpeg",
+      "length": "3570"
+    },
+    "decision": "keep",
+    "reason": "Prestige/genuinely anticipated film (Japan's lost classic revival).",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-04T18:55:29.347Z"
+  },
+  {
+    "guid": "https://www.polygon.com/sony-ps5-refurbished-console-preorders-shortage-gta-6/",
+    "title": "PS5 Shortages Are So Bad, Sony Is Putting Up Pre-Orders for Used Consoles",
+    "link": "https://www.polygon.com/sony-ps5-refurbished-console-preorders-shortage-gta-6/",
+    "creator": "Sam Hill",
+    "pubDate": "Fri, 04 Dec 2026 17:54:26 GMT",
+    "categories": [
+      "News",
+      "PlayStation",
+      "PlayStation 5",
+      "Grand Theft Auto 6"
+    ],
+    "description": "Sony is accepting preorders for refurbished PS5 Slim consoles as GTA 6 demand and holiday shopping contribute to ongoing shortages.",
+    "contentEncoded": "<p>The <a href=\"https://www.polygon.com/ps5-xbox-switch-prices-game-consoles-trump-tariffs/\" target=\"_blank\">PS5 shortage</a> has apparently reached the point where buying a brand-new console is too much to ask. Sony is now accepting preorders for refurbished PlayStation 5 Slim systems, giving shoppers another way to get their hands on the six-year-old hardware as demand surges ahead of the holidays.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25071775/2.jpg",
+      "type": "image/jpeg",
+      "length": "386972"
+    },
+    "decision": "keep",
+    "reason": "Video game industry/business news about PS5 and GTA 6 demand.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-04T18:55:29.347Z"
+  },
+  {
+    "guid": "https://www.polygon.com/batman-part-2-sebastian-stan-victor-zsasz/",
+    "title": "The Batman Part 2 Star All but Confirms His Mystery Role",
+    "link": "https://www.polygon.com/batman-part-2-sebastian-stan-victor-zsasz/",
+    "creator": "Willa Rowe",
+    "pubDate": "Fri, 04 Dec 2026 17:28:28 GMT",
+    "categories": [
+      "News",
+      "DC Universe",
+      "Batman",
+      "The Batman Part II"
+    ],
+    "description": "Batman Part 2 actor Sebastian Stan continues to tease his role as Victor Zsasz without actually admitting it",
+    "contentEncoded": "<p>It seems like a sure bet that Sebastian Stan (<em><a href=\"https://www.polygon.com/avengers-doomsday-bucky-fate-sebastian-stan/\" target=\"_blank\">Avengers: Doomsday</a>, Fjord</em>) will be playing an iconic villain in <a href=\"http://polygon.com/dc/\" target=\"_blank\">DC</a>'s <em>The Batman Part 2</em>. Sure, the actor hasn't explicitly said which member of Batman's rogues gallery he's portraying, <span>but his comments about his involvement in Matt Reeves' superhero sequel keep pointing to one character: Victor Zsasz</span>. Stan's latest tease involves talk of prosthetic work for the film.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mcdshar_g2031.jpg",
+      "type": "image/jpeg",
+      "length": "345"
+    },
+    "decision": "toss",
+    "reason": "DC casting gossip and set speculation, big-franchise churn.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-04T18:55:29.347Z"
+  },
+  {
+    "guid": "https://www.polygon.com/gta-6-new-album-vice-city-dreaming/",
+    "title": "GTA 6 Officially Gets a Brand New Release in March 2027",
+    "link": "https://www.polygon.com/gta-6-new-album-vice-city-dreaming/",
+    "creator": "Elijah Gonzalez",
+    "pubDate": "Fri, 04 Dec 2026 17:13:24 GMT",
+    "categories": [
+      "Gaming",
+      "Grand Theft Auto 6"
+    ],
+    "description": "Grand Theft Auto 6 is getting a new album based on tracks from CircoLoco Records.",
+    "contentEncoded": "<p>It’s <span style=\"box-sizing:border-box; margin:0px; padding:0px\">an understatement to say <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> is an expansive game. It features TV channels, podcasts, and an</span> in-game radio with more than 800 songs, which reportedly cost Rockstar as much as <a href=\"https://theankler.com/exclusive-the-secret-document-revealing-what-gta-vi-paid-for-music/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">$16 million in licensing fees</a>. Fans will soon be able to listen to their favorite tracks outside the game as <span style=\"box-sizing:border-box; margin:0px; padding:0px\">music production company CircoLoco Records is compiling all its <a href=\"https://www.polygon.com/gta-6-third-protagonist-rockstar-clues/\" target=\"_blank\"><em>GTA 6</em></a> music into <em>Vice City Dreamin’</em>, which is</span>out in March 2027.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-duval-palm-tree.jpg",
+      "type": "image/jpeg",
+      "length": "509"
+    },
+    "decision": "keep",
+    "reason": "GTA 6 related news and business announcement.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-04T18:55:29.347Z"
+  },
+  {
+    "guid": "https://www.polygon.com/yellowjackets-season-4-episode-3-ending-explained/",
+    "title": "'Yellowjackets' Season 4 Episode 3 Ending Explained: What Attacked the Girls?",
+    "link": "https://www.polygon.com/yellowjackets-season-4-episode-3-ending-explained/",
+    "creator": "Maria Loreto",
+    "pubDate": "Fri, 04 Dec 2026 17:01:19 GMT",
+    "categories": [
+      "Explainer",
+      "TV",
+      "Yellowjackets"
+    ],
+    "description": "Yellowjackets season 4 episode 3 ends with a deadly attack in the wilderness. Here’s what happened and how the cliffhanger echoes Lost’s pilot.",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/yellowjackets-season-4-review/\" target=\"_blank\"><em>Yellowjackets</em></a><em></em>is setting the pieces on the board for its fourth and final season. While season 4 kicked off with the girls’ rescue and, in the adult timeline, Misty (Christina Ricci) and Taissa (Tawny Cypress) plotting to murder Shauna (Melanie Lynskey), things have remained relatively calm, at least by <em>Yellowjackets</em>’ standards. Then, episode 3 drops a cliffhanger with heavy shades of <a href=\"https://www.polygon.com/lost-orientation-episode-mystery-box-21st-anniversary/\" target=\"_blank\"><em>Lost</em></a>.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/untitled-design.png",
+      "type": "image/jpeg",
+      "length": "36545"
+    },
+    "decision": "toss",
+    "reason": "Generic TV series ending explainer, not prestige or horror.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-04T18:55:29.347Z"
+  },
+  {
+    "guid": "https://www.polygon.com/fortnite-drake-captain-x-reveal/",
+    "title": "Fortnite's Captain X Has Been Unmasked",
+    "link": "https://www.polygon.com/fortnite-drake-captain-x-reveal/",
+    "creator": "Ashely Claudino",
+    "pubDate": "Fri, 04 Dec 2026 16:52:14 GMT",
+    "categories": [
+      "Gaming",
+      "Fortnite"
+    ],
+    "description": "Drake has confirmed his identity as Captain X, Fortnite's final Chapter 7 villain.",
+    "contentEncoded": "<p>Captain X has been tormenting the <a href=\"https://www.polygon.com/fortnite/\" target=\"_blank\"><em>Fortnite</em></a> Battle Royale island throughout this mini-season. He has spent weeks trying to find a way to get his hands on the treasure inside the Mega Chest. This storyline will end with the Out of Time event on Dec. 5, but Captain X's true identity has been revealed early.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/captain-x-fortnite-teaser.jpg",
+      "type": "image/jpeg",
+      "length": "190"
+    },
+    "decision": "keep",
+    "reason": "Fortnite game news about major villain reveal and crossover.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-04T18:55:29.347Z"
+  },
+  {
     "guid": "https://www.polygon.com/peanuts-first-comic-strip-76th-anniversary-retrospective/",
     "title": "76 Years Ago, 'Peanuts' Officially Debuted with a Delightfully Cruel First Comic",
     "link": "https://www.polygon.com/peanuts-first-comic-strip-76th-anniversary-retrospective/",
@@ -15342,303 +15574,5 @@
     "reason": "Book/graphic novel promo content, not core gaming news.",
     "decidedBy": "claude",
     "firstSeen": "2026-11-05T00:18:15.995Z"
-  },
-  {
-    "guid": "https://www.polygon.com/007-first-light-one-hour-free-trial-ps-plus/",
-    "title": "PS Plus Makes James Bond’s New Game Free for Just One Hour",
-    "link": "https://www.polygon.com/007-first-light-one-hour-free-trial-ps-plus/",
-    "creator": "Elijah Gonzalez",
-    "pubDate": "Wed, 04 Nov 2026 18:43:22 GMT",
-    "categories": [
-      "News",
-      "007 First Light",
-      "James Bond",
-      "PlayStation"
-    ],
-    "description": "IO Interactive announced that PlayStation Plus subscribers can try an hour of 007 First Light for free.",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/007-first-light/\" target=\"_blank\"><em>007 First Light</em></a> starts with a bang. <a href=\"https://www.polygon.com/007-first-light-review/\" target=\"_blank\">James Bond’s latest mission</a> begins with a cold-open action sequence that segues into one of the best <a href=\"https://www.polygon.com/007-first-light-james-bond-game-tutorial/\" target=\"_blank\">video game tutorials in recent memory</a>. PlayStation Plus members can now try that impressive introduction for free.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/007-first-light-ending-header.jpg",
-      "type": "image/jpeg",
-      "length": "125323"
-    },
-    "decision": "keep",
-    "reason": "Video game news about a new James Bond game announcement.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-04T18:49:06.876Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-preorders-sales-8-million-copies-before-release-date/",
-    "title": "GTA 6 Sells Nearly 8 Million Copies Before It Even Launches, Report Says",
-    "link": "https://www.polygon.com/gta-6-preorders-sales-8-million-copies-before-release-date/",
-    "creator": "Sam Hill",
-    "pubDate": "Wed, 04 Nov 2026 18:31:55 GMT",
-    "categories": [
-      "News",
-      "Grand Theft Auto 6",
-      "Grand Theft Auto",
-      "PlayStation",
-      "xbox"
-    ],
-    "description": "GTA 6 hasn't launched yet, but new estimates suggest Rockstar's blockbuster is already approaching 8 million sales.",
-    "contentEncoded": "<p>The anticipation surrounding <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> is reaching a fever pitch as Rockstar Games' long-awaited open-world adventure gets closer to its launch. Between fans dissecting every trailer, <a href=\"https://www.polygon.com/xbox-alligator-console-giveaway-november-2026/\" target=\"_blank\">an alligator Xbox sweepstakes</a> capitalizing on the hype, and players <a href=\"https://www.polygon.com/gta-6-preload-when-is-ps5-xbox-times-file-size-gb-poster-map-rockstar/\" target=\"_blank\">preparing their hard drives for the massive download</a>, it's clear that few games have generated this much excitement ahead of launch.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/gta6-3.jpg",
-      "type": "image/jpeg",
-      "length": "211"
-    },
-    "decision": "keep",
-    "reason": "Major GTA 6 business/industry news about pre-order sales.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-04T18:49:06.876Z"
-  },
-  {
-    "guid": "https://www.polygon.com/elder-scrolls-6-sentinel-best-theories/",
-    "title": "5 Elder Scrolls 6 Fan Theories That Should Actually Happen In Sentinel",
-    "link": "https://www.polygon.com/elder-scrolls-6-sentinel-best-theories/",
-    "creator": "Francesco Cacciatore",
-    "pubDate": "Wed, 04 Nov 2026 18:04:11 GMT",
-    "categories": [
-      "Polygon Lists",
-      "The Elder Scrolls",
-      "The Elder Scrolls 6: Sentinel"
-    ],
-    "description": "From sailing on a boat to the return of the franchise's most mysterious race, here are five theories we would like to see come true in TES6: Sentinel.",
-    "contentEncoded": "<p>For its 40th anniversary, legendary developer Bethesda gave its fans the best possible gift: <a href=\"https://www.polygon.com/elder-scrolls-6-sentinel-bethesda-name-announced/\" target=\"_blank\">another <em>The Elder Scrolls 6</em> tease</a>. Yeah. But wait, this time, we got a title! One that the community had already guessed years ago. But beggars can’t be choosers. At this point, the Elder Scrolls series has garnered enough goodwill from players that we can happily eat this new breadcrumb and keep waiting for the game. Just a little bit more.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/elder-scrolls-6-theories-list-featured-image.jpg",
-      "type": "image/jpeg",
-      "length": "1358"
-    },
-    "decision": "keep",
-    "reason": "Video game analysis and feature about Elder Scrolls 6.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-04T18:49:06.876Z"
-  },
-  {
-    "guid": "https://www.polygon.com/mw4-modern-warfare-4-dmz-blackmarket-weapons-locker-key-location/",
-    "title": "Where to use the blackmarket weapons locker key in DMZ in Modern Warfare 4",
-    "link": "https://www.polygon.com/mw4-modern-warfare-4-dmz-blackmarket-weapons-locker-key-location/",
-    "creator": "Ford James",
-    "pubDate": "Wed, 04 Nov 2026 17:37:03 GMT",
-    "categories": [
-      "Guides",
-      "Call of Duty: Modern Warfare 4"
-    ],
-    "description": "This guide explains where to use the blackmarket weapons locker key in Modern Warfare 4's DMZ mode.",
-    "contentEncoded": "<p>The <strong><em>Call of Duty: Modern Warfare 4 </em></strong><strong>DMZ blackmarket weapons locker key </strong>is one of many keys in the extraction mode, and it's used to open, as you may have guessed from its name, a locker that can contain rare weapons and loot. Much like the <a href=\"https://www.polygon.com/mw4-modern-warfare-4-dmz-gun-store-weapons-locker-key-locations/\" target=\"_blank\">gun store weapons locker key</a>, however, the blackmarket weapons locker key can be used in two different locations.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/mw4-dmz-blackmarket-weapons-locker-key-header.jpg",
-      "type": "image/jpeg",
-      "length": "123805"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-04T18:49:06.876Z"
-  },
-  {
-    "guid": "https://www.polygon.com/god-of-war-laufey-delayed-ps5-2027/",
-    "title": "God of War Laufey Hit With Big Delay",
-    "link": "https://www.polygon.com/god-of-war-laufey-delayed-ps5-2027/",
-    "creator": "Willa Rowe",
-    "pubDate": "Wed, 04 Nov 2026 17:16:15 GMT",
-    "categories": [
-      "News",
-      "PlayStation",
-      "God of War Laufey"
-    ],
-    "description": "Sony Santa Monica has officially delayed God of War Laufey, pushing the PlayStation 5 exclusive back several months",
-    "contentEncoded": "<p>Sony Santa Monica has announced it has made the decision to delay <a href=\"https://www.polygon.com/god-of-war-laufey/\" target=\"_blank\"><em>God of War Laufey</em></a>. The upcoming spinoff game of the iconic <a href=\"http://polygon.com/playstation\" target=\"_blank\">PlayStation</a> series was initially slated to be released next February, but players will now have to wait a few extra months to get their hands on it. The studio has set a new release date for the PlayStation 5 exclusive, pushing the game to May 2027.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/god-of-war-laufey-key-art.jpg",
-      "type": "image/jpeg",
-      "length": "826"
-    },
-    "decision": "keep",
-    "reason": "Video game news about God of War Laufey delay announcement.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-04T18:49:06.876Z"
-  },
-  {
-    "guid": "https://www.polygon.com/physical-media-nintendo-chip-manufacturer-exits-business/",
-    "title": "Nintendo's Biggest Chip Manufacturer Officially Exits Business",
-    "link": "https://www.polygon.com/physical-media-nintendo-chip-manufacturer-exits-business/",
-    "creator": "Elijah Gonzalez",
-    "pubDate": "Wed, 04 Nov 2026 17:13:30 GMT",
-    "categories": [
-      "News",
-      "Nintendo Switch 2",
-      "Nintendo"
-    ],
-    "description": "The biggest manufacturer of Nintendo Switch 1 and 2 chips is exiting the ROM business, making it harder for Nintendo to make Switch cartridges.",
-    "contentEncoded": "<p>As players continue to reel from Sony’s announcement that the company <a href=\"https://www.polygon.com/sony-playstation-physical-discs-ending/\" target=\"_blank\">will stop producing physical discs</a> for its games starting in 2028, fans of physical media have suffered another blow. It just got a lot harder for <a href=\"https://www.polygon.com/tag/nintendo/\" target=\"_blank\">Nintendo</a> to produce physical Switch game cartridges.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/switch-vs-switch-2-launch-year.jpg",
-      "type": "image/jpeg",
-      "length": "446"
-    },
-    "decision": "keep",
-    "reason": "Gaming industry news affecting Nintendo hardware manufacturing.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-04T18:49:06.876Z"
-  },
-  {
-    "guid": "https://www.polygon.com/brandon-sanderson-stormlight-archive-6-mistborn-movie-update/",
-    "title": "Stormlight Archive 6 Gets a Major Official Update From Brandon Sanderson",
-    "link": "https://www.polygon.com/brandon-sanderson-stormlight-archive-6-mistborn-movie-update/",
-    "creator": "Willa Rowe",
-    "pubDate": "Wed, 04 Nov 2026 17:01:33 GMT",
-    "categories": [
-      "Entertainment",
-      "The Stormlight Archive",
-      "Mistborn",
-      "Brandon Sanderson"
-    ],
-    "description": "Brandon Sanderson has announced he’s started working on The Stormlight Archive 6 and gives Mistborn movie update",
-    "contentEncoded": "<p>Fans of fantasy author <a href=\"https://www.polygon.com/brandon-sanderson-news/\" target=\"_blank\">Brandon Sanderson</a> are probably familiar with his weekly update videos. These, as the name suggests, are a place for the author to check in with his audience about the state of his numerous ongoing projects, which are visualized through the use of progress bars. In the latest video, Sanderson made the exciting announcement that we will soon see a new progress bar appear. That's because work on the next <a href=\"https://www.polygon.com/stormlight-war-roshar-board-game-announcement/\" target=\"_blank\">Stormlight Archive</a> book has begun.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/brandon_sanderson.jpg",
-      "type": "image/jpeg",
-      "length": "229"
-    },
-    "decision": "toss",
-    "reason": "Book/graphic novel news, not gaming or film/TV.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-04T18:49:06.876Z"
-  },
-  {
-    "guid": "https://www.polygon.com/star-wars-zero-company-jonathan-freeman-hawks-interview/",
-    "title": "Star Wars Zero Company’s Hero Is Spiritually Texan, Lead Actor Says",
-    "link": "https://www.polygon.com/star-wars-zero-company-jonathan-freeman-hawks-interview/",
-    "creator": "Austin Manchester",
-    "pubDate": "Wed, 04 Nov 2026 17:01:19 GMT",
-    "categories": [
-      "Interview",
-      "Star Wars",
-      "Star Wars Zero Company"
-    ],
-    "description": "Polygon spoke to Star Wars Zero Company voice actor Jonathan Freeman about personalizing his character, Hawks.",
-    "contentEncoded": "<p>“Sometimes when I'm very comfortable in the skin of the character I'm playing, [my Texas accent] kind of seeps out,” Jonathan Freeman told Polygon. He voiced the male version of Hawks, the leader of the titular Zero Company. “I thought that it kind of leaned into a bit of the weatheredness of the guy,” he said.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/star-wars-zero-company-hawks-4-1.jpeg",
-      "type": "image/jpeg",
-      "length": "230"
-    },
-    "decision": "toss",
-    "reason": "Star Wars casting/set interview; franchise churn filler.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-04T18:49:06.876Z"
-  },
-  {
-    "guid": "https://www.polygon.com/pokemon-tcg-walmart-collectibles-drawing-upc-price-stock-time-delta-reign/",
-    "title": "Walmart Is Having A 'Pokémon' TCG Blow-Out, And It's A Must-See",
-    "link": "https://www.polygon.com/pokemon-tcg-walmart-collectibles-drawing-upc-price-stock-time-delta-reign/",
-    "creator": "Patricia Hernandez",
-    "pubDate": "Wed, 04 Nov 2026 16:59:44 GMT",
-    "categories": [
-      "News",
-      "Pokemon",
-      "Pokemon Trading Card Game"
-    ],
-    "description": "Walmart's collectibles drawing has some of the best deals on the Pokémon 30th Anniversary's UPC, and the new Delta Reign ETB",
-    "contentEncoded": "<p>It's <a href=\"https://www.polygon.com/walmart-pokemon-30th-anniversary-tcg-card-release-raffle-drawing-when-what/\" target=\"_blank\">Walmart Wednesday</a>, the one weekly raffle for collectibles like the <a href=\"https://www.polygon.com/pokemon/\" target=\"_blank\">Pokémon</a> Trading Card Game and NeeDohs. This Walmart Wednesday is not like the others, though. This week, the retailer is offering a wide range of new, in-demand products — including the <a href=\"https://www.polygon.com/pokemon-new-eeveelutions-gba-game-download/\" target=\"_blank\">Eevee-themed</a> Ultra Premium Collection from Pokémon's 30th Anniversary. In a twist, Walmart's prices are better than both your local card shop <em>and </em>Target.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/pokemon-tcg-pocket-ruler-of-the-skies-rayquaza.png",
-      "type": "image/jpeg",
-      "length": "3347"
-    },
-    "decision": "toss",
-    "reason": "Pokémon TCG retail/restock story, falls under TCG exclusion.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-04T18:49:06.876Z"
-  },
-  {
-    "guid": "https://www.polygon.com/sonic-the-hedgehog-2026-movie-angry-birds-3/",
-    "title": "Sonic the Hedgehog Officially Returns to Movie Theaters this Christmas",
-    "link": "https://www.polygon.com/sonic-the-hedgehog-2026-movie-angry-birds-3/",
-    "creator": "Michael McWhertor",
-    "pubDate": "Wed, 04 Nov 2026 16:43:43 GMT",
-    "categories": [
-      "Movies",
-      "Sonic the Hedgehog"
-    ],
-    "description": "Sonic the Hedgehog 4 is still months away, but Sonic will make an appearance in the Angry Birds 3 Movie, a new trailer reveals.",
-    "contentEncoded": "<p>Across three live-action films, <a href=\"https://www.polygon.com/tag/sonic-the-hedgehog/\" target=\"_blank\">Sonic the Hedgehog</a> has become a bona fide <a href=\"http://polygon.com/movies\" target=\"_blank\">movie</a> star, bringing in more than $1.2 billion at the box office. A fourth Sonic the Hedgehog movie is in the works for 2027, but Sega and Paramount Pictures' moneymaker will make a surprise return to movie theaters well before then. Paramount revealed Sonic's next cinematic outing on Wednesday, with the mascot making a surprise appearance in the second trailer for <em>The Angry Birds Movie 3</em>.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/sonic-the-hedgehog-stock-artwork.jpg",
-      "type": "image/jpeg",
-      "length": "639"
-    },
-    "decision": "keep",
-    "reason": "Video game movie adaptation news (Sonic appears in Angry Birds 3).",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-04T18:49:06.876Z"
-  },
-  {
-    "guid": "https://www.polygon.com/netflix-assassins-creed-live-action-filming-complete/",
-    "title": "Netflix's Assassin's Creed Live-Action Series Officially Wraps Up Filming",
-    "link": "https://www.polygon.com/netflix-assassins-creed-live-action-filming-complete/",
-    "creator": "Ashely Claudino",
-    "pubDate": "Wed, 04 Nov 2026 11:13:13 GMT",
-    "categories": [
-      "News",
-      "Assassin's Creed"
-    ],
-    "description": "Filming is now complete, and Assassin's Creed will soon return to screens in this upcoming Netflix production.",
-    "contentEncoded": "<p>Netflix unveiled its plans to make a live-action <a href=\"https://www.polygon.com/2020/10/27/21536058/assassins-creed-show-netflix/\" target=\"_blank\"><em>Assassin's Creed</em> series in 2020</a>. Development only began in 2025 when <a href=\"https://www.polygon.com/news/613659/assassins-creed-netflix-show-ubisoft-halo-writer/\" target=\"_blank\"><em>Halo</em>'s screenwriter David Wiener and Roberto Patino came on board</a>. Six years after the announcement of this project, <a href=\"https://www.mattsinsideline.com/greys-anatomy-fall-finale-date-911-nashville/?ref=matts-inside-line-newsletter\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">as reported by Matt's Inside Line</a>, filming is complete. It's now time to get it ready for the TV screen as the series enters the post-production phase.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ezio-auditore-rome.jpg",
-      "type": "image/jpeg",
-      "length": "676"
-    },
-    "decision": "keep",
-    "reason": "Game-to-TV adaptation news about Assassin's Creed filming completion.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-04T11:29:26.132Z"
-  },
-  {
-    "guid": "https://www.polygon.com/the-legend-of-zelda-ocarina-of-time-switch-2-review/",
-    "title": "The Legend of Zelda: Ocarina of Time Is Still Perfect on Switch 2 | Review",
-    "link": "https://www.polygon.com/the-legend-of-zelda-ocarina-of-time-switch-2-review/",
-    "creator": "Giovanni Colantonio",
-    "pubDate": "Wed, 04 Nov 2026 11:00:17 GMT",
-    "categories": [
-      "Reviews",
-      "The Legend of Zelda: Ocarina of Time"
-    ],
-    "description": "Nintendo's lovingly-crafted The Legend of Zelda: Ocarina of Time remake beautifully recaptures the magic of an all-time classic.",
-    "contentEncoded": "<p>As the time-afflicted Link comes to learn in the seminal Nintendo 64 classic, a lot can change in seven years. Shifting political struggles leave a neighborhood in total disrepair. That one local eccentric he came to love is nowhere to be seen. There’s a Starbucks — or an archery range, I mean — in town now. <em>Seriously? </em>But underneath the jarring changes that taunt your memory, you know that the place that you love is still there. You can feel its heart beat when you plant yourself in the shade of that tall tree you played around as a kid.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/ns2_thelegendofzeldaocarinaoftime_scrn_15.png",
-      "type": "image/jpeg",
-      "length": "20527579"
-    },
-    "decision": "keep",
-    "reason": "Game review of Zelda remake on new hardware; plausible click.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-04T11:29:26.132Z"
-  },
-  {
-    "guid": "https://www.polygon.com/pluribus-season-2-start-filming-apple-tv/",
-    "title": "Apple TV's Best Sci-Fi Show Begins Filming for Season 2, but the Wait Will Be Long",
-    "link": "https://www.polygon.com/pluribus-season-2-start-filming-apple-tv/",
-    "creator": "Francesco Cacciatore",
-    "pubDate": "Wed, 04 Nov 2026 10:19:27 GMT",
-    "categories": [
-      "News",
-      "Pluribus"
-    ],
-    "description": "According to a report, filming for Pluribus season 2 has begun in Albuquerque, New Mexico.",
-    "contentEncoded": "<p>Apple TV's hit 2025 sci-fi show, <a href=\"https://www.polygon.com/pluribus-review-apple-tv-severance/\" target=\"_blank\"><em>Pluribus</em></a>, has reportedly started filming for its season 2. On Oct. 1, <a href=\"https://www.productionlist.com/vince-gilligan-s-pluribus-season-2-heads-back-to-albuquerque-for-apple-tv-return\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Production List reported</a> that <em>Pluribus</em> season 2 was in pre-production, with filming scheduled to begin on Oct. 31. While Apple has not released any official statements, <a href=\"https://www.forbes.com/sites/paultassi/2026/11/02/some-big-frustrating-news-about-the-pluribus-season-2-release-date/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Forbes reported</a> on Nov. 2 that shooting for season 2 of <em>Pluribus</em> has begun in Albuquerque, New Mexico.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/pluribusexodusthumb.jpg",
-      "type": "image/jpeg",
-      "length": "784"
-    },
-    "decision": "toss",
-    "reason": "Generic TV series renewal/production news, not prestige/anticipated.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-04T11:29:26.132Z"
   }
 ]
