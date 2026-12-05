@@ -1,5 +1,215 @@
 [
   {
+    "guid": "https://www.polygon.com/peanuts-linus-snoopy-truffles/",
+    "title": "51 Years Ago, 'Peanuts' Put Snoopy in Its Weirdest Love Triangle",
+    "link": "https://www.polygon.com/peanuts-linus-snoopy-truffles/",
+    "creator": "Thomas Hindmarch",
+    "pubDate": "Sat, 05 Dec 2026 01:00:17 GMT",
+    "categories": [
+      "Analysis",
+      "comic strip"
+    ],
+    "description": "It's hard to catch a line drive when you have tears in your eyes",
+    "contentEncoded": "<p>Linus Van Pelt is <em>Peanuts'</em> resident philosopher and theologian. While his dialogue got somewhat less florid at roughly <em>Peanuts'</em> halfway point, Linus often reacted to situations by quoting the Gospels or going off on philosophical asides. A big part of Linus' punchlines, in fact, was that this 5-year-old kid with a security blanket also appeared to have graduated from seminary at some point.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/peanuts-truffles.jpg",
+      "type": "image/jpeg",
+      "length": "805"
+    },
+    "decision": "toss",
+    "reason": "Nostalgia retrospective about old comic strip, not new content.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-05T01:42:47.289Z"
+  },
+  {
+    "guid": "https://www.polygon.com/dnd-dungeons-dragons-forgotten-realms-guide-to-the-dalelands-half-elf-orc/",
+    "title": "Two of D&D’s Missing Species Return in a New Forgotten Realms Book",
+    "link": "https://www.polygon.com/dnd-dungeons-dragons-forgotten-realms-guide-to-the-dalelands-half-elf-orc/",
+    "creator": "Francesco Cacciatore",
+    "pubDate": "Sat, 05 Dec 2026 01:00:17 GMT",
+    "categories": [
+      "Analysis",
+      "Dungeons & Dragons"
+    ],
+    "description": "Guide to the Dalelands is a new Forgotten Realms supplement from Ed Greenwood, and it includes rules for half-elves and half-orcs.",
+    "contentEncoded": "<p>The creator of the Forgotten Realms <a href=\"https://www.polygon.com/dnd-dungeons-dragons/\" target=\"_blank\">Dungeons & Dragons</a> setting, Ed Greenwood, is back with a new regional guidebook that explores the beloved Dalelands. <em>Guide to the Dalelands </em>is the first in a planned tetralogy of books dedicated to the Dales, an iconic part of the Forgotten Realms setting. Published by Mythmakers, this book is part of the ambitious <a href=\"https://www.polygon.com/dnd-realmsbound-forgotten-realms-2026/\" target=\"_blank\">Realmsbound project</a>, <span>which aims to provide sourcebooks</span> for every corner of the Realms.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/9295591/wotc.jpg",
+      "type": "image/jpeg",
+      "length": "233222"
+    },
+    "decision": "keep",
+    "reason": "D&D supplement news with rules updates is substantive gaming content.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-05T01:42:47.289Z"
+  },
+  {
+    "guid": "https://www.polygon.com/spider-man-beyond-the-spider-verse-teaser-poster-official-synopsis/",
+    "title": "Spider-Man: Beyond the Spider-Verse Officially Reveals New Teaser and Story Details",
+    "link": "https://www.polygon.com/spider-man-beyond-the-spider-verse-teaser-poster-official-synopsis/",
+    "creator": "Michael McWhertor",
+    "pubDate": "Fri, 04 Dec 2026 23:18:27 GMT",
+    "categories": [
+      "Movies",
+      "Spider-Man: Beyond the Spider-Verse"
+    ],
+    "description": "Sony reveals a new teaser, poster, and plot details on Spider-Man: Beyond the Spider-Verse, which brings back Miles Morales as Spidey and the Prowler.",
+    "contentEncoded": "<p>Ahead of the first official trailer for <em>Spider-Man: Beyond the Spider-Verse</em>, which <a href=\"https://www.polygon.com/spider-man-beyond-the-spider-verse-trailer-teased-brand-new-day/\" target=\"_blank\">arrives online on Monday</a>, Sony Pictures is giving fans another sneak peek at Miles Morales' long-awaited cinematic adventure. On Friday, Sony Pictures Animation revealed a new look at the third and final chapter in the Spider-Verse saga, posting a short teaser, an updated story synopsis, and the <a href=\"http://polygon.com/movies/\" target=\"_blank\">movie</a>'s first official poster.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/spider-man_-beyond-the-spider-verse-location-found-0-20-screenshot.jpg",
+      "type": "image/jpeg",
+      "length": "378"
+    },
+    "decision": "toss",
+    "reason": "Spider-Man casting/announcement is big-franchise churn to toss.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-05T01:42:47.289Z"
+  },
+  {
+    "guid": "https://www.polygon.com/subnautica-2-resource-crusher-blueprint-how-to-get/",
+    "title": "How to get the resource crusher in Subnautica 2",
+    "link": "https://www.polygon.com/subnautica-2-resource-crusher-blueprint-how-to-get/",
+    "creator": "Josh Broadwell",
+    "pubDate": "Fri, 04 Dec 2026 22:28:34 GMT",
+    "categories": [
+      "Guides",
+      "Subnautica 2"
+    ],
+    "description": "Tracking down Subnautica 2's crusher blueprint is a tricky task. Here's where to find the crusher in Subnautica 2",
+    "contentEncoded": "<p>You'll need <strong><a href=\"https://www.polygon.com/subnautica-2/\" target=\"_blank\"><em>Subnautica 2</em></a>'s resource crusher</strong> as you make your way through the \"Tar Trek\" update, as it's the only way to process certain large materials like <a href=\"https://www.polygon.com/subnautica-2-caustic-lye-how-to-get-process/\" target=\"_blank\">lye clusters</a>. It takes three resource crusher scans to unlock the blueprint though, and with little in the way of guidance showing you where to look, it's easy to spend a lot of time exploring the wrong areas and attracting the unwanted attention of the local Collector Leviathan.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/subnautica-2-crusher-blueprint.jpg",
+      "type": "image/jpeg",
+      "length": "300"
+    },
+    "decision": "toss",
+    "reason": "Rule: category \"Guides\"",
+    "decidedBy": "rule",
+    "firstSeen": "2026-12-05T01:42:47.289Z"
+  },
+  {
+    "guid": "https://www.polygon.com/cozy-driving-games-over-the-hill/",
+    "title": "The Rise of Cozy Driving",
+    "link": "https://www.polygon.com/cozy-driving-games-over-the-hill/",
+    "creator": "Oli Welsh",
+    "pubDate": "Fri, 04 Dec 2026 22:06:59 GMT",
+    "categories": [
+      "Analysis",
+      "Over the Hill",
+      "Cozy Gaming Week"
+    ],
+    "description": "Games like Over the Hill and Slow Roads change the context of driving games from racing to something more chill",
+    "contentEncoded": "<p>There was one noble exception to this rule: For years, bus and truck simulators have celebrated the workaday pleasure of calmly cruising around vast maps at the legal speed limit. SCS Software's mighty <em>Euro Truck Simulator 2</em> and <em>American Truck Simulator</em> feature vast, ever-expanding maps of amazing realism to haul goods around. But their vibe is nerdy and hobbyist rather than cozy or aspirational.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/over-the-hill-01.png",
+      "type": "image/jpeg",
+      "length": "8163"
+    },
+    "decision": "keep",
+    "reason": "Game analysis feature about genre trends, substantive gaming content.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-05T01:42:47.289Z"
+  },
+  {
+    "guid": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-4-6/",
+    "title": "10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (December 4-6)",
+    "link": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-4-6/",
+    "creator": "Maria Loreto",
+    "pubDate": "Fri, 04 Dec 2026 22:01:18 GMT",
+    "categories": [
+      "Polygon Lists",
+      "Movies",
+      "Street Fighter",
+      "The Hunger Games: Sunrise on the Reaping",
+      "Violent Night 2",
+      "Behemoth",
+      "Don King children",
+      "SwissGear Scansmart Backpack",
+      "TUBBZ Rouge The Bat",
+      "Tar"
+    ],
+    "description": "In this week's streaming column, there are two major blockbusters available to rent, a Netflix awards contender, and more.",
+    "contentEncoded": "<p>Happy weekend! There are <a href=\"https://www.polygon.com/movies/\" target=\"_blank\">movies</a> for everyone this weekend, from <em><a href=\"https://www.polygon.com/hunger-games-sunrise-on-the-reaping-review/\" target=\"_blank\">The Hunger Games: Sunrise on the Reaping</a>, </em>which is doing great at the box office, to a holiday treat for genre lovers with <em><a href=\"https://www.polygon.com/violent-night-2-review/\" target=\"_blank\">Violent Night 2</a></em>. There's also Tony Gilroy’s <em>Behemoth</em>, which might be a contender this upcoming awards season.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mcdiiwa_gi015.jpeg",
+      "type": "image/jpeg",
+      "length": "520"
+    },
+    "decision": "toss",
+    "reason": "Generic streaming recommendations list, filler clickbait article.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-05T01:42:47.289Z"
+  },
+  {
+    "guid": "https://www.polygon.com/fortnite-new-treasure-hours-boosted-pirate-shop-token-dec-4/",
+    "title": "Fortnite Officially Announces New Boosted Treasure Hours Ahead of Season Finale",
+    "link": "https://www.polygon.com/fortnite-new-treasure-hours-boosted-pirate-shop-token-dec-4/",
+    "creator": "Michael McWhertor",
+    "pubDate": "Fri, 04 Dec 2026 21:59:23 GMT",
+    "categories": [
+      "No social"
+    ],
+    "description": "Fortnite gets new boosted Treasure Hours on Friday, Dec. 4 ahead of Treasure Hunters and Captain X Out of Time event.",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/fortnite/\" target=\"_blank\"><em>Fortnite</em></a> players who've been on the Treasure Hunters grind for the last month have just one more day to snag a <a href=\"https://www.polygon.com/fortnite-pirate-item-shop-access-token-free-how-to-get/\" target=\"_blank\">Pirate Shop Access token</a>, granting them unfettered free access to the battle royale game's in-game shop. On Saturday, prior to the end of Chapter 7 and the Out of Time event, players will get their best odds yet with a Treasure Hour that runs from 11:20 a.m. ET to 1:20 p.m. ET.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/fortnite-treasure-hunters-map.jpg",
+      "type": "image/jpeg",
+      "length": "637"
+    },
+    "decision": "keep",
+    "reason": "Fortnite game update and event news is relevant gaming content.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-05T01:42:47.289Z"
+  },
+  {
+    "guid": "https://www.polygon.com/best-quote-gangster-movie-the-departed-streaming-netflix-december-2026/",
+    "title": "20 Years Later, The Departed’s Iconic Opening Line Hits Just as Hard — and It’s Streaming for Free",
+    "link": "https://www.polygon.com/best-quote-gangster-movie-the-departed-streaming-netflix-december-2026/",
+    "creator": "Ryan Epps",
+    "pubDate": "Fri, 04 Dec 2026 21:06:19 GMT",
+    "categories": [
+      "What to Watch",
+      "The Departed",
+      "Movies",
+      "New to Streaming"
+    ],
+    "description": "Martin Scorsese’s The Departed is streaming free on Pluto TV, offering a fresh chance to revisit Jack Nicholson’s unforgettable opening line.",
+    "contentEncoded": "<p>In crime <a href=\"https://www.polygon.com/movies/\" target=\"_blank\">cinema</a>, a lethal line of dialogue can carry just as much weight as a loaded gun. Martin Scorsese's <a href=\"https://www.polygon.com/robert-de-niro-best-gangster-movie-quote-goodfellas/\" target=\"_blank\"><em>Goodfellas</em></a> hooks audiences with Henry Hill's seductive declaration, “As far back as I can remember, I always wanted to be a gangster,” framing a life of crime as the ultimate aspiration. <a href=\"https://www.polygon.com/millers-crossing-35-coen-brothers-gangster-movie/\" target=\"_blank\"><em>Miller's Crossing</em></a> features Tom Reagan's wonderfully blunt take on underworld survival, while <em>Casino</em>, <em>Scarface</em>, and <em>The Godfather</em> overflow with dialogue that has long since bled into the cultural lexicon. Immortal phrases like “keep your friends close, but your enemies closer” and “an offer you can’t refuse” remain cinematic icons right alongside the actors and directors who brought them to life.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/the-departed-1.jpg",
+      "type": "image/jpeg",
+      "length": "1109"
+    },
+    "decision": "toss",
+    "reason": "Rule: streaming clickbait headline",
+    "decidedBy": "rule",
+    "firstSeen": "2026-12-05T01:42:47.289Z"
+  },
+  {
+    "guid": "https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-december-4-6/",
+    "title": "8 New TV Shows to Watch This Weekend on Netflix, Prime Video, and Starz (December 4-6)",
+    "link": "https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-december-4-6/",
+    "creator": "Maria Loreto",
+    "pubDate": "Fri, 04 Dec 2026 21:00:19 GMT",
+    "categories": [
+      "Polygon Lists",
+      "TV",
+      "Pride and Prejudice",
+      "Bad Monkey"
+    ],
+    "description": "In this week's TV streaming column we have a Netflix adaptation of one of the world's biggest love stories, a Florida comedy, and more.",
+    "contentEncoded": "<p>Happy weekend! There have been many exciting <a href=\"https://www.polygon.com/tv/\" target=\"_blank\">TV</a> releases over the past month, from the second season of the insane and compulsively watchable<em> The Hunting Wives</em> to the end of <em>The Rings of Power</em> and<em> Blade Runner: 2099</em>. If you’re interested in reading more about <a href=\"https://www.polygon.com/rings-of-power-season-3-ending-explained/\" target=\"_blank\">Sauron’s evil plans</a> for the future, we’ve got you covered. We also have a story if you want a spoiler-filled breakdown of<em></em><a href=\"https://www.polygon.com/blade-runner-2099-ending-explained-season-2/\" target=\"_blank\"><em>Blade Runner 2099</em>’s finale</a>.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/it-s-florida-man.jpg",
+      "type": "image/jpeg",
+      "length": "63"
+    },
+    "decision": "toss",
+    "reason": "Generic TV streaming recommendations list, filler content.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-05T01:42:47.289Z"
+  },
+  {
     "guid": "https://www.polygon.com/hunger-games-movies-leaving-hulu-peacock-december-2026/",
     "title": "The Hunger Games Movies Are Officially Being Cut From Streaming on Peacock and Hulu",
     "link": "https://www.polygon.com/hunger-games-movies-leaving-hulu-peacock-december-2026/",
@@ -15457,122 +15667,5 @@
     "reason": "Rule: category \"Guides\"",
     "decidedBy": "rule",
     "firstSeen": "2026-11-05T07:18:00.450Z"
-  },
-  {
-    "guid": "https://www.polygon.com/fragmentary-order-escape-from-tarkov-creator-new-sci-fi-shooter/",
-    "title": "Escape From Tarkov Creator Reveals New Hardcore Sci-Fi Shooter",
-    "link": "https://www.polygon.com/fragmentary-order-escape-from-tarkov-creator-new-sci-fi-shooter/",
-    "creator": "Sam Hill",
-    "pubDate": "Wed, 04 Nov 2026 22:32:32 GMT",
-    "categories": [
-      "News",
-      "Escape from Tarkov"
-    ],
-    "description": "Escape from Tarkov creator Nikita Buyanov reveals Fragmentary Order, a hardcore sci-fi shooter with 14 minutes of gameplay footage.",
-    "contentEncoded": "<p>Fans of hardcore tactical shooters have a new game to keep an eye on, particularly if they've spent hundreds of hours navigating the brutal world of <a href=\"https://www.polygon.com/game/escape-from-tarkov/39129/\" target=\"_blank\"><em>Escape from Tarkov</em></a>. Nikita Buyanov, the game director behind the popular extraction shooter, has finally offered a proper look at his next project, and it takes the familiar formula somewhere very different.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/frago_banner_2560x1440.jpg",
-      "type": "image/jpeg",
-      "length": "321"
-    },
-    "decision": "keep",
-    "reason": "New game announcement from notable creator with gameplay footage.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-05T00:18:15.995Z"
-  },
-  {
-    "guid": "https://www.polygon.com/best-buy-zelda-switch-2-preorder-midnight-launch-store-locator/",
-    "title": "Best Buy's Midnight 'Zelda' Switch 2 Console Release Is Already Intense",
-    "link": "https://www.polygon.com/best-buy-zelda-switch-2-preorder-midnight-launch-store-locator/",
-    "creator": "Patricia Hernandez",
-    "pubDate": "Wed, 04 Nov 2026 22:07:09 GMT",
-    "categories": [
-      "News",
-      "The Legend of Zelda",
-      "The Legend of Zelda: Ocarina of Time"
-    ],
-    "description": "Zelda fans who haven't pre-ordered the game or its Switch 2 console and Pro Controller will find much competition at Best Buy stores",
-    "contentEncoded": "<p>Ever since Nintendo announced the official release of <a href=\"https://www.polygon.com/legend-of-zelda-ocarina-remake-new-nintendo-switch-2-hardware/\" target=\"_blank\">a Switch 2 console</a> for <a href=\"https://www.polygon.com/zelda/\" target=\"_blank\"><em>The Legend of Zelda: Ocarina of Time</em></a>, <a href=\"https://www.polygon.com/preorder-zelda-ocarina-of-time-switch-2-console-foil-where-how-when/\" target=\"_blank\">trying to get one has been a bloodbath</a>. Even with constant restocks, the Triforce-themed hardware keeps selling out within seconds. Fans who are desperate to score the special Switch 2 or any of its Zelda accessories thought Best Buy was about to provide a viable alternative that couldn't be ruined by bots with Best Buy. Instead, it's regular 'ol humans who might become the problem at some locations.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/the-legend-of-zelda-40th-anniversary-direct-9-8-2026-59-36-screenshot.jpg",
-      "type": "image/jpeg",
-      "length": "792"
-    },
-    "decision": "keep",
-    "reason": "Zelda Switch 2 release news and console launch coverage.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-05T00:18:15.995Z"
-  },
-  {
-    "guid": "https://www.polygon.com/magic-the-gathering-movie-cast-maya-hawke-hasbro/",
-    "title": "Magic: The Gathering Casts Stranger Things Star as Female Lead",
-    "link": "https://www.polygon.com/magic-the-gathering-movie-cast-maya-hawke-hasbro/",
-    "creator": "Michael McWhertor",
-    "pubDate": "Wed, 04 Nov 2026 21:22:34 GMT",
-    "categories": [
-      "Movies",
-      "Magic: The Gathering"
-    ],
-    "description": "Hasbro and Legendary's Magic: The Gathering movie will star Maya Hawke from Stranger things in a lead role, new reports reveal.",
-    "contentEncoded": "<p>Legendary Entertainment and Hasbro's live-action <a href=\"https://www.polygon.com/mtg-magic-the-gathering/\" target=\"_blank\"><em>Magic: The Gathering</em></a> movie is one step closer to reality. According to two new reports, <a href=\"https://www.polygon.com/stranger-things/\" target=\"_blank\"><em>Stranger Things</em></a> and <a href=\"https://www.polygon.com/reviews/24178014/inside-out-2-review/\" target=\"_blank\"><em>Inside Out 2</em></a> star Maya Hawke has been cast in a lead role in director Matt Johnson's adaptation of the 33-year-old trading card game. Hawke's role has not been announced, but one report says the actor is filling a \"key\" role in <em>Magic: The Gathering</em>.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/magic-the-gathering.jpg",
-      "type": "image/jpeg",
-      "length": "968"
-    },
-    "decision": "keep",
-    "reason": "Rule: category \"Magic: The Gathering\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-05T00:18:15.995Z"
-  },
-  {
-    "guid": "https://www.polygon.com/dnd-world-of-warcraft-npc-stat-blocks-powerful-bosses/",
-    "title": "New D&D Book Introduces Some of the Most Terrifying Boss Fights in the Game’s History",
-    "link": "https://www.polygon.com/dnd-world-of-warcraft-npc-stat-blocks-powerful-bosses/",
-    "creator": "Thomas Hindmarch",
-    "pubDate": "Wed, 04 Nov 2026 21:00:17 GMT",
-    "categories": [
-      "Analysis",
-      "Dungeons & Dragons",
-      "world of warcraft",
-      "Tabletop Games"
-    ],
-    "description": "Dungeons & Dragons’ new World of Warcraft book turns Azeroth’s iconic characters into brutal bosses that could teach Vecna a thing or two.",
-    "contentEncoded": "<p>Vecna is arguably the archetypical \"boss character\" in <a href=\"https://www.polygon.com/dnd-dungeons-dragons/\" target=\"_blank\">Dungeons & Dragons</a>. For almost 40 years now, Vecna's machinations have endangered D&D's multiverse, only to be opposed and defeated but never permanently destroyed by groups of outmatched adventurers. In his last outing, <a href=\"https://www.polygon.com/24148046/dnd-dungeons-dragons-vecna-eve-of-ruin-review/\" target=\"_blank\"><em>Vecna: Eve of Ruin</em></a>, Vecna is designed to be a unique threat who's capable of winning against a party of 20th-level adventurers. On Azeroth, however, he'd just be another face in the crowd.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jaina-proudmoore-dungeons-and-dragons-world-of-warcraft.jpg",
-      "type": "image/jpeg",
-      "length": "1199"
-    },
-    "decision": "keep",
-    "reason": "D&D tabletop game content analysis with WoW crossover.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-05T00:18:15.995Z"
-  },
-  {
-    "guid": "https://www.polygon.com/brandon-sanderson-mistborn-ttrpg-interview/",
-    "title": "Brandon Sanderson’s Mistborn TTRPG Lays the Groundwork for His Next Series",
-    "link": "https://www.polygon.com/brandon-sanderson-mistborn-ttrpg-interview/",
-    "creator": "Sam Nelson",
-    "pubDate": "Wed, 04 Nov 2026 19:01:06 GMT",
-    "categories": [
-      "Interview",
-      "Mistborn",
-      "Books",
-      "Fantasy",
-      "Tabletop Games",
-      "Brandon Sanderson"
-    ],
-    "description": "Brotherwise Games is preparing to take the Cosmere, born out of Brandon Sanderson's creative brain, into the Space Age.",
-    "contentEncoded": "<p>Last year, Brotherwise Games published a set of three tabletop role-playing game books set in the world of <a href=\"https://www.polygon.com/brandon-sanderson-news/\" target=\"_blank\">Brandon Sanderson’s</a> epic fantasy series <a href=\"https://www.polygon.com/24204670/brandon-sanderson-stormlight-roleplaying-game-narrative-preview/\" target=\"_blank\">The Stormlight Archive</a>. The company quickly followed up the project by announcing an expansion to the Cosmere RPG based on Sanderson’s Mistborn setting, and the new books reveal the true scope of the company’s ambitions.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/vin_ironpull_final.jpg",
-      "type": "image/jpeg",
-      "length": "942"
-    },
-    "decision": "toss",
-    "reason": "Book/graphic novel promo content, not core gaming news.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-05T00:18:15.995Z"
   }
 ]
