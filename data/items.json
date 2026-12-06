@@ -1,5 +1,231 @@
 [
   {
+    "guid": "https://www.polygon.com/power-rangers-battle-for-the-grid-delisted/",
+    "title": "Power Rangers' 2019 Fighting Game Is Going Offline This Month",
+    "link": "https://www.polygon.com/power-rangers-battle-for-the-grid-delisted/",
+    "creator": "Tomas Franzese",
+    "pubDate": "Sun, 06 Dec 2026 17:37:51 GMT",
+    "categories": [
+      "Gaming"
+    ],
+    "description": "Power Rangers: Battle for the Grid got delisted, and its servers are going offline soon",
+    "contentEncoded": "<p>On Dec. 4, <a href=\"https://www.polygon.com/2019/1/18/18188207/power-rangers-battle-for-the-grid-switch-ps4-xbox-one-pc/\" target=\"_blank\"><em>Power Rangers: Battle for the Grid</em></a> was suddenly delisted from the digital storefronts it was available on. This comes ahead of the Marvel vs. Capcom-like Power Rangers fighting game's online servers going offline later this month.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/power-rangers-battle-for-the-grid.webp",
+      "type": "image/jpeg",
+      "length": "113"
+    },
+    "decision": "keep",
+    "reason": "Video game news about game delisting and server shutdown.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-06T17:47:23.120Z"
+  },
+  {
+    "guid": "https://www.polygon.com/gta-6-mission-failure-shark-breakfast-run/",
+    "title": "GTA 6 Proves More Games Need to Embrace Failure",
+    "link": "https://www.polygon.com/gta-6-mission-failure-shark-breakfast-run/",
+    "creator": "Jen Glennon",
+    "pubDate": "Sun, 06 Dec 2026 17:00:17 GMT",
+    "categories": [
+      "Analysis",
+      "Grand Theft Auto 6"
+    ],
+    "description": "GTA 6 lets you fail several key missions and live with the consequences, if you choose",
+    "contentEncoded": "<p>I didn’t mean for it to happen. But I was locked in on the steady stream of pings coming from my metal detector. Beneath the silt-covered shipwreck, more glittering treasures beckoned, even though the terrified shouts above me strongly suggested time was running out. Oh well. If I failed the mission and didn’t rescue the boozy bachelor party boys from that shark in time, I’d know precisely where to find this last cache of booty when I inevitably had to redo the sequence from an earlier checkpoint.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ultimate_edition_vice_city_style_04.jpg",
+      "type": "image/jpeg",
+      "length": "128"
+    },
+    "decision": "keep",
+    "reason": "GTA 6 analysis on game design and mission mechanics.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-06T17:47:23.120Z"
+  },
+  {
+    "guid": "https://www.polygon.com/hexed-troubled-production/",
+    "title": "Disney's Latest Flop Had A Troubled Final Year Of Production",
+    "link": "https://www.polygon.com/hexed-troubled-production/",
+    "creator": "Tomas Franzese",
+    "pubDate": "Sun, 06 Dec 2026 16:31:38 GMT",
+    "categories": [
+      "Animation",
+      "Hexed"
+    ],
+    "description": "Around 80 percent of Disney's Hexed was reportedly reworked earlier this year",
+    "contentEncoded": "<p>It's been a relatively quiet weekend at the box office, but Disney animated movie <em><a href=\"https://www.polygon.com/hexed/\" target=\"_blank\">Hexed</a></em>continues to underperform. The film's mixed critical reception and lack of cultural staying power became a lot more understandable after a new report revealed that most of the movie was reworked this year, with only months to go until its theatrical release.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/queen-celeste-holds-a-sparkling-ball-of-magic-in-hexed.jpg",
+      "type": "image/jpeg",
+      "length": "202"
+    },
+    "decision": "toss",
+    "reason": "Disney film production gossip without substantial substance.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-06T17:47:23.120Z"
+  },
+  {
+    "guid": "https://www.polygon.com/crusader-kings-3-ai-controversy/",
+    "title": "Crusader Kings 3 Is At The Center Of One Of Gaming's Most Embarrassing AI Controversies Yet",
+    "link": "https://www.polygon.com/crusader-kings-3-ai-controversy/",
+    "creator": "Tomas Franzese",
+    "pubDate": "Sun, 06 Dec 2026 15:44:42 GMT",
+    "categories": [
+      "News",
+      "Crusader Kings 3"
+    ],
+    "description": "Crusader Kings 3's game director used generative AI to write events for the Silk & Silver DLC, and then didn't get his work double-checked",
+    "contentEncoded": "<p>Paradox Interactive released the $30 <em>Silk & Silver</em> DLC for <a href=\"https://www.polygon.com/game/crusader-kings-3/40668/\" target=\"_blank\"><em>Crusader Kings 3</em></a> in November and quickly found itself embroiled in a generative AI controversy. It turned out that the director of the grand strategy game used generative AI to write those parts of<em> Silk & Silver</em> and then approved it himself despite the AI writing's obvious flaws.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/crusader-kings-3-silk-and-silver.jpg",
+      "type": "image/jpeg",
+      "length": "475"
+    },
+    "decision": "keep",
+    "reason": "Video game industry news about AI and game development controversy.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-06T17:47:23.120Z"
+  },
+  {
+    "guid": "https://www.polygon.com/final-fantasy-1-leaving-xbox-game-pass-december-2026/",
+    "title": "Say Goodbye to the JRPG That Changed Everything Before It Leaves Xbox Game Pass",
+    "link": "https://www.polygon.com/final-fantasy-1-leaving-xbox-game-pass-december-2026/",
+    "creator": "Jen Glennon",
+    "pubDate": "Sun, 06 Dec 2026 15:00:17 GMT",
+    "categories": [
+      "What to Play",
+      "Final Fantasy"
+    ],
+    "description": "Square Enix’s Pixel Remaster version of the original Final Fantasy will leave Microsoft’s subscription service at the end of December.",
+    "contentEncoded": "<p>The early <a href=\"https://www.polygon.com/final-fantasy/\" target=\"_blank\">Final Fantasy</a> games have an exasperating habit of hopping on and off subscription services. One month they’re here, the next month they’re gone. The great-grandaddy of modern role-playing games, the original <em>Final Fantasy</em>, will be leaving <a href=\"https://www.polygon.com/best-game-pass-games-xbox/\" target=\"_blank\">Xbox Game Pass</a> on Dec. 31. It’s the 2022 Pixel Remaster version, the most pleasant way to experience this enormously influential game.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-02-at-2-30-19-pm.jpg",
+      "type": "image/jpeg",
+      "length": "896"
+    },
+    "decision": "toss",
+    "reason": "Streaming content leaving service; classic clickbait pattern.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-06T17:47:23.120Z"
+  },
+  {
+    "guid": "https://www.polygon.com/elder-scrolls-6-fan-plays-early/",
+    "title": "Bethesda Gives Terminally Ill Fan A Chance To Play The Elder Scrolls 6 Early",
+    "link": "https://www.polygon.com/elder-scrolls-6-fan-plays-early/",
+    "creator": "Tomas Franzese",
+    "pubDate": "Sun, 06 Dec 2026 14:37:29 GMT",
+    "categories": [
+      "News",
+      "The Elder Scrolls 6: Sentinel"
+    ],
+    "description": "That fan who got to play The Elder Scrolls 6: Sentinel early says Bethesda 'really take pride in and love the stuff they’re making'",
+    "contentEncoded": "<p>Bethesda Game Studios gave a terminally ill fan the opportunity to visit their studio in Maryland and play <a href=\"https://www.polygon.com/game/the-elder-scrolls-6/40514/\" target=\"_blank\"><em>The Elder Scrolls 6: Sentinel</em></a> for an hour and a half. After trying <em>Sentinel </em>out, that fan says the next Elder Scrolls game is \"going to be what the fans want.\"</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/19958048/tes6.jpg",
+      "type": "image/jpeg",
+      "length": "252291"
+    },
+    "decision": "keep",
+    "reason": "Elder Scrolls 6 news and fan gameplay impressions of upcoming game.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-06T17:47:23.120Z"
+  },
+  {
+    "guid": "https://www.polygon.com/dungeon-crawler-carl-best-books-ranked-by-their-goodreads-score/",
+    "title": "All 8 Dungeon Crawler Carl Books Ranked (by Their Goodreads Score)",
+    "link": "https://www.polygon.com/dungeon-crawler-carl-best-books-ranked-by-their-goodreads-score/",
+    "creator": "Ryan Epps",
+    "pubDate": "Sun, 06 Dec 2026 13:08:18 GMT",
+    "categories": [
+      "Polygon Lists",
+      "Dungeon Crawler Carl",
+      "Books"
+    ],
+    "description": "Matt Dinniman's hit LitRPG series keeps raising the stakes, but which Dungeon Crawler Carl book ranks highest?",
+    "contentEncoded": "<p>Matt Dinniman's <a href=\"https://www.polygon.com/dungeon-crawler-carl-tv-series-update-2027/\" target=\"_blank\"><em>Dungeon Crawler Carl</em></a> takes one of fantasy's oldest setups and throws it into a blender with reality television, apocalyptic horror, and video game logic, creating a series that has evolved into one of the biggest breakout hits in modern speculative fiction. The premise is fairly simple, starting with a fight for survival inside an alien-dominated game show that escalates into a sprawling saga of bizarre monsters, convoluted mechanics, and a talking cat with an ego to match.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/dungeon-crawler-carl.jpg",
+      "type": "image/jpeg",
+      "length": "1062"
+    },
+    "decision": "toss",
+    "reason": "Book ranking list; outside core interests and filler.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-06T17:47:23.120Z"
+  },
+  {
+    "guid": "https://www.polygon.com/dnd-forgotten-realms-guide-to-the-dalelands-ed-greenwood-review-interview/",
+    "title": "Forgotten Realms Creator’s New D&D Book Is a Return to Form",
+    "link": "https://www.polygon.com/dnd-forgotten-realms-guide-to-the-dalelands-ed-greenwood-review-interview/",
+    "creator": "Francesco Cacciatore",
+    "pubDate": "Sun, 06 Dec 2026 12:00:18 GMT",
+    "categories": [
+      "Reviews",
+      "Dungeons & Dragons",
+      "Fantasy",
+      "Tabletop Games"
+    ],
+    "description": "Ed Greenwood returns to the Forgotten Realms with Guide to the Dalelands, a regional sourcebook that is a glorious return to form for D&D.",
+    "contentEncoded": "<p>If you have played <a href=\"https://www.polygon.com/dnd-dungeons-dragons/\" target=\"_blank\">Dungeons & Dragons</a> before, there is a good chance that you have ventured into the Forgotten Realms at least once. The setting created by Ed Greenwood is without a doubt the most popular among the many worlds in the D&D multiverse. In it, countless players have explored popular locations like Baldur’s Gate, Waterdeep, and the Dalelands.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/bandit-battle_chloe-andriuzzi.png",
+      "type": "image/jpeg",
+      "length": "27878"
+    },
+    "decision": "toss",
+    "reason": "D&D book review and sourcebook; graphic novel/book promo pattern.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-06T17:47:23.120Z"
+  },
+  {
+    "guid": "https://www.polygon.com/star-trek-best-patrick-stewart-picard-episodes/",
+    "title": "6 Perfect Star Trek Episodes That Prove Patrick Stewart Was Born to Play Picard",
+    "link": "https://www.polygon.com/star-trek-best-patrick-stewart-picard-episodes/",
+    "creator": "Sam Nelson",
+    "pubDate": "Sun, 06 Dec 2026 11:06:17 GMT",
+    "categories": [
+      "Polygon Lists",
+      "Star Trek: The Next Generation",
+      "Star Trek",
+      "Sci-Fi"
+    ],
+    "description": "“Live now. Make now always the most precious time.”",
+    "contentEncoded": "<p>Even more significant than <span>the amount of Star Trek in which Stewart appeared</span> was the quality. Kirk is in many ways a classic pulp action hero. He faces conflicts <span>head-on</span>, never afraid to throw a punch or flirt with a sexy alien. Picard represents a different form of masculinity, valuing compassion, knowledge, and communication above all else. <span>He is an endlessly patient father figure to his crew and to generations of Star Trek viewers, embodying one of the most beautiful visions of what the future could look like.</span></p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/star-trek-capatain-picard.jpg",
+      "type": "image/jpeg",
+      "length": "431"
+    },
+    "decision": "toss",
+    "reason": "TV retrospective list of classic episodes without new substance.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-06T17:47:23.120Z"
+  },
+  {
+    "guid": "https://www.polygon.com/best-books-21st-century-hooked-me-opening-chapter/",
+    "title": "9 Best Books From the 21st Century That Hooked Me From the Opening Chapter",
+    "link": "https://www.polygon.com/best-books-21st-century-hooked-me-opening-chapter/",
+    "creator": "Ryan Epps",
+    "pubDate": "Sun, 06 Dec 2026 11:00:17 GMT",
+    "categories": [
+      "Polygon Lists",
+      "Books",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "description": "From chilling mysteries to sprawling fantasy epics, these 21st-century novels hooked in their wild opening chapters.",
+    "contentEncoded": "<p>Some books take a while to find their footing, asking you to settle into their worlds before the story really gets going. Others grab you by the collar almost immediately, dropping you into a murder mystery, a desperate fight for survival, or a strange environment that makes you question <span>reality itself</span>. I'm always drawn to the latter. There's something special about a novel that can pull you into its story almost immediately and make you forget about everything else within its first few chapters.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/3981462/the-martian-screencap_1920.0.jpg",
+      "type": "image/jpeg",
+      "length": "296913"
+    },
+    "decision": "toss",
+    "reason": "Generic books list; outside core gaming and horror interests.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-06T17:47:23.120Z"
+  },
+  {
     "guid": "https://www.polygon.com/non-stop-free-youtube/",
     "title": "Liam Neeson’s Tense Airplane Thriller Is Now Free to Watch on YouTube",
     "link": "https://www.polygon.com/non-stop-free-youtube/",
@@ -15277,257 +15503,5 @@
     "reason": "Rule: category \"Guides\"",
     "decidedBy": "rule",
     "firstSeen": "2026-11-06T22:19:42.238Z"
-  },
-  {
-    "guid": "https://www.polygon.com/its-almost-singing-how-godzilla-minus-zero-brought-king-ghidorah-to-life-like-never-before/",
-    "title": "'Godzilla Minus Zero' Officially Fixes King Ghidorah Canon in 1 Brilliant Way",
-    "link": "https://www.polygon.com/its-almost-singing-how-godzilla-minus-zero-brought-king-ghidorah-to-life-like-never-before/",
-    "creator": "Jake Kleinman",
-    "pubDate": "Fri, 06 Nov 2026 17:00:20 GMT",
-    "categories": [
-      "Feature"
-    ],
-    "description": "The team behind Godzilla Minus Zero on the sights and sounds of King Ghidorah, and that awesome New York City scene",
-    "contentEncoded": "<p>In an interview with Polygon, the film's producer, Kazuaki Kishida, wouldn't say exactly how big the budget for <em>Godzilla Minus Zero</em> was (though it's been confirmed to be a significantly \"<a href=\"https://variety.com/2025/artisans/news/godzilla-minus-one-director-takashi-yamazaki-ai-ves-awards-1236305429/\" target=\"_blank\">more</a>\" than <em>Minus One</em>'s $15 million), but he did reveal one way that extra money changed how Yamazaki and his team approached making the sequel.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/mcdgomi_ec019.jpg",
-      "type": "image/jpeg",
-      "length": "506"
-    },
-    "decision": "keep",
-    "reason": "Notable film news with substance about prestige project.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-06T17:23:52.015Z"
-  },
-  {
-    "guid": "https://www.polygon.com/ea-classic-games-rerelease-wing-commander-remaster-ultima/",
-    "title": "EA Officially Brings Back 25 PC Classics With Huge Sale",
-    "link": "https://www.polygon.com/ea-classic-games-rerelease-wing-commander-remaster-ultima/",
-    "creator": "Elijah Gonzalez",
-    "pubDate": "Fri, 06 Nov 2026 16:57:40 GMT",
-    "categories": [
-      "News",
-      "Wing Commander III: Heart of the Tiger",
-      "Wing Commander IV: The Price of Freedom"
-    ],
-    "description": "EA just released 25 of its classic games on Steam, which includes seven new remasters.",
-    "contentEncoded": "<p>Electronic Arts is not in players’ good graces right now. On Oct. 21, the publisher announced <a href=\"https://www.polygon.com/ea-bioware-closure-mass-efffect-5-canceled/\" target=\"_blank\">that it was closing BioWare</a>, the beloved studio behind games like <a href=\"https://www.polygon.com/game/mass-effect/2468/\" target=\"_blank\">Mass Effect</a>, Dragon Age, and <em>Star Wars: Knights of the Old Republic</em>. The news came just a few months after <a href=\"https://www.polygon.com/ea-owned-saudi-arabia-public-investment-fund-private-equity/\" target=\"_blank\">EA was purchased</a> by the Saudi Arabian government’s Public Investment Fund, Jared Kushner’s Affinity Partners, and private equity firm Silver Lake. Despite these dismal circumstances, including the fact that EA is now owned by a government <a href=\"https://www.polygon.com/gdq-cancels-metal-slug-speedrunning-saudi-arabian-government-pif/\" target=\"_blank\">responsible for numerous human rights abuses</a>, a small group of EA developers just finished an unexpected feel-good preservation project.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/wing-commander-3.jpg",
-      "type": "image/jpeg",
-      "length": "403"
-    },
-    "decision": "keep",
-    "reason": "Game news: classic game rereleases and remasters.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-06T17:23:52.015Z"
-  },
-  {
-    "guid": "https://www.polygon.com/ratchet-and-clank-ranger-rumble-canceled-delisted/",
-    "title": "New Ratchet & Clank Game Officially Cancelled by Sony",
-    "link": "https://www.polygon.com/ratchet-and-clank-ranger-rumble-canceled-delisted/",
-    "creator": "Austin Manchester",
-    "pubDate": "Fri, 06 Nov 2026 16:42:44 GMT",
-    "categories": [
-      "News",
-      "Ratchet & Clank: Ranger Rumble",
-      "PlayStation",
-      "Mobile"
-    ],
-    "description": "The multiplayer shooter Ratchet & Clank: Ranger Rumble is getting delisted this month and fully shut down next May.",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/ps5-trade-in-sony-offer-how-much-pro-digital-model-refurbished-used/\" target=\"_blank\">Sony</a>'s next <a href=\"https://www.polygon.com/game/ratchet-and-clank/5005/\" target=\"_blank\">Ratchet & Clank</a> game has been scrapped before receiving a full release. On Friday, Sony Interactive Entertainment and developer Oh BiBi announced <em>Ratchet & Clank: Ranger Rumble</em> will be pulled from storefronts this month, and fully shut down next May.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/ratchet-clank-ranger-rumble.jpg",
-      "type": "image/jpeg",
-      "length": "484914"
-    },
-    "decision": "keep",
-    "reason": "Game news: cancellation and shutdown announcement.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-06T17:23:52.015Z"
-  },
-  {
-    "guid": "https://www.polygon.com/pokemon-go-wild-area-gigantamax-machamp-research/",
-    "title": "Pokémon Go Wild Area Gigantamax Machamp Timed Research and rewards",
-    "link": "https://www.polygon.com/pokemon-go-wild-area-gigantamax-machamp-research/",
-    "creator": "Julia Lee",
-    "pubDate": "Fri, 06 Nov 2026 16:18:06 GMT",
-    "categories": [
-      "Guides",
-      "Pokemon GO"
-    ],
-    "description": "Ahead of the 2026 Pokémon Go Wild Area event, we've got free Timed Research that rewards a G-Max Machamp. Don't forget to claim it!",
-    "contentEncoded": "<p>The <strong>2026 <em><a href=\"https://www.polygon.com/game/pokemon-go/38713/\" target=\"_blank\">Pokémon Go</a></em>Wild Area</strong> in-person events are kicking off in Sendai, Japan and Mexico City, which means that even us global players not attending get a treat: a <strong>Gigantamax Machamp Timed Research</strong> set.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jlee_261106_1001_pogo_gmaxmachamp.jpg",
-      "type": "image/jpeg",
-      "length": "1400"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-06T17:23:52.015Z"
-  },
-  {
-    "guid": "https://www.polygon.com/pokemon-go-ursaluna-next-full-moon-schedule/",
-    "title": "When is the next full moon for Ursaluna in Pokémon Go?",
-    "link": "https://www.polygon.com/pokemon-go-ursaluna-next-full-moon-schedule/",
-    "creator": "Julia Lee",
-    "pubDate": "Fri, 06 Nov 2026 15:58:07 GMT",
-    "categories": [
-      "Guides",
-      "Pokemon GO"
-    ],
-    "description": "Here's a schedule of the next full moons so you can evolve your Ursaring into Ursaluna in Pokémon Go.",
-    "contentEncoded": "<p>If you want <strong>Ursaluna </strong>in <a href=\"https://www.polygon.com/game/pokemon-go/38713/\" target=\"_blank\"><em>Pokémon Go</em></a>, you'll need to evolve your Ursaring on specific evenings. Ursaring only evolves into its grizzly evolution, Ursaluna, when there's <strong>a full moon in real life</strong>! Full moons occur once a month, so if the full moon passes, you'll need to wait another month or so to evolve it, sadly.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jlee_261106_1001_pogo_ursaluna.jpg",
-      "type": "image/jpeg",
-      "length": "1333"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-06T17:23:52.015Z"
-  },
-  {
-    "guid": "https://www.polygon.com/pokemon-legends-za-poke-ball-pattern-vivillon-how-to-get/",
-    "title": "How to get Poké Ball Pattern Vivillon in Pokémon Legends: Z-A",
-    "link": "https://www.polygon.com/pokemon-legends-za-poke-ball-pattern-vivillon-how-to-get/",
-    "creator": "Josh Broadwell",
-    "pubDate": "Fri, 06 Nov 2026 15:35:44 GMT",
-    "categories": [
-      "Guides",
-      "Pokemon Legends: Z-A"
-    ],
-    "description": "Game Freak is handing out Poké Ball Pattern Vivillon for the first time in 10 years. Here's how to get Poké Ball Vivillon in Pokemon Legends Z-A",
-    "contentEncoded": "<p>Game Freak and The Pokémon Company are distributing a <strong>Poké Ball Pattern Vivillon in <a href=\"https://www.polygon.com/game/pokemon-legends-z-a/554934/\" target=\"_blank\"><em>Pokémon Legends: Z-A</em></a></strong>, now that players have worked hard enough to unlock it. It's the first time in 10 years that pattern of Vivillon has been available, and all you need to do to get it is claim it from Mystery Gift. Scatterbug and Spewpa are comparatively easy to get early in <em>Legends: Z-A</em>, though this one is special.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/obs64_2026-11-06_10-31-46.jpg",
-      "type": "image/jpeg",
-      "length": "336"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-06T17:23:52.015Z"
-  },
-  {
-    "guid": "https://www.polygon.com/upcoming-steam-games-wishlister-nov-6/",
-    "title": "6 Upcoming Steam Games That Look Too Good to Ignore",
-    "link": "https://www.polygon.com/upcoming-steam-games-wishlister-nov-6/",
-    "creator": "Giovanni Colantonio",
-    "pubDate": "Fri, 06 Nov 2026 15:33:35 GMT",
-    "categories": [
-      "Wishlister",
-      "Steam"
-    ],
-    "description": "A recent Nintendo showcase revealed tons of hidden gems, including half a dozen promising Steam indie games releasing soon.",
-    "contentEncoded": "<p>As 2026 winds down, we’re now getting to the stretch of the year where developers are showcasing what games are coming next year. We recently got a glimpse of that in a <a href=\"https://www.polygon.com/nintendo-indie-world-showcase-october-2026-announced/\" target=\"_blank\">Nintendo Indie World Showcase</a>, which showed off several games coming to <a href=\"https://www.polygon.com/nintendo-switch-2/\" target=\"_blank\">Nintendo Switch 2</a> in 2027. If you’re a PC player who skipped over the show, you’ll be delighted to know that just about every game shown during it is also coming to Steam.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/witchbrook-key-art-copy.jpg",
-      "type": "image/jpeg",
-      "length": "534"
-    },
-    "decision": "keep",
-    "reason": "Upcoming games feature highlighting indie releases.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-06T17:23:52.015Z"
-  },
-  {
-    "guid": "https://www.polygon.com/godzilla-minus-zero-final-trailer-king-ghidorah/",
-    "title": "'Godzilla Minus Zero’s Final Trailer Reveals Legendary Monster Villain",
-    "link": "https://www.polygon.com/godzilla-minus-zero-final-trailer-king-ghidorah/",
-    "creator": "Elijah Gonzalez",
-    "pubDate": "Fri, 06 Nov 2026 15:27:38 GMT",
-    "categories": [
-      "News",
-      "Godzilla",
-      "Godzilla Minus Zero"
-    ],
-    "description": "'Godzilla Minus Zero' just got its last trailer, which shows off the film’s monster villain.",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/godzilla-minus-zero-r-rating-series-first/\" target=\"_blank\"><em>Godzilla Minus Zero</em></a> is finally here. The latest installment in this larger-than-life monster series is getting a wide release in the U.S. starting today. Toho marked the occasion by sharing the film’s final trailer, which gives us a look at one of Godzilla’s greatest foes, King Ghidorah.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/mcdgomi_ec012.jpg",
-      "type": "image/jpeg",
-      "length": "1149"
-    },
-    "decision": "keep",
-    "reason": "Notable film news about prestige Godzilla project.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-06T17:23:52.015Z"
-  },
-  {
-    "guid": "https://www.polygon.com/mw4-modern-warfare-4-dmz-keys-locations-all-list/",
-    "title": "DMZ key and locations in Modern Warfare 4",
-    "link": "https://www.polygon.com/mw4-modern-warfare-4-dmz-keys-locations-all-list/",
-    "creator": "Ford James",
-    "pubDate": "Fri, 06 Nov 2026 15:24:10 GMT",
-    "categories": [
-      "Guides",
-      "Call of Duty: Modern Warfare 4"
-    ],
-    "description": "This guide lists all keys that can be found in Modern Warfare 4's DMZ mode and where to use them.",
-    "contentEncoded": "<p>There are <em>loads </em>of <strong>DMZ keys in </strong><strong><em>Call of Duty: Modern Warfare 4</em></strong>. Used to open both locked containers and locked doors, keys are your fast-track to getting your hands on some of the best loot the extraction mode has to offer. However, when you receive a key, you're only given a brief description of where to use it, so we're going to outline where you can use every key the game has to offer.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/mw4-dmz-keys-header.jpg",
-      "type": "image/jpeg",
-      "length": "147"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-06T17:23:52.015Z"
-  },
-  {
-    "guid": "https://www.polygon.com/keanu-reeves-return-john-wick-animated-prequel/",
-    "title": "Keanu Reeves Officially Returning as John Wick in New Movie",
-    "link": "https://www.polygon.com/keanu-reeves-return-john-wick-animated-prequel/",
-    "creator": "Austin Manchester",
-    "pubDate": "Fri, 06 Nov 2026 14:46:21 GMT",
-    "categories": [
-      "News",
-      "John Wick",
-      "John Wick: Chapter 2",
-      "John Wick: Chapter 3 - Parabellum",
-      "John Wick: Chapter 4",
-      "John Wick: Chapter 5",
-      "Movies"
-    ],
-    "description": "Keanu Reeves will star in an animated John Wick prequel movie. John Wick 5 is also in development.",
-    "contentEncoded": "<p>Though <a href=\"https://www.polygon.com/entertainment/23870227/john-wick-movies-video-game-logic/\" target=\"_blank\">John Wick</a> seemingly met his end in <em>John Wick: Chapter 4</em>, Keanu Reeves isn't done with his stylish assassin character just yet. A fifth John Wick live-action movie is in development, and director Chad Stahelski is also working on an <a href=\"https://www.polygon.com/anime/551982/chad-stahelski-lazarus-john-wick-animation-interview/\" target=\"_blank\">animated prequel film</a>. Now, Reeves is officially confirmed to return for it.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/19938695/john_wick_3.jpg",
-      "type": "image/jpeg",
-      "length": "480813"
-    },
-    "decision": "toss",
-    "reason": "Big-franchise churn about anticipated but generic action franchise.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-06T17:23:52.015Z"
-  },
-  {
-    "guid": "https://www.polygon.com/tim-burton-big-fish-free-streaming-november-2026-tubi-youtube/",
-    "title": "Tim Burton's Forgotten 10/10 Fantasy Masterpiece is Officially Still Free on Streaming",
-    "link": "https://www.polygon.com/tim-burton-big-fish-free-streaming-november-2026-tubi-youtube/",
-    "creator": "Brian VanHooker",
-    "pubDate": "Fri, 06 Nov 2026 09:04:18 GMT",
-    "categories": [
-      "What to Watch",
-      "Big Fish",
-      "Fantasy",
-      "Movies"
-    ],
-    "description": "Perhaps it's underrated because it barely even feels like a Tim Burton movie, but Big Fish is one of the director's best",
-    "contentEncoded": "<p>When the conversation turns to <a href=\"https://www.polygon.com/frankenweenie-tim-burton-frankenstein-stop-motion-animation/\" target=\"_blank\">Tim Burton</a>’s best <a href=\"https://www.polygon.com/movies/\" target=\"_blank\">movies</a>, the same titles tend to surface: <a href=\"https://www.polygon.com/opinion/449228/beetlejuice-2-lydia-deetz-problem-winona-ryder/\" target=\"_blank\"><em>Beetlejuice</em></a>, his <a href=\"https://www.polygon.com/tim-burton-batman-revolution-riddler-book-excerpt/\" target=\"_blank\">Batman movies</a>, <a href=\"https://www.polygon.com/opinion/450444/tim-burton-autistic-neurodivergent-representation-beetlejuice/\" target=\"_blank\"><em>Edward Scissorhands</em></a>, <a href=\"https://www.polygon.com/35-years-ago-tim-burton-unleashed-his-most-personal-creation-with-edward-scissorhands/\" target=\"_blank\"><em>Ed Wood</em></a>, and <a href=\"https://www.polygon.com/tim-burton-criterion-collection-pee-wees-big-adventure/\" target=\"_blank\"><em>Pee-Wee’s Big Adventure</em></a>. Even <a href=\"https://www.polygon.com/deals/440535/nightmare-before-christmas-lego-release-date-price/\" target=\"_blank\"><em>The Nightmare Before Christmas</em></a> usually gets a mention, despite being directed by <a href=\"https://www.polygon.com/james-and-the-giant-peach-30-years/\" target=\"_blank\">Henry Selick</a>. Less likely to enter the discussion is <em>Big Fish</em>, Burton’s 2003 fantasy about a father whose life sounds too extraordinary to believe. That’s a shame, because it’s some of his very best work. It's also available to stream for free right now on YouTube and Tubi.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/mcdbifi_ec015.jpg",
-      "type": "image/jpeg",
-      "length": "675"
-    },
-    "decision": "toss",
-    "reason": "Streaming availability clickbait; not a prestige or anticipated project.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-06T09:46:35.770Z"
   }
 ]
