@@ -6,7 +6,19 @@
     <description>Articles the Polygon filter tossed, with reasons.</description>
     <atom:link href="https://tartick.github.io/polygon-filtered/rejected.xml" rel="self" type="application/rss+xml"/>
     <language>en-US</language>
-    <lastBuildDate>Mon, 07 Dec 2026 21:13:26 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 22:02:52 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[The Simpsons Officially Returns to Movie Theaters in 2027 to Battle The Simpsons]]></title>
+      <link>https://www.polygon.com/the-simpsons-movie-2-vs-the-future-2027/</link>
+      <guid isPermaLink="true">https://www.polygon.com/the-simpsons-movie-2-vs-the-future-2027/</guid>
+      <dc:creator><![CDATA[Michael McWhertor]]></dc:creator>
+      <pubDate>Mon, 07 Dec 2026 22:02:52 GMT</pubDate>
+      <category><![CDATA[News]]></category>
+      <category><![CDATA[The Simpsons]]></category>
+      <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-simpsons-will-return-to-theaters-_-september-2027-0-29-screenshot.jpeg" length="266" type="image/jpeg"/>
+      <description><![CDATA[[Filtered: Generic animated-series news; not prestige/genuinely anticipated project.] The Simpsons vs The Future: The Movie gets its first trailer and a new 2027 release date in the style of Avengers: Doomsday.]]></description>
+      <content:encoded><![CDATA[<p>Springfield's favorite family will return to movie theaters next year with the release of <em>The Simpsons vs The Future: The Movie</em>, and parent company Disney announced the sequel to <em>The Simpsons Movie</em> with — what else? — an <a href="https://www.polygon.com/avengers-doomsday/" target="_blank"><em>Avengers: Doomsday</em></a> parody trailer. The first trailer for <em>The Simpsons vs The Future: The Movie</em> reveals little about <a href="https://www.polygon.com/the-simpsons-legends-al-jean-and-mike-reiss-weigh-in-on-the-horror-sensation-obsession-being-inspired-by-one-of-their-episodes/" target="_blank">the Simpsons</a>' next theatrical outing, but does confirm a release date for the new animated film: Sept. 3, 2027.</p>]]></content:encoded>
+    </item>
     <item>
       <title><![CDATA[Clothing store locations and options in GTA 6]]></title>
       <link>https://www.polygon.com/gta-6-clothing-store-locations-stock/</link>
@@ -641,18 +653,6 @@
       <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jlee_261201_1001_petitp_outfit3.jpg" length="344" type="image/jpeg"/>
       <description><![CDATA[[Filtered: Rule: category &quot;Guides&quot;] Our guide lists the differences between the Hexia and Taffeh Galaxies in Petit Planet, so you can decide which you want to make your home in.]]></description>
       <content:encoded><![CDATA[<p>One of the earliest things you'll do in <a href="https://www.polygon.com/petit-planet/" target="_blank"><em>Petit Planet</em></a> is pick <strong>what galaxy you want your planet to be in: Hexia or Taffeh?</strong> These galaxies are quite different, and your choice will influence the early game for you. Don't be afraid of getting locked out of any content though, as the objects in both galaxies will become available to you later in the game.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[How to rob ATMs in GTA 6]]></title>
-      <link>https://www.polygon.com/gta-6-how-to-rob-atms-grand-theft-auto/</link>
-      <guid isPermaLink="true">https://www.polygon.com/gta-6-how-to-rob-atms-grand-theft-auto/</guid>
-      <dc:creator><![CDATA[Josh Broadwell]]></dc:creator>
-      <pubDate>Thu, 03 Dec 2026 22:40:30 GMT</pubDate>
-      <category><![CDATA[Guides]]></category>
-      <category><![CDATA[Grand Theft Auto 6]]></category>
-      <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-rob-atms.jpg" length="1132" type="image/jpeg"/>
-      <description><![CDATA[[Filtered: Rule: category &quot;Guides&quot;] Robbing ATMs in GTA 6 requires a special truck mod and an item to disable dye packs, but you can rob ATMs on foot, too]]></description>
-      <content:encoded><![CDATA[<p><strong>Robbing ATMs in <a href="https://www.polygon.com/gta-6-guides-walkthroughs-tips/" target="_blank"><em>Grand Theft Auto 6</em></a></strong> is something you'll eventually do as part of a mission, but it's not just for work. You can rob them for fun, too! Although to get the most out of it, you'll definitely want to complete the ATM robbery mission first. You'll also need a modified truck and, if you want to keep a clean criminal profile, a knack for reckless-but-not-homicidal driving.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
