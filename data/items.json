@@ -1,5 +1,241 @@
 [
   {
+    "guid": "https://www.polygon.com/spaceballs-2-the-new-one-sequel-first-trailer/",
+    "title": "Spaceballs 2’s First Official Trailer Takes Shots at Rise of Skywalker and Dune",
+    "link": "https://www.polygon.com/spaceballs-2-the-new-one-sequel-first-trailer/",
+    "creator": "Elijah Gonzalez",
+    "pubDate": "Wed, 09 Dec 2026 18:13:43 GMT",
+    "categories": [
+      "Movies",
+      "Spaceballs: The New One"
+    ],
+    "description": "Spaceballs: The New One just got its first reference-filled trailer, taking shots at Disney's Star War sequels, Dune, and James Cameron's Avatar.",
+    "contentEncoded": "<p>Move over, S<a href=\"http://polygon.com/star-wars\" target=\"_blank\">tar Wars</a>; it's time for <a href=\"https://www.polygon.com/spaceballs-sequel-title/\" target=\"_blank\">Spaceballs to make some money</a>. After <span style=\"box-sizing:border-box; margin:0px; padding:0px\">last year's <a href=\"https://www.polygon.com/spaceballs-2-cast-reveal-photo-star-wars-force-awakens/\" target=\"_blank\">announcement</a> that Mel Brooks was helming the long-awaited sequel, we finally have the first full trailer for <a href=\"https://www.polygon.com/spaceballs-2-official-descirption-poster-mocks-disney-star-wars/\" target=\"_blank\"><em>Spaceballs: The New One</em></a> — it’s</span>as tongue-in-cheek as you'd expect<em>.</em> The first teaser trailer for the second Spaceballs not only heralds the return of Rick Moranis to movies, it pokes fun at the Disney era of Star Wars and Denis Villenueve's Dune trilogy.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23113038/moranis_dark_helmet.jpg",
+      "type": "image/jpeg",
+      "length": "61125"
+    },
+    "decision": "toss",
+    "reason": "Star Wars comedy sequel; falls under franchise churn tossing rules.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-09T18:48:30.847Z"
+  },
+  {
+    "guid": "https://www.polygon.com/salt-and-sacrilege-announced-day-of-the-devs-co-op-crossplay/",
+    "title": "A Cult Classic Soulslike Series Officially Returns in 2027 With Full Co-Op and Crossplay",
+    "link": "https://www.polygon.com/salt-and-sacrilege-announced-day-of-the-devs-co-op-crossplay/",
+    "creator": "Elijah Gonzalez",
+    "pubDate": "Wed, 09 Dec 2026 18:01:05 GMT",
+    "categories": [
+      "Gaming",
+      "Salt and Sanctuary",
+      "Salt and Sacrifice"
+    ],
+    "description": "Ska Studios announced Salt and Sacrilege, the third game in the Dark Souls-inspired series, during today’s Day of the Devs presentation.",
+    "contentEncoded": "<p>We haven’t seen the last of <a href=\"https://www.polygon.com/game/salt-and-sanctuary/37804/\" target=\"_blank\"><em>Salt and Sanctuary</em></a>. During Wednesday's Day of the Devs: <a href=\"https://www.polygon.com/game-of-the-year-goty-game-awards-2026-frontrunners/\" target=\"_blank\">The Game Awards</a> Edition showcase, Ska Studios and Devoured Studios announced <em>Salt and Sacrilege</em>, the third entry in this <a href=\"https://www.polygon.com/23005255/elden-ring-similar-dissimilar-games-kirby-tunic-skyrim-zelda/\" target=\"_blank\">Dark Souls-inspired series</a>. The trailer makes this sequel seem every bit as edgy and gore-soaked as its predecessors, with plenty of blood splatters and gratuitous kill animations.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/salt-and-sacrilege-5.png",
+      "type": "image/jpeg",
+      "length": "7106"
+    },
+    "decision": "keep",
+    "reason": "Cult classic Soulslike series returns with announcement and details.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-09T18:48:30.847Z"
+  },
+  {
+    "guid": "https://www.polygon.com/pokemon-competitor-doke-v-pearl-abyss-gameplay-teaser-reveal/",
+    "title": "Crimson Desert Dev’s Pokémon Competitor Officially Comes Out of Hiding",
+    "link": "https://www.polygon.com/pokemon-competitor-doke-v-pearl-abyss-gameplay-teaser-reveal/",
+    "creator": "Willa Rowe",
+    "pubDate": "Wed, 09 Dec 2026 18:00:47 GMT",
+    "categories": [
+      "News",
+      "Crimson Desert",
+      "DokeV"
+    ],
+    "description": "Pokémon competitor DokeV, from Crimson Desert developer Pearl Abyss, sets gameplay reveal for right after The Game Awards",
+    "contentEncoded": "<p>The last time we saw <a href=\"https://www.polygon.com/22641702/dokev-pokemon-splatoon-open-world-mmo-gamescom-2021/\" target=\"_blank\"><em>DokeV</em></a>, Pearl Abyss' <a href=\"https://www.polygon.com/pokemon/\" target=\"_blank\">Pokémon</a> competitor, <span>was in 2021 at Gamescom.</span><span>Five years later, we are</span> finally set to learn more about the<em><a href=\"https://www.polygon.com/game/crimson-desert/40719/\" target=\"_blank\">Crimson Desert</a></em> developers' upcoming title. December is set to be a <a href=\"https://www.polygon.com/game-awards-2026-confirmed-announcements-reveals-witcher-4/\" target=\"_blank\">big month for announcements</a> with The Game Awards on <span>Thursday</span>. That is not the case for <em>DokeV </em>however, which will wait a few days to get away from the crowd of reveals during gaming's biggest night.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/dokv-hed-cropped.jpg",
+      "type": "image/jpeg",
+      "length": "2357"
+    },
+    "decision": "keep",
+    "reason": "New game announcement from major developer; legitimate gaming news.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-09T18:48:30.847Z"
+  },
+  {
+    "guid": "https://www.polygon.com/bad-magpie-day-devs-2026-free-demo/",
+    "title": "Untitled Goose Game Meets Zelda in a New Open-World Adventure With a Completely Free Demo",
+    "link": "https://www.polygon.com/bad-magpie-day-devs-2026-free-demo/",
+    "creator": "Willa Rowe",
+    "pubDate": "Wed, 09 Dec 2026 17:21:58 GMT",
+    "categories": [
+      "News",
+      "The Game Awards",
+      "Bad Magpie"
+    ],
+    "description": "Bad Magpie shows off charming Metroid-inspired bird mischief at Game Awards 2026 Day of the Devs",
+    "contentEncoded": "<p>Ahead of the <a href=\"https://www.polygon.com/game-of-the-year-goty-game-awards-2026-frontrunners/\" target=\"_blank\">Game Awards</a>, Day of the Devs returned for a winter edition to show off several upcoming indie games worth putting on your radar. Before Geoff Keighley's <a href=\"https://www.polygon.com/game-awards-2026-confirmed-announcements-reveals-witcher-4/\" target=\"_blank\">big show reveals updates</a> on <em>The Witcher 4, Resident Evil Veronica</em>, and more, <span>why not turn your attention to something a little more unique?</span> One standout title from the show was <em>Bad Magpie</em>, an open-world puzzle game that looks a lot like <span>what would happen if you combined <a href=\"https://www.polygon.com/game/untitled-goose-game/40172/\" target=\"_blank\"><em>Untitled Goose Game</em></a> with <em><a href=\"https://www.polygon.com/metroid-games-ranked-2025/\" target=\"_blank\">Metroid</a></em>or even <em>The Legend of Zelda</em></span>.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/02_starhub.png",
+      "type": "image/jpeg",
+      "length": "5647"
+    },
+    "decision": null,
+    "reason": "",
+    "decidedBy": null,
+    "firstSeen": "2026-12-09T18:48:30.847Z"
+  },
+  {
+    "guid": "https://www.polygon.com/twin-peaks-game-announced/",
+    "title": "Twin Peaks Is Finally Getting an Official Video Game",
+    "link": "https://www.polygon.com/twin-peaks-game-announced/",
+    "creator": "Elijah Gonzalez",
+    "pubDate": "Wed, 09 Dec 2026 17:19:02 GMT",
+    "categories": [
+      "Gaming",
+      "Twin Peaks"
+    ],
+    "description": "David Lynch's Twin Peaks is getting a game adaptation from Observer Interactive and PM Studios.",
+    "contentEncoded": "<p>After leaks and speculation, <span style=\"box-sizing:border-box; margin:0px; padding:0px\">the <a href=\"https://www.polygon.com/twin-peaks-video-game-leak-alleged-confirmation/\" target=\"_blank\">rumored <em>Twin Peaks</em> video game spinoff is real</a></span>. The U.K. studio Observer Interactive, PM Studios, and Paramount Games Studio have teamed up with the David Lynch estate for a <em>Twin Peaks</em> video game.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/2322026/twin-peaks.0.jpg",
+      "type": "image/jpeg",
+      "length": "295976"
+    },
+    "decision": "keep",
+    "reason": "Game-to-TV adaptation news from acclaimed series; substantial announcement.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-09T18:48:30.847Z"
+  },
+  {
+    "guid": "https://www.polygon.com/chums-day-of-the-devs-reveal/",
+    "title": "Big Walk Fans Are Getting a New Co-Op Horror Game That Turns Fishing Into a Nightmare",
+    "link": "https://www.polygon.com/chums-day-of-the-devs-reveal/",
+    "creator": "Giovanni Colantonio",
+    "pubDate": "Wed, 09 Dec 2026 17:15:32 GMT",
+    "categories": [
+      "News"
+    ],
+    "description": "Chums is a creepy and chaotic fishing game that supports up to eight players at once.",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/dosa-divas-review/\" target=\"_blank\"><em>Dosa Divas</em></a> and <a href=\"https://www.polygon.com/game/thirsty-suitors/519281/\" target=\"_blank\"><em>Thirsty Suitors</em></a> developer Outerloop Games is returning with a new release next year. Revealed during Wednesday's Day of the Dev streams, <em>Chums </em>is a creepy co-op fishing game scheduled to launch in the first quarter of 2027.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/chums-clown-fish.jpeg",
+      "type": "image/jpeg",
+      "length": "1132"
+    },
+    "decision": "keep",
+    "reason": "New horror game announcement; horror content is keep priority.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-09T18:48:30.847Z"
+  },
+  {
+    "guid": "https://www.polygon.com/day-of-the-devs-hoot-reveal-monument-valley-developer/",
+    "title": "Monument Valley Creators Unveil a New Cozy Game With a Pixar-Like Twist",
+    "link": "https://www.polygon.com/day-of-the-devs-hoot-reveal-monument-valley-developer/",
+    "creator": "Willa Rowe",
+    "pubDate": "Wed, 09 Dec 2026 17:10:33 GMT",
+    "categories": [
+      "News",
+      "Monument Valley",
+      "The Game Awards"
+    ],
+    "description": "Monument Valley developer reveals adventure game, Hoot, during Day of the Devs Game Awards 2026 edition",
+    "contentEncoded": "<p>Acclaimed developer ustwo games, best known for the <a href=\"https://www.polygon.com/game/monument-valley/35761/\" target=\"_blank\">Monument Valley</a> puzzle series, has revealed its next game during Day of the Devs: The Game Awards Edition 2026. <span>As the name suggests, <em>Hoot</em></span> will be an adventure game starring an owl that <span>seems to channel Pixar's charm</span>. <span>Rather than focusing on complex brain-teasers, <em>Hoot </em>centers on carrying out odd jobs</span> in the picturesque French countryside.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hoot-key-art.jpg",
+      "type": "image/jpeg",
+      "length": "414"
+    },
+    "decision": "keep",
+    "reason": "Established developer announces new cozy adventure game; solid gaming news.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-09T18:48:30.847Z"
+  },
+  {
+    "guid": "https://www.polygon.com/game-awards-one-more-thing-final-reveals/",
+    "title": "Every ‘One More Thing’ at The Game Awards Since 2014",
+    "link": "https://www.polygon.com/game-awards-one-more-thing-final-reveals/",
+    "creator": "Jen Glennon",
+    "pubDate": "Wed, 09 Dec 2026 17:00:18 GMT",
+    "categories": [
+      "Polygon Lists",
+      "The Game Awards",
+      "The Legend of Zelda: Breath of the Wild",
+      "Monster Hunter Wilds",
+      "Fast & Furious Crossroads",
+      "Highguard",
+      "The Walking Dead: Michonne",
+      "Metro Exodus",
+      "Persona 5",
+      "Super Smash Bros. Ultimate",
+      "Final Fantasy 16",
+      "Mass Effect: Andromeda",
+      "Intergalactic: The Heretic Prophet"
+    ],
+    "description": "The Game Awards final trailers are a condensed history of video games over the last 12 years",
+    "contentEncoded": "<p>Each year in December, <a href=\"https://www.polygon.com/game-awards-tga/\" target=\"_blank\">The Game Awards</a> celebrates the art of interactive entertainment. From solo-dev passion projects to massive AAA blockbusters, the ceremony honors a variety of creators across a broad swath of genres. But the trailers for brand-new games are the reason why the ceremony draws more than 100 million viewers each year. Over the last decade, The Game Awards has become the industry’s biggest reveal event, rivaling even the influence of E3 showcases in the 2000s and 2010s.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/11/game_awards_2024_logo.jpg",
+      "type": "image/jpeg",
+      "length": "2146828"
+    },
+    "decision": "toss",
+    "reason": "Nostalgia retrospective list of past Game Awards moments; filler list.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-09T18:48:30.847Z"
+  },
+  {
+    "guid": "https://www.polygon.com/ps-plus-game-catalog-december-2026-update/",
+    "title": "PlayStation Plus Officially Adds 2024's Game of the Year in December",
+    "link": "https://www.polygon.com/ps-plus-game-catalog-december-2026-update/",
+    "creator": "Austin Manchester",
+    "pubDate": "Wed, 09 Dec 2026 16:49:50 GMT",
+    "categories": [
+      "News",
+      "PlayStation",
+      "Astro Bot",
+      "Mass Effect: Legendary Edition"
+    ],
+    "description": "PlayStation adds new games each month to its PS Plus Games Catalog for subscribers to enjoy. Here's what Extra/Premium users get in December 2026.",
+    "contentEncoded": "<p>On Wednesday, Sony Interactive Entertainment <a href=\"https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">revealed</a> the lineup of games joining the <a href=\"http://polygon.com/playstation\" target=\"_blank\">PlayStation</a> Plus Game Catalog in December. <a href=\"https://www.polygon.com/game/astro-bot/445530/\" target=\"_blank\"><em>Astro Bot</em></a>, <a href=\"https://www.polygon.com/mass-effect-commander-shepard-jennifer-hale-mark-meer-interview-n7-day-2026/\" target=\"_blank\"><em>Mass Effect: Legendary Edition</em></a>, and more will be available to play on Sony's subscription service.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23592187/playstation_plus_stock.jpg",
+      "type": "image/jpeg",
+      "length": "495625"
+    },
+    "decision": "keep",
+    "reason": "PlayStation service update; relevant gaming platform/business news.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-09T18:48:30.847Z"
+  },
+  {
+    "guid": "https://www.polygon.com/pokemon-pokopia-acessory-how-to-get-dazzling-decorations/",
+    "title": "How to get accessories in Pokémon Pokopia",
+    "link": "https://www.polygon.com/pokemon-pokopia-acessory-how-to-get-dazzling-decorations/",
+    "creator": "Paulo Kawanishi",
+    "pubDate": "Wed, 09 Dec 2026 16:25:35 GMT",
+    "categories": [
+      "Guides",
+      "Pokemon Pokopia"
+    ],
+    "description": "In this guide, we explain how to get accessories in Pokémon Pokopia available for owners of the Dazzling Decorations DLC.",
+    "contentEncoded": "<p><strong>Accessories</strong> are cosmetic items in <a href=\"https://www.polygon.com/pokemon-pokopia/\" target=\"_blank\"><em>Pokémon Pokopia</em></a>. Unlike the regular clothes Ditto can wear, accessories allow you to further customize not only your own look, but also other Pokémon's style. This feature was added with the <em>Dazzling Decorations</em> paid DLC, and you unlock it after meeting Alcremie, also known as \"Galcremie.\"</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pokopia_guide_accessory_lead.jpg",
+      "type": "image/jpeg",
+      "length": "277"
+    },
+    "decision": "toss",
+    "reason": "Rule: category \"Guides\"",
+    "decidedBy": "rule",
+    "firstSeen": "2026-12-09T18:48:30.847Z"
+  },
+  {
     "guid": "https://www.polygon.com/petit-planet-codes-list-redeem-how-to/",
     "title": "All active Petit Planet codes list",
     "link": "https://www.polygon.com/petit-planet-codes-list-redeem-how-to/",
@@ -14857,117 +15093,5 @@
     "reason": "Merchandise retail story, not substantive game news.",
     "decidedBy": "claude",
     "firstSeen": "2026-11-09T20:38:45.374Z"
-  },
-  {
-    "guid": "https://www.polygon.com/zelda-ocarina-of-time-remake-ott-carpenter-locations-gerudo-fortress/",
-    "title": "All carpenter locations in Gerudo Fortress in Zelda Ocarina of Time",
-    "link": "https://www.polygon.com/zelda-ocarina-of-time-remake-ott-carpenter-locations-gerudo-fortress/",
-    "creator": "Paulo Kawanishi",
-    "pubDate": "Mon, 09 Nov 2026 18:45:03 GMT",
-    "categories": [
-      "Guides",
-      "The Legend of Zelda: Ocarina of Time"
-    ],
-    "description": "Here's where you can find all the carpenters in Gerudo Fortress in The Legend of Zelda: Ocarina of Time remake and the best route to reach each one.",
-    "contentEncoded": "<p>The Gerudo guards captured four <strong>carpenters</strong> at <strong>Gerudo Fortress</strong> in <a href=\"https://www.polygon.com/the-legend-of-zelda-ocarina-of-time-remake/\" target=\"_blank\"><em>The Legend of Zelda: Ocarina of Time</em></a> remake, and it's Link's job to rescue them. By heading <strong>west of Hyrule Field</strong>, you will enter Gerudo Valley. If you cross the broken bridge — which you can do by <a href=\"https://www.polygon.com/zelda-ocarina-of-time-remake-oot-epona-horse-how-to-get/\" target=\"_blank\">riding Epona</a> — you can talk to the Master Craftsman, who will ask Link to help his apprentices by sneaking into the fortress and releasing them.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zeldaootremake_guide_carpenters_lead.jpg",
-      "type": "image/jpeg",
-      "length": "251"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-09T20:38:45.374Z"
-  },
-  {
-    "guid": "https://www.polygon.com/zelda-ocarina-of-time-remake-horror/",
-    "title": "Zelda: Ocarina of Time Is Scarier Than Ever on Switch 2",
-    "link": "https://www.polygon.com/zelda-ocarina-of-time-remake-horror/",
-    "creator": "Giovanni Colantonio",
-    "pubDate": "Mon, 09 Nov 2026 18:30:17 GMT",
-    "categories": [
-      "Analysis",
-      "The Legend of Zelda: Ocarina of Time"
-    ],
-    "description": "The Legend of Zelda: Ocarina of Time's Switch 2 remake makes the Nintendo 64 classic creepier than ever.",
-    "contentEncoded": "<p>When I first encountered <a href=\"https://www.polygon.com/the-legend-of-zelda-ocarina-of-time-remake/\" target=\"_blank\"><em>The Legend of Zelda: Ocarina of Time</em></a> growing up, it scared the crap out of me. The screeching Redeads, the skittering spiders, the disembodied hands — it was basically a <a href=\"https://www.polygon.com/zelda-ocarina-of-time-horror-game/\" target=\"_blank\">horror movie</a> to a young kid’s eyes. I’m older and harder to spook now, of course, which means that I knew the Nintendo 64 game’s fresh Switch 2 remake was bound to hit differently. Surely I’d laugh at everything that used to creep me out and realize that I was scared of a glorified cartoon!</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zelda-ocarina-of-time-frozen-link.jpg",
-      "type": "image/jpeg",
-      "length": "214"
-    },
-    "decision": "keep",
-    "reason": "Game analysis about horror elements in Zelda remake.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-09T20:38:45.374Z"
-  },
-  {
-    "guid": "https://www.polygon.com/funniest-far-side-comics-about-elephants/",
-    "title": "7 Funniest 'Far Side' Comics About Elephants",
-    "link": "https://www.polygon.com/funniest-far-side-comics-about-elephants/",
-    "creator": "Adam Barnhardt",
-    "pubDate": "Mon, 09 Nov 2026 09:27:17 GMT",
-    "categories": [
-      "Comics",
-      "comic strip"
-    ],
-    "description": "A Far Side fan never forgets... about these elephant comic strips",
-    "contentEncoded": "<p>For as long as humans have been telling <a href=\"https://www.polygon.com/comics/\" target=\"_blank\">jokes</a>, elephants have made for unusually reliable punchlines. The metaphorical elephants in the room give comedians plenty to work with, but add in trunks, tusks, their reputation for never forgetting a moment, and the fact they look all around ridiculous trying to do anything remotely human, and there's practically an endless supply of material for elephant humor.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/far-side-elephant-phone.jpg",
-      "type": "image/jpeg",
-      "length": "1114"
-    },
-    "decision": "toss",
-    "reason": "Graphic novel excerpt/retrospective listicle, not substantive content.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-09T09:37:45.667Z"
-  },
-  {
-    "guid": "https://www.polygon.com/modern-fantasy-books-like-lord-of-the-rings/",
-    "title": "6 Modern Fantasy Books That Rival The Lord of the Rings",
-    "link": "https://www.polygon.com/modern-fantasy-books-like-lord-of-the-rings/",
-    "creator": "Ryan Epps",
-    "pubDate": "Mon, 09 Nov 2026 09:00:17 GMT",
-    "categories": [
-      "Polygon Lists",
-      "Books"
-    ],
-    "description": "From Brandon Sanderson's sprawling epics to ambitious new fantasy worlds, these six series give The Lord of the Rings a run for its money.",
-    "contentEncoded": "<p>J.R.R. Tolkien's <a href=\"https://www.polygon.com/lord-of-the-rings/\" target=\"_blank\"><em>The Lord of the Rings</em></a> remains one of the most remarkable achievements in fantasy literature. Through the sprawling world of Middle-earth, ancient civilizations, intricate mythology, and its unforgettable journey of friendship and sacrifice, Tolkien created a fictional landscape that feels as tangible as New York City. More than seven decades after its publication, the story of Frodo Baggins and the Fellowship continues to set the standard for epic fantasy, inspiring generations of authors to dream bigger and build worlds of their own.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22923785/4k_fellowship_movie_screencaps.com_10644.jpg",
-      "type": "image/jpeg",
-      "length": "444029"
-    },
-    "decision": "toss",
-    "reason": "Book promotion listicle outside gaming/horror focus.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-09T09:37:45.667Z"
-  },
-  {
-    "guid": "https://www.polygon.com/avatar-the-last-airbender-the-puppetmaster-bloodbending-19th-anniversary/",
-    "title": "19 Years Later, Avatar’s Most Terrifying Episode Changed the Franchise Forever",
-    "link": "https://www.polygon.com/avatar-the-last-airbender-the-puppetmaster-bloodbending-19th-anniversary/",
-    "creator": "Corey Plante",
-    "pubDate": "Mon, 09 Nov 2026 05:01:17 GMT",
-    "categories": [
-      "Analysis",
-      "Avatar: The Last Airbender",
-      "Fantasy",
-      "Animation"
-    ],
-    "description": "Avatar: The Last Airbender introduced bloodbending 19 years ago in “The Puppetmaster,” a terrifying episode whose legacy shaped The Legend of Korra.",
-    "contentEncoded": "<p>For much of <a href=\"https://www.polygon.com/avatar-last-airbender/\" target=\"_blank\"><em>Avatar: The Last Airbender</em></a>, waterbending seems like the most limited of the four elements for one practical reason: Its wielders need access to water. Firebenders generate their own flames. Earth is everywhere, and air is even more readily accessible. On her adventure with Aang, Katara is almost never separated from her water skin for this very reason. A waterbender in the desert is about as useful as a <a href=\"https://www.polygon.com/mtg-avatar-badgermole-cub/\" target=\"_blank\">badgermole cub</a> in a swimming pool.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/avatar-gang-scared-1.jpg",
-      "type": "image/jpeg",
-      "length": "145"
-    },
-    "decision": "toss",
-    "reason": "Nostalgia retrospective framing, not a new sequel/project announcement.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-09T09:37:45.667Z"
   }
 ]
