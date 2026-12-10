@@ -1,5 +1,235 @@
 [
   {
+    "guid": "https://www.polygon.com/frank-miller-best-comics/",
+    "title": "Batman: The Dark Knight Returns, Sin City, and 5 Other Essential Frank Miller Comics",
+    "link": "https://www.polygon.com/frank-miller-best-comics/",
+    "creator": "Thomas Hindmarch",
+    "pubDate": "Thu, 10 Dec 2026 05:00:17 GMT",
+    "categories": [
+      "Polygon Lists",
+      "Frank Miller's Sin City: A Dame to Kill For",
+      "Daredevil: Born Again",
+      "Batman"
+    ],
+    "description": "Ninjas, Amazons, samurai and a guy named Marv",
+    "contentEncoded": "<p><span>It is no exaggeration to say that</span> Frank Miller, who <a href=\"https://www.polygon.com/frank-miller-dead-marvel-dc-300-sin-city-dark-knight-returns/\" target=\"_blank\">died on Dec. 6</a>, was one of the most influential writers and artists of the 20th century. <span>It's impossible to imagine what Western comics would look like without Miller's contributions, from his unique noir-inspired art and dialogue (unsurprisingly,</span><a href=\"https://www.wired.com/2014/08/frank-miller-sin-city-a-dame-to-kill-for\" target=\"_blank\">he grew up reading Dashiell Hammett and Mickey Spillane</a><span>) to his work on major characters like Batman and Daredevil.</span> His style fit the '80s like a glove, and every gritty crime story in Western comics since Miller's heyday <span>has owed a creative debt to him</span>.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23336754/IMG_44A1ECBFD415_1.jpeg",
+      "type": "image/jpeg",
+      "length": "3821503"
+    },
+    "decision": "toss",
+    "reason": "Graphic novel excerpt and book promo list",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-10T08:11:44.896Z"
+  },
+  {
+    "guid": "https://www.polygon.com/mtg-best-green-cards-magic-the-gathering/",
+    "title": "10 Most Iconic Green Cards in Magic: The Gathering History",
+    "link": "https://www.polygon.com/mtg-best-green-cards-magic-the-gathering/",
+    "creator": "Ryan Epps",
+    "pubDate": "Thu, 10 Dec 2026 01:00:17 GMT",
+    "categories": [
+      "Polygon Lists",
+      "Magic: The Gathering"
+    ],
+    "description": "From sneaky combat tricks to board-shattering beasts, these 10 quintessential green cards show off Magic at its wildest.",
+    "contentEncoded": "<p>Green has always been one of the most straightforward colors in <a href=\"https://www.polygon.com/mtg-magic-the-gathering/\" target=\"_blank\"><em>Magic: The Gathering</em></a>, but that doesn't mean it lacks depth. It's the color of enormous creatures, explosive mana ramp, and spells that can turn an already thriving battlefield into an absolute nightmare for your opponent. Cards like <a href=\"https://scryfall.com/card/fdn/227/llanowar-elves\" target=\"_blank\">Llanowar Elves</a>, <a href=\"https://scryfall.com/card/2x2/156/rancor\" target=\"_blank\">Rancor</a>, and <a href=\"https://scryfall.com/card/mh1/175/regrowth\" target=\"_blank\">Regrowth</a> have been around since the game's early years, establishing an identity that subsequent generations of green cards continue to build upon. Whether you're accelerating into a massive creature or burying your opponent under an army of tokens, green has plenty of simultaneously exciting and terrifying ways to make its presence felt.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/giant-growth-art-mtg.jpg",
+      "type": "image/jpeg",
+      "length": "1142"
+    },
+    "decision": "keep",
+    "reason": "Rule: category \"Magic: The Gathering\"",
+    "decidedBy": "rule",
+    "firstSeen": "2026-12-10T08:11:44.896Z"
+  },
+  {
+    "guid": "https://www.polygon.com/video/the-moment-mandy-went-viral-gta-6/",
+    "title": "The moment Mandy went viral... - GTA 6",
+    "link": "https://www.polygon.com/video/the-moment-mandy-went-viral-gta-6/",
+    "creator": "Simone de Rochefort",
+    "pubDate": "Thu, 10 Dec 2026 00:22:55 GMT",
+    "categories": [
+      "No social",
+      "Grand Theft Auto 6"
+    ],
+    "description": "What's the magic behind Mandy? Just ask her voice actress, Lexi Shoaibi!",
+    "contentEncoded": "<p>What's the magic behind Mandy? Just ask her voice actress, Lexi Shoaibi!</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-moment-mandy-went-viral.png",
+      "type": "image/jpeg",
+      "length": "2381"
+    },
+    "decision": "keep",
+    "reason": "GTA 6 character voice actress feature; game news",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-10T08:11:44.896Z"
+  },
+  {
+    "guid": "https://www.polygon.com/inscryption-sequel-pony-island-2-release-date-2027/",
+    "title": "Inscryption Creator Reveals Spiritual Sequel Steam Release in April 2027",
+    "link": "https://www.polygon.com/inscryption-sequel-pony-island-2-release-date-2027/",
+    "creator": "Matt Patches",
+    "pubDate": "Wed, 09 Dec 2026 23:20:41 GMT",
+    "categories": [
+      "News",
+      "Pony Island 2: Panda Circus"
+    ],
+    "description": "Inscryption creator Daniel Mullins reveals new details on spiritual sequel Pony Island 2: Panda Circus at Day of the Devs.",
+    "contentEncoded": "<p>In announcing an April 2027 release date for his upcoming game <a href=\"https://www.polygon.com/pony-island-2-panda-circus-trailer/\" target=\"_blank\"><em>Pony Island 2: Panda Circus</em></a>, Daniel Mullins can’t help but admit that what he has created is a very… Daniel Mullins game. That might come off as vain if it were anyone else, but Mullins is a legit mad scientist and <em>Pony Island 2 </em>looks extreme in every sense of the word. As the people who named Mullins’ <em><a href=\"https://www.polygon.com/reviews/22787516/inscryption-review-no-spoilers-pc-horror-card-games/\" target=\"_blank\">Inscryption</a></em>the best game of 2021, we could not be more thrilled.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/baphomet_memory_3-1.png",
+      "type": "image/jpeg",
+      "length": "5149"
+    },
+    "decision": "keep",
+    "reason": "New game release date announcement and details",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-10T08:11:44.896Z"
+  },
+  {
+    "guid": "https://www.polygon.com/pokemon-pokopia-outfits-cosmetics-hair-unlock-locations/",
+    "title": "All outfits and how to unlock them in Pokémon Pokopia",
+    "link": "https://www.polygon.com/pokemon-pokopia-outfits-cosmetics-hair-unlock-locations/",
+    "creator": "Julia Lee",
+    "pubDate": "Wed, 09 Dec 2026 22:01:19 GMT",
+    "categories": [
+      "Guides",
+      "Pokemon Pokopia"
+    ],
+    "description": "If you want to fancy up your Ditto in Pokopia, here's where you can find the outfits and hairstyles around the island.",
+    "contentEncoded": "<p>If you want to <strong>customize </strong>your Ditto in <a href=\"https://www.polygon.com/pokemon-pokopia/\" target=\"_blank\"><em>Pokémon Pokopia</em></a>, you can find <strong>outfits </strong>and <strong>hairstyles </strong>around the deserted island to swap in to. Lots of these outfits will look familiar, as they're based off of gym leaders and trainers from previous games.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/obs64_2026-12-09_16-36-24.jpg",
+      "type": "image/jpeg",
+      "length": "360"
+    },
+    "decision": "toss",
+    "reason": "Rule: category \"Guides\"",
+    "decidedBy": "rule",
+    "firstSeen": "2026-12-10T08:11:44.896Z"
+  },
+  {
+    "guid": "https://www.polygon.com/dune-part-3-review/",
+    "title": "Goodbye Star Wars, the Greatest Sci-Fi Trilogy of All Time Has Officially Arrived",
+    "link": "https://www.polygon.com/dune-part-3-review/",
+    "creator": "Jake Kleinman",
+    "pubDate": "Wed, 09 Dec 2026 22:00:18 GMT",
+    "categories": [
+      "Reviews",
+      "Dune: Part Three",
+      "Star Wars",
+      "Sci-Fi",
+      "Dune: Part Two",
+      "Movies"
+    ],
+    "description": "Denis Villeneuve liberally adapts Frank Herbert's Dune: Messiah into a timely and awe-inspiring cinematic masterpiece with Dune: Part Three",
+    "contentEncoded": "<p>For half a century, Star Wars has been the ultimate benchmark when it comes to serialized sci-fi movies (especially the original trilogy, though the prequels have gone through a serious reappraisal in recent years). But with the release of <a href=\"https://www.polygon.com/dune-part-3/\" target=\"_blank\"><em>Dune: Part Three</em></a>, which concludes a story Villeneuve kicked off five years ago, the director makes a serious play for the title of best sci-fi trilogy of all time. Dune probably won't launch a franchise on the astronomical scale of the one Lucas created, but as a collection of three movies set against the backdrop of an epic, intergenerational space opera, I'm ready to proclaim that the torch has been passed.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/dune.jpeg",
+      "type": "image/jpeg",
+      "length": "331"
+    },
+    "decision": "keep",
+    "reason": "Prestige film review; Denis Villeneuve project",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-10T08:11:44.896Z"
+  },
+  {
+    "guid": "https://www.polygon.com/avengers-doomsday-spoilers-russo-brothers-marvel/",
+    "title": "Avengers: Doomsday Directors Make Official Spoiler Plea to Fans Ahead of Release",
+    "link": "https://www.polygon.com/avengers-doomsday-spoilers-russo-brothers-marvel/",
+    "creator": "Jackie Willis",
+    "pubDate": "Wed, 09 Dec 2026 21:54:29 GMT",
+    "categories": [
+      "News",
+      "Avengers: Doomsday"
+    ],
+    "description": "The Russo brothers call on fans to keep 'Avengers: Doomsday' secrets ahead of its release on Dec. 18.",
+    "contentEncoded": "<p>Directors <a href=\"https://www.polygon.com/avengers-doomsday-filming-unfinished-script-russo-brothers/\" target=\"_blank\">Joe and Anthony Russo</a> have one big concern in the lead-up to the release of <a href=\"https://www.polygon.com/avengers-doomsday/\" target=\"_blank\"><em>Avengers: Doomsday</em></a> on Dec. 18. As anticipation continues to build for the movie — with fan events already taking place and potential spoilers circulating online — the filmmakers shared an open letter on <a href=\"https://www.instagram.com/p/DguGuEJR7Wb/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Instagram</a> with a big ask of \"the greatest fans in the world.\"</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/image-1.jpg",
+      "type": "image/jpeg",
+      "length": "194"
+    },
+    "decision": "toss",
+    "reason": "Marvel franchise casting/set gossip; big-franchise churn",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-10T08:11:44.896Z"
+  },
+  {
+    "guid": "https://www.polygon.com/call-of-juarez-gunslinger-free-steam-december-2026/",
+    "title": "Steam Officially Makes 9/10 Wild West Shooter Free to Keep Forever",
+    "link": "https://www.polygon.com/call-of-juarez-gunslinger-free-steam-december-2026/",
+    "creator": "Sam Hill",
+    "pubDate": "Wed, 09 Dec 2026 21:16:04 GMT",
+    "categories": [
+      "Gaming",
+      "Call of Juarez: Gunslinger",
+      "Steam"
+    ],
+    "description": "Steam is giving away Call of Juarez: Gunslinger for free, and you can keep it forever. Here’s how to claim it.",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/game/red-dead-redemption-2/39461/\" target=\"_blank\"><em>Red Dead Redemption 2</em></a> may have set the standard for sprawling, lived-in Wild West games, but some of the genre's best moments come from games that are much smaller, louder, and stranger. <a href=\"https://store.steampowered.com/app/204450/Call_of_Juarez_Gunslinger/\" rel=\"noopener noreferrer\" target=\"_blank\">Call of Juarez: Gunslinger</a>, Techland's stylish first-person shooter, is one of them, and it's free to claim on Steam right now. Anyone who grabs it before the deadline gets to keep it permanently, no strings attached.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/call-of-juarez-gunslinger-1.jpg",
+      "type": "image/jpeg",
+      "length": "884"
+    },
+    "decision": "keep",
+    "reason": "Free game offer; video game news",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-10T08:11:44.896Z"
+  },
+  {
+    "guid": "https://www.polygon.com/minecraft-movie-streaming-leaving-peacock-december-2026/",
+    "title": "2025's $960 Million Gaming Blockbuster Is Officially Leaving Peacock",
+    "link": "https://www.polygon.com/minecraft-movie-streaming-leaving-peacock-december-2026/",
+    "creator": "Sam Hill",
+    "pubDate": "Wed, 09 Dec 2026 21:02:40 GMT",
+    "categories": [
+      "Movies",
+      "Minecraft",
+      "A Minecraft Movie",
+      "A Minecraft Movie Squared"
+    ],
+    "description": "Peacock subscribers have until Dec. 19 to watch A Minecraft Movie, the near-$1 billion video game hit with Jack Black and Jason Momoa.",
+    "contentEncoded": "<p>Video game movies are having a moment. <a href=\"https://www.polygon.com/super-mario-galaxy-movie-review/\" target=\"_blank\"><em>The Super Mario Galaxy Movie</em></a>, the <a href=\"https://www.polygon.com/tag/sonic-the-hedgehog/\" target=\"_blank\"><em>Sonic the Hedgehog</em></a> trilogy, and the <a href=\"https://www.polygon.com/tag/five-nights-at-freddys/\" target=\"_blank\"><em>Five Nights at Freddy's</em></a> films have turned game adaptations into reliable box office events. One of the biggest hits of the bunch, a blocky, meme-fueled blockbuster that had audiences chanting along in theaters, is about to disappear from Peacock.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/minecraft-movie.jpg",
+      "type": "image/jpeg",
+      "length": "1461"
+    },
+    "decision": "toss",
+    "reason": "Rule: streaming clickbait headline",
+    "decidedBy": "rule",
+    "firstSeen": "2026-12-10T08:11:44.896Z"
+  },
+  {
+    "guid": "https://www.polygon.com/final-fantasy-17-game-awards-tga-2026/",
+    "title": "3 Reasons Final Fantasy 17 Won't Show Up at The Game Awards 2026",
+    "link": "https://www.polygon.com/final-fantasy-17-game-awards-tga-2026/",
+    "creator": "Jen Glennon",
+    "pubDate": "Wed, 09 Dec 2026 21:00:18 GMT",
+    "categories": [
+      "Analysis",
+      "The Game Awards",
+      "Final Fantasy"
+    ],
+    "description": "A viral internet rumor claims Square Enix will reveal the next Final Fantasy game on Dec. 10, but we're not convinced",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/final-fantasy/\" target=\"_blank\">Final Fantasy</a> is in a perpetual state of reinvention. <a href=\"https://www.polygon.com/game/final-fantasy-16/40704/\" target=\"_blank\"><em>Final Fantasy 16</em></a> took inspiration from character action games like <em>God of War </em>and <em>Devil May Cry</em>. <a href=\"https://www.polygon.com/game/final-fantasy-15/3676/\" target=\"_blank\"><em>Final Fantasy 15</em></a> was an all-boys road trip that centered on exploring an expansive open world. Before that, <a href=\"https://www.polygon.com/ffxiv-guides-ff14-final-fantasy-14-online/\" target=\"_blank\"><em>Final Fantasy 14</em></a> had a disastrous launch but miraculously went on to reinvent the massively multiplayer online RPG. <span>Given how many different directions the series has taken in recent years</span>, it's only natural to wonder what Square Enix has planned next. Earlier this week, a viral rumor took social media by storm, claiming that <a href=\"https://x.com/SekritFW/status/2129633480342372810\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><em>Final Fantasy 17 </em>would be revealed</a> at The Game Awards on Dec. 10. The original Reddit post has since been removed, but that hasn't stopped the hype train from leaving the station. </p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/screenshot-2026-04-09-at-11-26-46-am-1.jpg",
+      "type": "image/jpeg",
+      "length": "435"
+    },
+    "decision": "keep",
+    "reason": "Final Fantasy announcement analysis; game industry news",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-10T08:11:44.896Z"
+  },
+  {
     "guid": "https://www.polygon.com/spaceballs-2-the-new-one-sequel-first-trailer/",
     "title": "Spaceballs 2’s First Official Trailer Takes Shots at Rise of Skywalker and Dune",
     "link": "https://www.polygon.com/spaceballs-2-the-new-one-sequel-first-trailer/",
@@ -85,9 +315,9 @@
       "type": "image/jpeg",
       "length": "5647"
     },
-    "decision": null,
-    "reason": "",
-    "decidedBy": null,
+    "decision": "keep",
+    "reason": "New game announcement with free demo; adventure gameplay features",
+    "decidedBy": "claude",
     "firstSeen": "2026-12-09T18:48:30.847Z"
   },
   {
@@ -14693,405 +14923,5 @@
     "reason": "Retrospective list of old comic strips, not game/horror related.",
     "decidedBy": "claude",
     "firstSeen": "2026-11-10T11:40:17.674Z"
-  },
-  {
-    "guid": "https://www.polygon.com/settlers-of-catan-movie-netflix-directors/",
-    "title": "The Settlers of Catan Movie Has Finally Found Its Directors",
-    "link": "https://www.polygon.com/settlers-of-catan-movie-netflix-directors/",
-    "creator": "Sam Hill",
-    "pubDate": "Tue, 10 Nov 2026 02:53:02 GMT",
-    "categories": [
-      "Movies"
-    ],
-    "description": "Netflix has tapped Aaron and Adam Nee to direct its live-action Catan adaptation based on the best-selling board game.",
-    "contentEncoded": "<p>Netflix's upcoming adaptation of <a href=\"https://www.polygon.com/game/catan/5601/\" target=\"_blank\"><em>The Settlers of Catan</em></a> is starting to take shape, with the popular board game officially one step closer to becoming a live-action movie. The streaming service has tapped a film-making duo to director the film — the first official move from the project since it was announced.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/3426134/catan.0.jpg",
-      "type": "image/jpeg",
-      "length": "269666"
-    },
-    "decision": "toss",
-    "reason": "Casual adaptation casting news without substantial prestige elements.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-10T03:25:13.202Z"
-  },
-  {
-    "guid": "https://www.polygon.com/the-visit-free-on-youtube/",
-    "title": "M. Night Shyamalan's The Visit: Now Free on YouTube",
-    "link": "https://www.polygon.com/the-visit-free-on-youtube/",
-    "creator": "Rachel Tolleson",
-    "pubDate": "Tue, 10 Nov 2026 02:30:17 GMT",
-    "categories": [
-      "No social",
-      "Movies",
-      "The Visit"
-    ],
-    "description": "Revisit M. Night Shyamalan's underrated horror film, The Visit, now streaming free on YouTube. Don't miss it!",
-    "contentEncoded": "<p>Though Halloween is over, that doesn't mean that <a href=\"https://www.polygon.com/horror/\" target=\"_blank\">horror movies</a> need to be put on the shelf until next year. In fact, it could even be argued that November is a perfect time to continue watching them. Writer/director M. Night Shyamalan has no shortage of horror films that can work in the chilly, dreary days of November, such as 2004's <em>The Village</em>. But an underrated 2015 found-footage horror film manages to cement itself in Shyamalan's filmography as one of his greatest unexpected achievements.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/mcdvisi_ec068-1.jpg",
-      "type": "image/jpeg",
-      "length": "702"
-    },
-    "decision": "toss",
-    "reason": "Rule: streaming clickbait headline",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-10T03:25:13.202Z"
-  },
-  {
-    "guid": "https://www.polygon.com/zelda-ocarina-of-time-remake-richard-lives/",
-    "title": "Zelda: Ocarina of Time Remake Gives Its Best Boy the Happy Ending He Deserved Decades Ago",
-    "link": "https://www.polygon.com/zelda-ocarina-of-time-remake-richard-lives/",
-    "creator": "Josh Broadwell",
-    "pubDate": "Mon, 09 Nov 2026 23:00:17 GMT",
-    "categories": [
-      "Opinion",
-      "The Legend of Zelda: Ocarina of Time"
-    ],
-    "description": "The Legend of Zelda: Ocarina of Time remake on Switch 2 makes a small, but welcome change to the fate of Richard the dog",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/the-legend-of-zelda-ocarina-of-time-remake/\" target=\"_blank\"><em>The Legend of Zelda: Ocarina of Time</em></a> is a <a href=\"https://www.polygon.com/the-legend-of-zelda-ocarina-of-time-switch-2-review/\" target=\"_blank\">mostly faithful remake</a>, true, but there's a generous handful of tweaks and expansions that fill out this version of Hyrule beautifully. Most of those changes are grim. This game is <em>sad</em> — if speaking to the Kokiri after clearing The Great Deku Tree dungeon didn't clue you in on that, just chat to people with the Mask of Truth on — and it wants you to be sad too. One of these changes flies in the face of misery and is defiantly happy, though, and it involves the game's bestest boy: <a href=\"https://www.polygon.com/zelda-ocarina-of-time-remake-oot-richard-dog-location-how-to-find/\" target=\"_blank\">Richard</a>.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ocarina-of-time-richard-lives.jpg",
-      "type": "image/jpeg",
-      "length": "519"
-    },
-    "decision": "keep",
-    "reason": "Zelda game remake news and analysis piece.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-10T03:25:13.202Z"
-  },
-  {
-    "guid": "https://www.polygon.com/zelda-ocarina-of-time-remake-oot-biggorons-sword-how-to-get/",
-    "title": "How to get the Biggoron Sword in Ocarina of Time",
-    "link": "https://www.polygon.com/zelda-ocarina-of-time-remake-oot-biggorons-sword-how-to-get/",
-    "creator": "Johnny Yu",
-    "pubDate": "Mon, 09 Nov 2026 21:50:25 GMT",
-    "categories": [
-      "Guides",
-      "The Legend of Zelda: Ocarina of Time"
-    ],
-    "description": "The Biggoron Sword is the reward for the \"From a Pocket Egg Comes...\" quest in Ocarina of Time. Here's how to complete the quest and get the sword.",
-    "contentEncoded": "<p><strong>Biggoron's Sword</strong> is the strongest sword in <a href=\"https://www.polygon.com/the-legend-of-zelda-ocarina-of-time-remake/\" target=\"_blank\"><em>The Legend of Zelda: Ocarina of Time</em></a> remake. However, it's also the most time-consuming weapon to get in the entire game.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/biggoron-sword_oot.jpg",
-      "type": "image/jpeg",
-      "length": "606"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-10T03:25:13.202Z"
-  },
-  {
-    "guid": "https://www.polygon.com/hbo-max-paramount-plus-streaming-bundle-launching-2027/",
-    "title": "HBO Max-Paramount Plus Bundle Officially Confirmed for 2027",
-    "link": "https://www.polygon.com/hbo-max-paramount-plus-streaming-bundle-launching-2027/",
-    "creator": "Sam Hill",
-    "pubDate": "Mon, 09 Nov 2026 21:49:51 GMT",
-    "categories": [
-      "TV",
-      "House of the Dragon",
-      "Lanterns",
-      "Lioness"
-    ],
-    "description": "HBO Max and Paramount+ are launching a streaming bundle in early 2027, bringing two major services together for subscribers.",
-    "contentEncoded": "<p>HBO Max and Paramount Plus are officially joining forces, with a new streaming bundle set to launch in early 2027. Skydance Corporation, which completed <a href=\"https://variety.com/2026/film/news/timeline-paramount-warner-bros-merger-skydance-1236895020/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">its acquisition of Warner Bros. Discovery</a> in October, confirmed the plans in its third-quarter shareholder letter on Monday.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/ulf-tames-silverwing-and-rides-into-kingslanding-to-bait-aemond-hod-s2-episode-7-1-31-screenshot.png",
-      "type": "image/jpeg",
-      "length": "244"
-    },
-    "decision": "toss",
-    "reason": "Generic streaming business news, not game or prestige content.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-10T03:25:13.202Z"
-  },
-  {
-    "guid": "https://www.polygon.com/best-2026-games-so-far/",
-    "title": "The Best New Video Games of 2026 (So Far)",
-    "link": "https://www.polygon.com/best-2026-games-so-far/",
-    "creator": "Giovanni Colantonio",
-    "pubDate": "Mon, 09 Nov 2026 21:46:48 GMT",
-    "categories": [
-      "Opinion",
-      "Nintendo",
-      "xbox",
-      "PlayStation",
-      "PC"
-    ],
-    "description": "Before GOTY season approaches, take a look back at some of the best games of 2026, from Cairn to Fire Emblem: Fortune's Weave.",
-    "contentEncoded": "<p>It's hard to believe, but 2026 is winding down. Well, maybe that's easy to believe if you remember that <em>Code Vein 2</em> and <em>Highguard </em>kicked off the year in January, and both now feel like ancient history. We're getting closer to putting together our year-end game of the year come December, but there's still a long road until then. We're still catching up on a busy year of games, from big-budget hits to indie hidden gems. Oh, and there's still this little game called <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> to consider.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/fire-emblem-fortune-s-weave-theodora.avif",
-      "type": "image/jpeg",
-      "length": "53"
-    },
-    "decision": "keep",
-    "reason": "Best games roundup with genuine game recommendations and analysis.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-10T03:25:13.202Z"
-  },
-  {
-    "guid": "https://www.polygon.com/superman-2-man-of-tomorrow-wonder-woman-adria-arjona/",
-    "title": "Superman Sequel Will Officially Introduce the DCU’s Wonder Woman, Report Says",
-    "link": "https://www.polygon.com/superman-2-man-of-tomorrow-wonder-woman-adria-arjona/",
-    "creator": "Austin Manchester",
-    "pubDate": "Mon, 09 Nov 2026 21:12:33 GMT",
-    "categories": [
-      "News",
-      "DC Universe",
-      "Man of Tomorrow",
-      "Movies"
-    ],
-    "description": "James Gunn has stepped down from a leadership role at DC, but is still wrapping up Man of Tomorrow. A new report claims Wonder Woman will be in it.",
-    "contentEncoded": "<p>On Monday, James Gunn and Peter Safran <a href=\"https://www.polygon.com/dc-studios-james-gunn-peter-safran-jeremy-latcham-skydance/\" target=\"_blank\">stepped down from their leadership roles at DC Studios</a>. Skydance — which recently finalized its acquisition of DC parent company Warner Bros. Discovery — tapped Jeremy Latcham to lead <a href=\"http://polygon.com/dc?_gl=1*1a4k8ym*_ga*MTI2MDMyNTA1MC4xNzkyNjczMzQ4*_ga_3RRF1V8L1B*czE3OTQyNTQ4MDkkbzU3JGcxJHQxNzk0MjU3Mjc1JGoyMyRsMCRoMA..\" target=\"_blank\">DC</a>. He used to work at Marvel Studios, and coincidentally was a producer on Gunn's <em>Guardians of the Galaxy</em>.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/wonder-woman-alex-ross-dc.jpg",
-      "type": "image/jpeg",
-      "length": "473"
-    },
-    "decision": "toss",
-    "reason": "DC casting gossip; big-franchise churn Steven tosses consistently.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-10T03:25:13.202Z"
-  },
-  {
-    "guid": "https://www.polygon.com/zelda-ocarina-of-time-remake-oot-golden-scale-how-to-get-fishing-pond/",
-    "title": "How to get the Golden Scale in Zelda Ocarina of Time",
-    "link": "https://www.polygon.com/zelda-ocarina-of-time-remake-oot-golden-scale-how-to-get-fishing-pond/",
-    "creator": "Paulo Kawanishi",
-    "pubDate": "Mon, 09 Nov 2026 21:05:23 GMT",
-    "categories": [
-      "Guides",
-      "The Legend of Zelda: Ocarina of Time"
-    ],
-    "description": "Here's how you obtain the Golden Scale in The Legend of Zelda: Ocarina of Time remake, the item you need to dive deeper.",
-    "contentEncoded": "<p>The<strong> Golden Scale</strong> is a unique item in <a href=\"https://www.polygon.com/the-legend-of-zelda-ocarina-of-time-remake/\" target=\"_blank\"><em>The Legend of Zelda: Ocarina of Time</em></a> remake that allows Link to dive deeper. You can consider it an upgrade to the Silver Scale, an item that you obtain as young Link as you try to <a href=\"https://www.polygon.com/zelda-ocarina-of-time-oot-princess-ruto-location/\" target=\"_blank\">find Princess Ruto</a>. However, unlike the Silver Scale, you can only get the Golden Scale after becoming <strong>adult Link</strong>.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zeldaootremake_guide_goldscale_lead.jpg",
-      "type": "image/jpeg",
-      "length": "327"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-10T03:25:13.202Z"
-  },
-  {
-    "guid": "https://www.polygon.com/zelda-ocarina-time-forest-temple-little-women/",
-    "title": "Zelda: Ocarina of Time’s Coolest Dungeon Hides a Secret Tribute to a Beloved Classic",
-    "link": "https://www.polygon.com/zelda-ocarina-time-forest-temple-little-women/",
-    "creator": "Jen Glennon",
-    "pubDate": "Mon, 09 Nov 2026 21:05:21 GMT",
-    "categories": [
-      "Culture",
-      "The Legend of Zelda: Ocarina of Time"
-    ],
-    "description": "Nintendo's latest Zelda remake contains a clear reference to a coming-of-age-classic of American literature",
-    "contentEncoded": "<p>Nintendo's highly anticipated remake of <a href=\"https://www.polygon.com/the-legend-of-zelda-ocarina-of-time-remake/\" target=\"_blank\"><em>The Legend of Zelda: Ocarina of Time</em></a> is finally here, and millions of players are reliving their childhood adventures or experiencing Link's journey for the very first time. Though the Nintendo 64 game has received a dramatic visual glow-up for the <a href=\"https://www.polygon.com/nintendo-switch-2/\" target=\"_blank\">Switch 2</a>, the remake meticulously preserves the spirit of the original — including an extended reference to a classic American novel that even <em>Ocarina</em> diehards may have missed the first time around.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/screenshot-2026-11-09-at-12-26-53-pm.jpg",
-      "type": "image/jpeg",
-      "length": "405"
-    },
-    "decision": "keep",
-    "reason": "Zelda game analysis with cultural references and deep-dive elements.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-10T03:25:13.202Z"
-  },
-  {
-    "guid": "https://www.polygon.com/deaths-door-five-year-anniversary-retrospective/",
-    "title": "Zelda: Ocarina of Time’s Best Replacement Has 11,000+ ‘Very Positive’ Reviews on Steam",
-    "link": "https://www.polygon.com/deaths-door-five-year-anniversary-retrospective/",
-    "creator": "Austin Manchester",
-    "pubDate": "Mon, 09 Nov 2026 20:00:17 GMT",
-    "categories": [
-      "What to Play",
-      "Death's Door",
-      "Nintendo",
-      "PlayStation",
-      "xbox",
-      "PC"
-    ],
-    "description": "Death's Door turns five years old this year, and it's still one of the best games like The Legend of Zelda around.",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/the-legend-of-zelda-ocarina-of-time-remake/\" target=\"_blank\"><em>The Legend of Zelda: Ocarina of Time</em> remake</a> was released last week, nearly three decades after the original came to Nintendo 64. Plenty of newcomers are discovering the <a href=\"https://www.polygon.com/the-legend-of-zelda-ocarina-of-time-switch-2-review/\" target=\"_blank\">greatest game ever</a> for the <a href=\"https://www.polygon.com/zelda-ocarina-of-time-first-time-newcomers/\" target=\"_blank\">first time</a> (raises hand) on <a href=\"https://www.polygon.com/nintendo-switch-2/\" target=\"_blank\">Nintendo Switch 2</a>. However, as it’s a Switch 2 exclusive, plenty of gamers might be left feeling like Squidward watching everyone else have fun and frolic in Hyrule.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2025/01/death-s-door-press-image-3.jpg",
-      "type": "image/jpeg",
-      "length": "340"
-    },
-    "decision": "keep",
-    "reason": "Game recommendation and analysis of a well-reviewed indie game.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-09T20:38:45.374Z"
-  },
-  {
-    "guid": "https://www.polygon.com/zelda-games-all-ranked/",
-    "title": "Every Legend of Zelda Game, Ranked",
-    "link": "https://www.polygon.com/zelda-games-all-ranked/",
-    "creator": "",
-    "pubDate": "Mon, 09 Nov 2026 19:52:56 GMT",
-    "categories": [
-      "Polygon Lists",
-      "The Legend of Zelda",
-      "Nintendo",
-      "Nintendo Switch 2",
-      "The Legend of Zelda: Ocarina of Time"
-    ],
-    "description": "Polygon ranks all the mainline games in Nintendo's Zelda series, including the 2026 Switch 2 remake of Ocarina of Time",
-    "contentEncoded": "<p>Created by the great Shigeru Miyamoto in the 1980s as an expression of his childhood love of exploring without a map, Zelda has always held a revered position in gaming culture, although it never quite enjoyed popular success to match — not, that is, until its unlikely rebirth in 2017, thanks to the runaway success of the Nintendo Switch and the revolutionary design of <a href=\"https://www.polygon.com/game/the-legend-of-zelda-breath-of-the-wild/8645/\" target=\"_blank\"><em>Breath of the Wild</em></a>.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25181512/NintendoSwitch_TLOZBreathoftheWild_artwork_illustration_01.jpg",
-      "type": "image/jpeg",
-      "length": "12894808"
-    },
-    "decision": "keep",
-    "reason": "Game rankings and analysis, relevant to Zelda news and Switch 2 remake.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-09T20:38:45.374Z"
-  },
-  {
-    "guid": "https://www.polygon.com/zelda-ocarina-of-time-business-scrub-password/",
-    "title": "What is the Business Scrub password in Zelda Ocarina of Time?",
-    "link": "https://www.polygon.com/zelda-ocarina-of-time-business-scrub-password/",
-    "creator": "Josh Broadwell",
-    "pubDate": "Mon, 09 Nov 2026 19:33:50 GMT",
-    "categories": [
-      "Guides",
-      "The Legend of Zelda: Ocarina of Time"
-    ],
-    "description": "Zelda Ocarina of Time's Business Scrub password is hard to find and tricky to use, but the reward is worth the effort",
-    "contentEncoded": "<p>Getting the <strong>Business Scrub password</strong> in <a href=\"https://www.polygon.com/the-legend-of-zelda-ocarina-of-time-remake/\" target=\"_blank\"><em>The Legend of Zelda: Ocarina of Time</em></a> remake is one of the trickier side quests you can tackle. It involves a bit of time travel, which means finding the password is something you can't do until roughly the middle of the game. However, it's worth the trouble, as the entrepreneurial little scrub has a very important item for you.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ocarina-of-time-business-scrub-password.jpg",
-      "type": "image/jpeg",
-      "length": "433"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-09T20:38:45.374Z"
-  },
-  {
-    "guid": "https://www.polygon.com/hollow-knight-silksong-free-dlc-rumor/",
-    "title": "Even More Free DLC for Hollow Knight: Silksong Might Be on the Way",
-    "link": "https://www.polygon.com/hollow-knight-silksong-free-dlc-rumor/",
-    "creator": "Austin Manchester",
-    "pubDate": "Mon, 09 Nov 2026 19:20:53 GMT",
-    "categories": [
-      "News",
-      "Hollow Knight",
-      "Hollow Knight: Silksong",
-      "Nintendo",
-      "PlayStation",
-      "xbox",
-      "PC"
-    ],
-    "description": "The physical edition of Hollow Knight: Silksong indicate that free DLC might be on the way as well as additional \"giant\" expansions.",
-    "contentEncoded": "<p>After approximately 100 years of waiting, <a href=\"https://www.polygon.com/game/hollow-knight-silksong/503731/\" target=\"_blank\"><em>Hollow Knight: Silksong</em></a> was released last fall. Players were eager to jump into it as <em>Silksong</em> hit a peak of <a href=\"https://steamdb.info/app/1030300/charts/#max\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">nearly 600,000 concurrent players</a> on Steam alone. Critics adored it too as <em>Silksong</em> was nominated for several end-of-year awards and won a handful of them, such as Best Action/Adventure Game at <a href=\"https://www.polygon.com/the-game-awards-2025-all-winners/\" target=\"_blank\">The Game Awards</a>. Around that time, Team Cherry announced it was working on a new <em>Silksong</em> expansion called <a href=\"https://www.polygon.com/hollow-knight-silksong-free-dlc-sea-of-sorrow-expansion/\" target=\"_blank\"><em>Sea of Sorrow</em></a>.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/hollow-knight-silksong-sea-sorrow.png",
-      "type": "image/jpeg",
-      "length": "2184"
-    },
-    "decision": "keep",
-    "reason": "Video game news about DLC and expansions for a major release.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-09T20:38:45.374Z"
-  },
-  {
-    "guid": "https://www.polygon.com/pokemon-tcg-price-increase-packs-cost-tpc-ex-set-release-date/",
-    "title": "A Major 2027 Pokémon TCG Change Could Be Bad News For Everyone",
-    "link": "https://www.polygon.com/pokemon-tcg-price-increase-packs-cost-tpc-ex-set-release-date/",
-    "creator": "Patricia Hernandez",
-    "pubDate": "Mon, 09 Nov 2026 19:14:49 GMT",
-    "categories": [
-      "News",
-      "Pokemon",
-      "Pokemon Trading Card Game"
-    ],
-    "description": "Pokémon fans are already paying outrageous prices for new products, but regional changes alongside TPC's investments don't bode well",
-    "contentEncoded": "<p>Being a <a href=\"https://www.polygon.com/pokemon/\" target=\"_blank\">Pokémon</a> Trading Card Game fan is tough on wallets. Major retailers like <a href=\"https://www.polygon.com/target-pokemon-drawing-30th-anniversary-booster-bundle-tcg-how-to-enter/\" target=\"_blank\">Target</a> and <a href=\"https://www.polygon.com/walmart-pokemon-30th-anniversary-tcg-card-release-raffle-drawing-when-what/\" target=\"_blank\">Walmart </a>charge more than the manufacturer's retail price; stores like Best Buy, which stick to MSRP, are extremely competitive. Increased vendor prices and <a href=\"https://www.polygon.com/pokemon-30th-anniversary-upc-ultra-premium-preorder-target-walmart-prices/\" target=\"_blank\">extraordinary resale price gouging</a> are pushing more card shops to sell TCG products for or above market rates. And now, Pokémon fans are starting to fear that the hobby's pricing is about to get even worse across the board.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/14-gengar.jpg",
-      "type": "image/jpeg",
-      "length": "247"
-    },
-    "decision": "toss",
-    "reason": "Pokémon TCG retail/pricing story, not video game related.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-09T20:38:45.374Z"
-  },
-  {
-    "guid": "https://www.polygon.com/james-gunns-dcu-canceled/",
-    "title": "James Gunn's DCU Is Officially Dead, and That's Good News for Superman Fans",
-    "link": "https://www.polygon.com/james-gunns-dcu-canceled/",
-    "creator": "Jake Kleinman",
-    "pubDate": "Mon, 09 Nov 2026 19:07:24 GMT",
-    "categories": [
-      "Opinion",
-      "Movies",
-      "DC Universe",
-      "Peacemaker",
-      "honda - delete tag",
-      "Mister Miracle",
-      "Bryan Burke"
-    ],
-    "description": "Did James Gunn ever really have a plan for his cinematic universe?",
-    "contentEncoded": "<p>A popular online joke format in recent months goes something like this: If James Gunn had been in charge of the <a href=\"https://www.polygon.com/marvel/\" target=\"_blank\">Marvel Cinematic Universe</a>, what would his first three movies have been?</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/superman_gunn.jpg",
-      "type": "image/jpeg",
-      "length": "196"
-    },
-    "decision": "toss",
-    "reason": "DC Universe casting/production news without game adaptation relevance.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-09T20:38:45.374Z"
-  },
-  {
-    "guid": "https://www.polygon.com/warhammer-blood-bowl-delayed-2027/",
-    "title": "Warhammer’s Brutal Fantasy Football Game Just Suffered Another Setback",
-    "link": "https://www.polygon.com/warhammer-blood-bowl-delayed-2027/",
-    "creator": "Sam Hill",
-    "pubDate": "Mon, 09 Nov 2026 19:00:33 GMT",
-    "categories": [
-      "Gaming",
-      "Blood Bowl 3",
-      "Warhammer 40K"
-    ],
-    "description": "Warhammer Blood Bowl has been delayed until 2027, but Blood Bowl 3 owners will receive a free upgrade and new teams.",
-    "contentEncoded": "<p>Warhammer fans will have to wait a little longer to return to the fantasy football pitch, but the upcoming overhaul is bringing some welcome additions. <em>Warhammer Blood Bowl</em> has been delayed into early 2027, pushing the game's full release out of its previously planned 2026 launch window. Publisher Slitherine announced the delay during its <a href=\"https://www.gamesground.de/areas/dominion-days\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Dominion Days showcase</a> in Berlin, explaining that additional development time is needed to deliver a more polished experience.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/warhammer-blood-bowl.jpg",
-      "type": "image/jpeg",
-      "length": "390"
-    },
-    "decision": "keep",
-    "reason": "Video game delay news and updates for Blood Bowl.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-09T20:38:45.374Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-jacket-sold-out/",
-    "title": "GTA 6 Jacket That Costs $3,000 Immediately Sells Out",
-    "link": "https://www.polygon.com/gta-6-jacket-sold-out/",
-    "creator": "Elijah Gonzalez",
-    "pubDate": "Mon, 09 Nov 2026 19:00:20 GMT",
-    "categories": [
-      "Gaming",
-      "Grand Theft Auto 6"
-    ],
-    "description": "Despite costing over $3,000, the official Grand Theft Auto 6 jacket immediately sold out.",
-    "contentEncoded": "<p><em><a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\">Grand Theft Auto 6</a></em> will be the biggest game of 2026, and Rockstar Games certainly knows it.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/grand-theft-auto-6-jason-and-lucia-robbery-2.jpg",
-      "type": "image/jpeg",
-      "length": "135"
-    },
-    "decision": "toss",
-    "reason": "Merchandise retail story, not substantive game news.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-09T20:38:45.374Z"
   }
 ]
