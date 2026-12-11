@@ -1,5 +1,185 @@
 [
   {
+    "guid": "https://www.polygon.com/critical-role-video-game-update-adhoc-studio-dispatch/",
+    "title": "Critical Role’s Long-Awaited Video Game Is More Than a Dream: ‘We’re Deep in the Laboratory'",
+    "link": "https://www.polygon.com/critical-role-video-game-update-adhoc-studio-dispatch/",
+    "creator": "Willa Rowe",
+    "pubDate": "Fri, 11 Dec 2026 17:57:58 GMT",
+    "categories": [
+      "News",
+      "Critical Role",
+      "Dispatch"
+    ],
+    "description": "Critical Role and Dispatch developer AdHoc Studios’ Exandria video game is still in development and will share updates soon",
+    "contentEncoded": "<p><span>The last we heard about</span><a href=\"https://www.polygon.com/critical-role/614945/first-video-game-adhoc-studio-exandria/\" target=\"_blank\">Critical Role's first video game</a> was in 2025, when the project was first announced. About a year and a half later, we finally have an exciting update on the project. While it isn't a trailer or release window, the news does assure fans that the project is still alive, and they may not need to wait long for more concrete updates.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/vxma_s4_fg_00031723_still039.jpg",
+      "type": "image/jpeg",
+      "length": "536"
+    },
+    "decision": "keep",
+    "reason": "Video game development news from known game project.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-11T17:58:27.868Z"
+  },
+  {
+    "guid": "https://www.polygon.com/video/travis-willingham-teases-the-critical-role-movie/",
+    "title": "Travis Willingham teases the Critical Role movie!",
+    "link": "https://www.polygon.com/video/travis-willingham-teases-the-critical-role-movie/",
+    "creator": "Matt Patches",
+    "pubDate": "Fri, 11 Dec 2026 17:13:15 GMT",
+    "categories": [
+      "No social",
+      "The Game Awards"
+    ],
+    "description": "But it's not what you think!",
+    "contentEncoded": "<p>But it's not what you think!</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-critical-role-movie-is-not-what-you-expect.png",
+      "type": "image/jpeg",
+      "length": "2037"
+    },
+    "decision": "keep",
+    "reason": "Critical Role project news; game-to-film adaptation announcement.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-11T17:58:27.868Z"
+  },
+  {
+    "guid": "https://www.polygon.com/yellowjackets-season-4-episode-4-feed-on-the-weak-ending-explained-pregnancy-test/",
+    "title": "'Yellowjackets' Season 4 Episode 4 Ending Explained: Whose Pregnancy Test Did Jeff Find?",
+    "link": "https://www.polygon.com/yellowjackets-season-4-episode-4-feed-on-the-weak-ending-explained-pregnancy-test/",
+    "creator": "Aimee Hart",
+    "pubDate": "Fri, 11 Dec 2026 17:00:18 GMT",
+    "categories": [
+      "Explainer",
+      "Yellowjackets",
+      "Thriller"
+    ],
+    "description": "'Yellowjackets' shocking episode 4 cliffhanger and its implications for a certain character might shake the series' foundations for good.",
+    "contentEncoded": "<p>Ever since <a href=\"https://www.polygon.com/yellowjackets-season-4-review/\" target=\"_blank\"><em>Yellowjackets</em></a><em></em>season 4 premiered in November, fans have been hard at work trying to figure out many of the <a href=\"https://www.polygon.com/yellowjackets-season-4-episode-3-ending-explained/\" target=\"_blank\">mysteries</a> showrunners Ashley Lyle and Bart Nickerson have set up over the years — and what they could mean for the series' final season. Though Lyle and Nickerson <span>have resolved plenty of mysteries and conundrums</span>, they’ve also raised new questions. None is more shocking than the reveal at the end of episode 4, “Feed on the Weak,” about adult Shauna’s (Melanie Lynskey) daughter, <span>Callie (Sarah Desjardins).</span></p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/yellowjackets_s4_ds_0616_0489_rt.jpg",
+      "type": "image/jpeg",
+      "length": "19017"
+    },
+    "decision": "toss",
+    "reason": "TV ending explainer; not horror-focused despite thriller tag.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-11T17:58:27.868Z"
+  },
+  {
+    "guid": "https://www.polygon.com/petit-planet-meteorite-ore-how-to-get/",
+    "title": "How to get meteorite ore in Petit Planet",
+    "link": "https://www.polygon.com/petit-planet-meteorite-ore-how-to-get/",
+    "creator": "Julia Lee",
+    "pubDate": "Fri, 11 Dec 2026 16:55:04 GMT",
+    "categories": [
+      "Guides",
+      "Petit Planet"
+    ],
+    "description": "If you want meteorite ore to craft specific furnishings in Petit Planet, you'll need to get digging. Here's how to find it.",
+    "contentEncoded": "<p>During your journey in <a href=\"https://www.polygon.com/petit-planet/\" target=\"_blank\"><em>Petit Planet</em></a>, you'll need<strong> meteorite ore </strong>to craft certain furniture. More specifically, you'll need 23 meteorite ore in order to make the furniture for a main story vignette. That story unlocks <a href=\"https://www.polygon.com/petit-planet-unlock-terraforming-when/\" target=\"_blank\">terraforming</a> for your planet, so you definitely will want to hold onto any meteorite ore that you find until you get past that point.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/petitplanet_2026-12-11_10-42-16.jpg",
+      "type": "image/jpeg",
+      "length": "221"
+    },
+    "decision": "toss",
+    "reason": "Rule: category \"Guides\"",
+    "decidedBy": "rule",
+    "firstSeen": "2026-12-11T17:58:27.868Z"
+  },
+  {
+    "guid": "https://www.polygon.com/hollow-knight-silksong-sea-of-sorrow-dlc-how-to-start/",
+    "title": "How to start the Silksong Sea of Sorrow DLC",
+    "link": "https://www.polygon.com/hollow-knight-silksong-sea-of-sorrow-dlc-how-to-start/",
+    "creator": "Josh Broadwell",
+    "pubDate": "Fri, 11 Dec 2026 16:36:33 GMT",
+    "categories": [
+      "Guides",
+      "Hollow Knight: Silksong"
+    ],
+    "description": "Starting the Silksong Sea of Sorrow DLC takes some detective work if you don't know where to look. Here's where to go to start the Sea of Sorrow DLC",
+    "contentEncoded": "<p><strong>Starting <em><a href=\"https://www.polygon.com/game/hollow-knight-silksong/503731/\" target=\"_blank\">Hollow Knight: Silksong</a></em>'s <em>Sea of Sorrow</em> DLC</strong> is something you could spend a heck of a lot of time trying to do without making any progress, as there's nothing in the game that points out where to go. Team Cherry dropped the starting point in a late-Act-2 location that you might've visited before while gathering materials and thought it seemed weirdly empty for such a large area. That said, you <em>will</em> need to have made a fair amount of progress in Act 2 to reach it, as it requires several abilities you uncover after reaching Pharloom's holy peak.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/silksong-sea-of-sorrow-how-to-start.jpg",
+      "type": "image/jpeg",
+      "length": "1076"
+    },
+    "decision": "toss",
+    "reason": "Rule: category \"Guides\"",
+    "decidedBy": "rule",
+    "firstSeen": "2026-12-11T17:58:27.868Z"
+  },
+  {
+    "guid": "https://www.polygon.com/lord-of-the-rings-legolas-trailer-lotr-crystal-dynamics-middle-earth/",
+    "title": "'Lord of the Rings' Fans Are Officially Getting the Legolas Game They've Dreamed Of",
+    "link": "https://www.polygon.com/lord-of-the-rings-legolas-trailer-lotr-crystal-dynamics-middle-earth/",
+    "creator": "Patricia Hernandez",
+    "pubDate": "Fri, 11 Dec 2026 16:32:28 GMT",
+    "categories": [
+      "News",
+      "The Lord of the Rings: Legolas",
+      "The Lord of the Rings"
+    ],
+    "description": "The Middle-earth action game is being developed by Crystal Dynamics, the studio known for its work on the Tomb Raider franchise",
+    "contentEncoded": "<p>One of the <span>biggest surprises</span> at <a href=\"https://www.polygon.com/game-of-the-year-2026-nominees-editorial/\" target=\"_blank\">The Game Awards </a>ceremony on Thursday night was the announcement of T<em>he Lord of the Rings: Legolas</em>, a new action game by Crystal Dynamics. The beloved <a href=\"https://www.polygon.com/fantasy/\" target=\"_blank\">fantasy</a> series has had some serious gaming duds in recent years, and the developer <span>is already producing</span><em>two </em>new <a href=\"https://www.polygon.com/tag/tomb-raider/\" target=\"_blank\">Tomb Raider</a> games. The reveal of a<span>third project</span> starring the greatest archer in the Fellowship wasn't on anyone's bingo card.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/legolas.JPG",
+      "type": "image/jpeg",
+      "length": "111"
+    },
+    "decision": "keep",
+    "reason": "Video game announcement for established franchise.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-11T17:58:27.868Z"
+  },
+  {
+    "guid": "https://www.polygon.com/gta-6-standout-vehicles-watson-bay-locations-list-grand-theft-auto/",
+    "title": "All Watson Bay standout vehicles in GTA 6",
+    "link": "https://www.polygon.com/gta-6-standout-vehicles-watson-bay-locations-list-grand-theft-auto/",
+    "creator": "Ford James",
+    "pubDate": "Fri, 11 Dec 2026 16:24:22 GMT",
+    "categories": [
+      "Guides",
+      "Grand Theft Auto 6"
+    ],
+    "description": "This is a guide explaining where to find all of the GTA 6 standout vehicles in Watson Bay.",
+    "contentEncoded": "<p>There are 15 <strong>Watson Bay standout vehicles in </strong><a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><strong><em>Grand Theft Auto 6</em></strong></a>. Spanning from the airport in southern Bobcat Key to a small abandoned construction site in Grassrivers, this area encompasses the entirety of the town, along with a trailer park, and has a variety of standout vehicles to find.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-standout-vehicles-watson-bay-bobcat-key-header.jpg",
+      "type": "image/jpeg",
+      "length": "250"
+    },
+    "decision": "toss",
+    "reason": "Rule: category \"Guides\"",
+    "decidedBy": "rule",
+    "firstSeen": "2026-12-11T17:58:27.868Z"
+  },
+  {
+    "guid": "https://www.polygon.com/indiana-jones-vs-dracula-marvel-series-announced/",
+    "title": "Indiana Jones Officially Returning in 2027 to Fight Dracula",
+    "link": "https://www.polygon.com/indiana-jones-vs-dracula-marvel-series-announced/",
+    "creator": "Willa Rowe",
+    "pubDate": "Fri, 11 Dec 2026 16:14:29 GMT",
+    "categories": [
+      "News",
+      "Indiana Jones",
+      "Marvel"
+    ],
+    "description": "Marvel is pitting Dracula against everyone’s favorite archeologist in 2027's Indiana Jones and the Cult of the Impaler",
+    "contentEncoded": "<p>Since his creation, <a href=\"https://www.polygon.com/bram-stokers-dracula/\" target=\"_blank\">Dracula</a> has faced off against Van Helsing, Zorro, the <a href=\"https://www.polygon.com/23945234/how-marvel-comics-killed-dracula-over-and-over-again/\" target=\"_blank\">X-Men</a>, and Abbott and Costello. <a href=\"https://www.polygon.com/tag/indiana-jones/\" target=\"_blank\">Indiana Jones</a> has faced off against Nazis, aliens, and lots more Nazis. Now the two iconic characters will go head-to-head in what some are calling the greatest story pitch ever. It's me, I'm the one saying that. Marvel has announced<em><a href=\"https://www.marvel.com/articles/comics/indiana-jones-and-the-cult-of-the-impaler-2027-1-variant-covers-series-preview\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Indiana Jones and the Cult of the Impaler</a></em>, a new comic series coming next year.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22230212/GettyImages_1195887138.jpg",
+      "type": "image/jpeg",
+      "length": "1941371"
+    },
+    "decision": "keep",
+    "reason": "Adventure/action film announcement; prestige project with substance.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-11T17:58:27.868Z"
+  },
+  {
     "guid": "https://www.polygon.com/kingdom-hearts-4-the-game-awards-2026/",
     "title": "Kingdom Hearts 4 Officially Reveals Haunted Mansion, Zootopia World At The Game Awards",
     "link": "https://www.polygon.com/kingdom-hearts-4-the-game-awards-2026/",
@@ -14386,307 +14566,5 @@
     "reason": "Prestige film project filming update; genuine production news.",
     "decidedBy": "claude",
     "firstSeen": "2026-11-11T21:51:37.352Z"
-  },
-  {
-    "guid": "https://www.polygon.com/ocarina-of-time-remake-remembering-grandma/",
-    "title": "My Grandma Got Me Through the Water Temple. She Would’ve Loved the Ocarina of Time Remake",
-    "link": "https://www.polygon.com/ocarina-of-time-remake-remembering-grandma/",
-    "creator": "Corey Plante",
-    "pubDate": "Wed, 11 Nov 2026 15:00:18 GMT",
-    "categories": [
-      "Opinion",
-      "The Legend of Zelda: Ocarina of Time",
-      "The Legend of Zelda: Ocarina of Time",
-      "The Legend of Zelda",
-      "Fantasy"
-    ],
-    "description": "The Legend of Zelda: Ocarina of Time remake brings back memories of playing the Nintendo 64 original with my grandma.",
-    "contentEncoded": "<p> For a while it was the <a href=\"https://www.polygon.com/tag/nintendo-entertainment-system/\" target=\"_blank\">NES</a>. I’d shoot ducks until I got bored, and I hated Mario because it was too hard. What I really remember fondly was watching Mémère play <a href=\"https://www.polygon.com/zelda-link-to-the-past-snes-35th-anniversary/\" target=\"_blank\"><em>The Legend of Zelda: A Link to the Past</em></a> after she upgraded to the SNES. She’d tell me who she was fighting and why, and following along felt like having one of my favorite people read me a book. When it was my turn to play, I’d just charge up Link’s sword and mow every blade of grass I could find. Then I’d go looking for chickens. Then I’d ask what she had for snacks. She always had good snacks for me.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/link-in-bed-talking-to-navi.avif",
-      "type": "image/jpeg",
-      "length": "361"
-    },
-    "decision": "keep",
-    "reason": "Zelda game news with personal feature angle on remake.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-11T15:03:58.151Z"
-  },
-  {
-    "guid": "https://www.polygon.com/lanterns-season-2-canceled-james-gunn-hbo-max/",
-    "title": "Lanterns Producer Officially Responds to Show Cancellation Rumors",
-    "link": "https://www.polygon.com/lanterns-season-2-canceled-james-gunn-hbo-max/",
-    "creator": "Austin Manchester",
-    "pubDate": "Wed, 11 Nov 2026 14:33:48 GMT",
-    "categories": [
-      "News",
-      "DC Universe",
-      "Lanterns"
-    ],
-    "description": "Rumors have bubbled up that Lanterns has been canceled. A writer and producer on it has denied them, though Lanterns has still yet to be renewed.",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/dc-studios-james-gunn-peter-safran-jeremy-latcham-skydance/\" target=\"_blank\">DC Studios bosses James Gunn and Peter Safran stepped down from their posts</a> on Monday. Skydance, which recently acquired DC parent company Warner Bros. Discovery, replaced them with former Marvel producer Jeremy Latcham, resulting in plenty of questions about the future of the nascent <a href=\"https://www.polygon.com/dc/\" target=\"_blank\">DC Universe</a>. Rumors swirled that the hit DCU show <a href=\"https://www.polygon.com/lanterns-hbo/\" target=\"_blank\"><em>Lanterns</em></a>, which recently wrapped up its first season, was canceled after <a href=\"https://variety.com/2026/film/news/james-gunn-exits-dc-studios-losing-money-1236944392/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Variety</a> reported it wasn't renewed; it was later updated to say the show \"has yet\" to be renewed for season 2.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/john-stewart-aaron-pierre-looks-down-at-the-green-lantern-ring-he-is-wearing-in-lanterns.jpg",
-      "type": "image/jpeg",
-      "length": "151"
-    },
-    "decision": "toss",
-    "reason": "DC/Green Lantern franchise gossip and cancellation rumors.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-11T15:03:58.151Z"
-  },
-  {
-    "guid": "https://www.polygon.com/zelda-ocarina-of-time-dungeons-ranked/",
-    "title": "All 8 Zelda: Ocarina of Time Dungeons, Ranked From Worst to Best",
-    "link": "https://www.polygon.com/zelda-ocarina-of-time-dungeons-ranked/",
-    "creator": "Giovanni Colantonio",
-    "pubDate": "Wed, 11 Nov 2026 13:00:17 GMT",
-    "categories": [
-      "Polygon Lists",
-      "The Legend of Zelda: Ocarina of Time"
-    ],
-    "description": "The Legend of Zelda: Ocarina of Time's Switch 2 remake is a great reminder of Nintendo's excellent dungeon design.",
-    "contentEncoded": "<p>While every moment of <a href=\"https://www.polygon.com/zelda-ocarina-of-time-oot-guides-walkthroughs/\" target=\"_blank\"><em>The Legend of Zelda: Ocarina of Time</em></a> is memorable, it’s the Nintendo 64 game’s dungeons that really stick in your memory. Each one is a tightly constructed puzzle box built around the tools you collect inside, culminating in an often-excellent boss fight. The game’s terrific Switch 2 remake doesn’t mess with that strength; it only refines some of Zelda’s best dungeons in <a href=\"https://www.polygon.com/the-legend-of-zelda-ocarina-of-time-remake-water-temple-change/\" target=\"_blank\">tasteful ways</a>.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2026/09/the-legend-of-zelda-ocarina-of-time-remake-press-image-3.jpg",
-      "type": "image/jpeg",
-      "length": "2314"
-    },
-    "decision": "toss",
-    "reason": "Ranked list/tier list format, filler content.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-11T15:03:58.151Z"
-  },
-  {
-    "guid": "https://www.polygon.com/critical-role-battle-of-the-bards-tom-morello/",
-    "title": "Tom Morello Joins Critical Role for New Bard-Themed Adventure",
-    "link": "https://www.polygon.com/critical-role-battle-of-the-bards-tom-morello/",
-    "creator": "Aimee Hart",
-    "pubDate": "Wed, 11 Nov 2026 12:58:41 GMT",
-    "categories": [
-      "News",
-      "Critical Role"
-    ],
-    "description": "A new Critical Role charity one-shot featuring Rage Against the Machine's Tom Morello, with Matthew Mercer as Game Master, is scheduled for Nov. 17.",
-    "contentEncoded": "<p>The founders of <a href=\"http://polygon.com/critical-role\" target=\"_blank\">Critical Role</a> have always taken pride in shaking up the way they play tabletop role-playing games. But next week, a new adventure will push the cast and crew further than ever: a \"Battle of the Bards,\" with Matthew Mercer as Game Master.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24417997/VXMA_S1_FG_111_00070405_Still076.jpg",
-      "type": "image/jpeg",
-      "length": "655762"
-    },
-    "decision": "keep",
-    "reason": "Critical Role news with notable guest announcement.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-11T15:03:58.151Z"
-  },
-  {
-    "guid": "https://www.polygon.com/rings-of-power-rings-explained/",
-    "title": "Where are all the rings in The Lord of the Rings: The Rings of Power season 3?",
-    "link": "https://www.polygon.com/rings-of-power-rings-explained/",
-    "creator": "Sam Nelson",
-    "pubDate": "Wed, 11 Nov 2026 12:30:18 GMT",
-    "categories": [
-      "Explainer",
-      "The Lord of the Rings: The Rings of Power",
-      "Fantasy"
-    ],
-    "description": "One ring to find them",
-    "contentEncoded": "<p>As the name of the series implies, <a href=\"https://www.polygon.com/lotr-rings-of-power/\" target=\"_blank\"><em>The Lord of the Rings: The Rings of Power</em></a><em></em>is focused on how the Dark Lord Sauron (Charlie Vickers) forged the Rings of Power as part of a scheme to control all of Middle-earth. As of season 3, the three Elven Rings, Seven Rings for the Dwarf-lords, and the Nine Rings for Mortal Men have all been made, while Sauron is working endlessly to complete his project by building the One Ring to rule them all.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/galadriel-in-lord-of-the-rings-the-rings-of-power.png",
-      "type": "image/jpeg",
-      "length": "1158"
-    },
-    "decision": "toss",
-    "reason": "Explainer/guide for prestige TV, not genuine news.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-11T15:03:58.151Z"
-  },
-  {
-    "guid": "https://www.polygon.com/dragon-quest-rpg-mobile-game-announcement/",
-    "title": "Dragon Quest Creator Says New Game Will Capture the Series' 'Unmistakable Feeling'",
-    "link": "https://www.polygon.com/dragon-quest-rpg-mobile-game-announcement/",
-    "creator": "Ashely Claudino",
-    "pubDate": "Wed, 11 Nov 2026 12:02:52 GMT",
-    "categories": [
-      "News",
-      "Dragon Quest"
-    ],
-    "description": "A turn-based Dragon Quest RPG is set to launch on smartphones next year, allowing fans to enjoy a classic adventure anywhere they go.",
-    "contentEncoded": "<p>The <a href=\"https://www.polygon.com/game/dragon-quest/12728/\" target=\"_blank\">Dragon Quest</a> series has taken players on countless journeys over the past four decades. Next year, fans will be able to embark on a new Dragon Quest adventure using their smartphones with the launch of <em>Dragon Quest RPG The Cursed Tree and The Chosen Isle</em>.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/dragon-quest-rpg-cinematic.jpg",
-      "type": "image/jpeg",
-      "length": "352"
-    },
-    "decision": "keep",
-    "reason": "RPG game announcement and release news.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-11T15:03:58.151Z"
-  },
-  {
-    "guid": "https://www.polygon.com/rings-of-power-season-3-episode-4-ending-explained-arondir-celeborn-theo-sauron/",
-    "title": "Rings of Power Episode 4 Ending Explained: What Happens to Galadriel, Celeborn, and Arondir?",
-    "link": "https://www.polygon.com/rings-of-power-season-3-episode-4-ending-explained-arondir-celeborn-theo-sauron/",
-    "creator": "Corey Plante",
-    "pubDate": "Wed, 11 Nov 2026 12:01:17 GMT",
-    "categories": [
-      "Explainer",
-      "The Lord of the Rings: The Rings of Power",
-      "TV",
-      "Fantasy"
-    ],
-    "description": "The Rings of Power season 3 episode 4 includes a shocking death, a major transformation, and the return of a lost hero.",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/lotr-rings-of-power/\" target=\"_blank\"><em>The Lord of the Rings: The Rings of Power</em></a> season 3 sees Middle-earth in the midst of full-on war as <a href=\"https://www.polygon.com/rings-of-power-season-3-sauron-interview/\" target=\"_blank\">Sauron</a> (Charlie Vickers) continues his conquest. Yet he still hasn’t figured out how to forge the one weapon he knows will solidify his title as the Dark Lord: the One Ring.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/lotr_s3_ut_250717_rotben_00006_r3_3000.jpg",
-      "type": "image/jpeg",
-      "length": "1162"
-    },
-    "decision": "toss",
-    "reason": "Episode explainer/recap, not substantive film/TV analysis.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-11T15:03:58.151Z"
-  },
-  {
-    "guid": "https://www.polygon.com/magic-burger-king-collaboration-tournament/",
-    "title": "Magic's Best Unofficial Format Is So Big, Burger King Is Running a Tournament",
-    "link": "https://www.polygon.com/magic-burger-king-collaboration-tournament/",
-    "creator": "Francesco Cacciatore",
-    "pubDate": "Wed, 11 Nov 2026 11:22:30 GMT",
-    "categories": [
-      "News",
-      "Magic: The Gathering"
-    ],
-    "description": "Burger Kind and Magic: The Gathering are collaborating in Italy with an exclusive deck box and sleeves, plus a Pauper tournament series.",
-    "contentEncoded": "<p>If you think that the Universe Beyond crossover with beloved sci-fi franchise <a href=\"https://www.polygon.com/magic-the-gathering-star-trek-exclusive-reveal/\" target=\"_blank\">Star Trek</a> is the biggest thing currently going on in the <a href=\"https://www.polygon.com/mtg-magic-the-gathering/\" target=\"_blank\"><em>Magic: The Gathering</em></a> world, think again. On Nov. 10, details emerged from Italy about a country-exclusive collaboration between <em>Magic</em> and fast-food chain Burger King. Fans and <a href=\"https://x.com/JusTimmeh/status/2120144169217724659\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">players worldwide are going wild online</a> about the Burger King-themed sleeves and deck box, but there is more to this unexpected campaign.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/raluca-marinescu-woe-321-provisions-merchant1.jpg",
-      "type": "image/jpeg",
-      "length": "962"
-    },
-    "decision": "keep",
-    "reason": "Rule: category \"Magic: The Gathering\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-11T15:03:58.151Z"
-  },
-  {
-    "guid": "https://www.polygon.com/visionquest-post-credits-scene-doomsday/",
-    "title": "VisionQuest’s Post-Credits Scene Official Confirms Another Avenger Returning in Doomsday",
-    "link": "https://www.polygon.com/visionquest-post-credits-scene-doomsday/",
-    "creator": "Sam Nelson",
-    "pubDate": "Wed, 11 Nov 2026 11:18:36 GMT",
-    "categories": [
-      "Explainer",
-      "VisionQuest",
-      "Marvel",
-      "Avengers: Doomsday",
-      "Doctor Strange In the Multiverse of Madness"
-    ],
-    "description": "VisionQuest's finale just confirmed that an Avenger is returning from the dead for Doomsday.",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/visionquest/\" target=\"_blank\"><em>VisionQuest</em></a><em></em>completed the story that began in 2020 with <a href=\"https://www.polygon.com/2021/2/19/22291450/wandavision-grief-mourning/\" target=\"_blank\"><em>WandaVision</em></a>, bringing things full circle by again <a href=\"https://www.polygon.com/visionquest-fixes-wandavision-ending/\" target=\"_blank\">using the framing of classic sitcoms</a> as a way to tell a deep story about grief and family. The <em>VisionQuest</em> finale was released on Nov. 10, and viewers will want to keep watching through the credits, which include a pair of scenes with big implications for the future of the <a href=\"https://www.polygon.com/marvel/\" target=\"_blank\">Marvel Cinematic Universe</a>.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/avengers_-doomsday-_-special-look-_-in-theaters-december-18-1-40-screenshot.jpg",
-      "type": "image/jpeg",
-      "length": "247"
-    },
-    "decision": "toss",
-    "reason": "Marvel/Avengers casting and plot gossip.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-11T15:03:58.151Z"
-  },
-  {
-    "guid": "https://www.polygon.com/rings-of-power-wizards-secret-flame-explained/",
-    "title": "In One Scene, Prime Video Officially Rewrites Gandalf’s Mission in Lord of the Rings",
-    "link": "https://www.polygon.com/rings-of-power-wizards-secret-flame-explained/",
-    "creator": "Sam Nelson",
-    "pubDate": "Wed, 11 Nov 2026 11:00:18 GMT",
-    "categories": [
-      "Explainer",
-      "The Lord of the Rings: The Rings of Power",
-      "Fantasy",
-      "The Lord of the Rings"
-    ],
-    "description": "Gandalf isn’t just an old man, he’s a divine guardian, as we learn in Lord of the Rings: The RIngs of Power season 3",
-    "contentEncoded": "<p>By the end of <a href=\"https://www.polygon.com/lotr-rings-of-power/\" target=\"_blank\"><em>The Lord of the Rings: The Rings of Power</em></a><em></em>season 2, <a href=\"https://www.polygon.com/rings-of-power-season-3-gandalf-istari-interview/\" target=\"_blank\">Gandalf</a> (Daniel Weyman) had chosen his name and wizard staff and found a mentor in the enigmatic Tom Bombadil (Rory Kinnear). Season 3 picks up five years later, and Gandalf has spent that time vexing the Dark Wizard (Ciarán Hinds) and his forces in Rhûn. Gandalf sees the Dark Wizard as a dangerous foe, but their relationship is more complicated. Here’s what you need to know about the two wizards, and how they fit into J.R.R. Tolkien’s complex cosmology.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/19765023/thehobbitanunexpectedjourney_warnerbros_photo18.jpg",
-      "type": "image/jpeg",
-      "length": "4140095"
-    },
-    "decision": "toss",
-    "reason": "Episode explainer for prestige fantasy TV.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-11T15:03:58.151Z"
-  },
-  {
-    "guid": "https://www.polygon.com/lanterns-x-files-binge/",
-    "title": "Disney's Legendary 218-Episode Sci-Fi Series Is the Perfect Anti-'Lanterns' Binge",
-    "link": "https://www.polygon.com/lanterns-x-files-binge/",
-    "creator": "Brian VanHooker",
-    "pubDate": "Wed, 11 Nov 2026 06:49:17 GMT",
-    "categories": [
-      "What to Watch",
-      "TV",
-      "Lanterns",
-      "The X-Files",
-      "Sci-Fi"
-    ],
-    "description": "The DC Universe might be doomed, but X-Files is forever",
-    "contentEncoded": "<p>The fate of <a href=\"https://www.polygon.com/lanterns-hbo/\" target=\"_blank\"><em>Lanterns</em></a> season 2, and the DC Universe in general, has never been murkier. With the sudden ousting of DC Studios' co-CEOs James Gunn and Peter Safran, the status of HBO's hit show series about two mismatched Green Lanterns who get paired together to solve an intergalactic mystery is up in the air like never before. Season 1 was a critical hit that captured the zeitgeist, and <em>Lanterns</em> co-creator Chris Mundy had already assembled a season 2 writers' room. But in a <a href=\"https://theplaylist.net/lanterns-chris-mundy-reacts-dc-studios-shake-up-20261110/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">recent interview</a>, Mundy said the odds of the series continuing were likely \"50/50.”</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/the-halogram-kyle-chandler-and-john-stewart-aaron-pierre-walk-together-on-an-alien-planet-in-lanterns.jpg",
-      "type": "image/jpeg",
-      "length": "171"
-    },
-    "decision": "toss",
-    "reason": "Streaming clickbait about X-Files; Lanterns is big-franchise churn.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-11T07:01:32.604Z"
-  },
-  {
-    "guid": "https://www.polygon.com/calvin-and-hobbes-5-best-rosalyn-babysitter-quotes/",
-    "title": "5 Funniest Quotes from 'Calvin and Hobbes’ Babysitter Rosalyn",
-    "link": "https://www.polygon.com/calvin-and-hobbes-5-best-rosalyn-babysitter-quotes/",
-    "creator": "Brian VanHooker",
-    "pubDate": "Wed, 11 Nov 2026 05:00:17 GMT",
-    "categories": [
-      "Analysis"
-    ],
-    "description": "Rosalyn the babysitter used to hurl all kinds of insults at Calvin. These are the best of them.",
-    "contentEncoded": "<p>To put it mildly, Calvin got on the nerves of a lot of people in <a href=\"https://www.polygon.com/10-darkest-calvin-and-hobbes-snowman-jokes-that-reveal-bill-wattersons-twisted-genius\" target=\"_blank\"><em>Calvin and Hobbes</em></a>. First off, there was his <a href=\"https://www.polygon.com/best-quote-mom-calvin-hobbes/\" target=\"_blank\">mother</a>, who Calvin fought with over her terrible cooking and going to school in the morning. He also frustrated his <a href=\"https://www.polygon.com/best-calvin-and-hobbes-comics-about-the-parents/\" target=\"_blank\">father</a>, particularly when Calvin would break something costly, like a pair of fancy binoculars or part of the family car. Calvin ticked off his neighbor Susie, too, and even his teacher, Miss Wormwood.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/screen-shot-2026-10-27-at-7-04-21-pm.jpg",
-      "type": "image/jpeg",
-      "length": "82"
-    },
-    "decision": "toss",
-    "reason": "Nostalgia retrospective about old comic strip quotes.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-11T07:01:32.604Z"
-  },
-  {
-    "guid": "https://www.polygon.com/visionquest-fixes-wandavision-ending/",
-    "title": "5 Years Later, 'VisionQuest' Officially Fixes 'WandaVision's Disappointing Ending",
-    "link": "https://www.polygon.com/visionquest-fixes-wandavision-ending/",
-    "creator": "Brian VanHooker",
-    "pubDate": "Wed, 11 Nov 2026 03:30:17 GMT",
-    "categories": [
-      "TV",
-      "Marvel",
-      "VisionQuest",
-      "WandaVision"
-    ],
-    "description": "The finale of VisionQuest featured a sitcom-inspired sequence that would have saved WandaVision",
-    "contentEncoded": "<p><a id=\"pwos-start-5868\" target=\"_blank\"></a></p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22314637/Screen_Shot_2021_02_19_at_5.42.39_AM__2_.png",
-      "type": "image/jpeg",
-      "length": "2063880"
-    },
-    "decision": "toss",
-    "reason": "Marvel franchise churn with 'fans furious' premise.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-11T07:01:32.604Z"
   }
 ]
