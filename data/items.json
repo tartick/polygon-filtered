@@ -1,5 +1,229 @@
 [
   {
+    "guid": "https://www.polygon.com/kingdom-hearts-4-the-game-awards-2026/",
+    "title": "Kingdom Hearts 4 Officially Reveals Haunted Mansion, Zootopia World At The Game Awards",
+    "link": "https://www.polygon.com/kingdom-hearts-4-the-game-awards-2026/",
+    "creator": "Tomas Franzese",
+    "pubDate": "Fri, 11 Dec 2026 01:52:26 GMT",
+    "categories": [
+      "The Game Awards",
+      "Kingdom Hearts 4",
+      "The Game Awards",
+      "Star Wars"
+    ],
+    "description": "Kingdom Hearts 4 will launch with Haunted Mansion and Zootopia worlds in late 2027.",
+    "contentEncoded": "<p><em><a href=\"https://www.polygon.com/game/kingdom-hearts-4/40840/\" target=\"_blank\">Kingdom Hearts 4</a></em>reemerged at <a href=\"https://www.polygon.com/game-awards-tga/\" target=\"_blank\">The Game Awards 2026</a> on Thursday, with a new trailer confirming that there will be <em>Haunted Mansion</em> and <em>Zooptia</em>. <em>Haunted Mansion</em> has never been featured in a Kingdom Hearts game before, so it was amazing to finally see it in action with this new trailer. Better yet, a beloved Final Fantasy character makes an appearance.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/kingdom-hearts-4-haunted-mansion.png",
+      "type": "image/jpeg",
+      "length": "2311"
+    },
+    "decision": "keep",
+    "reason": "Video game news announcement with release details and new worlds.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-11T01:55:09.442Z"
+  },
+  {
+    "guid": "https://www.polygon.com/dead-rising-wreckoning-announced-the-game-awards-2026/",
+    "title": "New Dead Rising Game Officially Sends the Zombie Franchise to Hollywood",
+    "link": "https://www.polygon.com/dead-rising-wreckoning-announced-the-game-awards-2026/",
+    "creator": "Michael McWhertor",
+    "pubDate": "Fri, 11 Dec 2026 01:41:55 GMT",
+    "categories": [
+      "The Game Awards",
+      "Dead Rising"
+    ],
+    "description": "Capcom announces Dead Rising Reckoning, a brand-new game coming in 2028, at The Game Awards 2026.",
+    "contentEncoded": "<p>Frank West is back and this time, he's gone Hollywood. Capcom officially unveiled the next all-new game in the Dead Rising franchise on Thursday at <a href=\"https://www.polygon.com/game-awards-tga/\" target=\"_blank\">The Game Awards 2026</a>: <em>Dead Rising Wreckoning</em> will send photojournalist Frank West to the \"movie studio from Hell\" when it arrives in 2028.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-game-awards-2026_-official-4k60-livestream-today-7_30p-et_4_30p-pt_12_30a-gmt-1-32-49-screenshot.jpg",
+      "type": "image/jpeg",
+      "length": "520"
+    },
+    "decision": "keep",
+    "reason": "New game announcement with release date is substantive gaming news.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-11T01:55:09.442Z"
+  },
+  {
+    "guid": "https://www.polygon.com/bioshock-momento-mori-remaster-trailer-game-awards/",
+    "title": "Bioshock: Momento Mori Officially Revealed at the Game Awards",
+    "link": "https://www.polygon.com/bioshock-momento-mori-remaster-trailer-game-awards/",
+    "creator": "Jen Glennon",
+    "pubDate": "Fri, 11 Dec 2026 01:29:01 GMT",
+    "categories": [
+      "News",
+      "BioShock",
+      "BioShock Memento Mori"
+    ],
+    "description": "Rod Fergusson appeared at The Game Awards to announce that the BioShock series will return with a brand-new installment, BioShock Memento Mori.",
+    "contentEncoded": "<p>Shortly after <a href=\"https://www.polygon.com/game-awards-tga/\" target=\"_blank\">The Game Awards</a> opened with a bang, with a musical performance from Michael McDonald and The Weeknd, industry legend Rod Fergusson appeared onstage to announce that the BioShock series will return with a brand-new installment, <em>BioShock Memento Mori. </em>And that's not all. Before the new installment comes out, fans can expect a full-on remake of the original <em>BioShock. </em></p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-10-at-8-17-32-pm.jpg",
+      "type": "image/jpeg",
+      "length": "324"
+    },
+    "decision": "keep",
+    "reason": "New BioShock game reveal; del Toro connection makes it notable.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-11T01:55:09.442Z"
+  },
+  {
+    "guid": "https://www.polygon.com/the-witcher-4-the-game-awards-2026/",
+    "title": "Geralt Returns And Lady Gaga Arrives In The Witcher 4",
+    "link": "https://www.polygon.com/the-witcher-4-the-game-awards-2026/",
+    "creator": "Tomas Franzese",
+    "pubDate": "Fri, 11 Dec 2026 01:28:19 GMT",
+    "categories": [
+      "The Game Awards",
+      "The Witcher 4",
+      "The Game Awards"
+    ],
+    "description": "The Witcher 4's latest trailer also confirms the game is still on track for a 2028 release",
+    "contentEncoded": "<p>At <a href=\"https://www.polygon.com/game-awards-tga/\" target=\"_blank\">The Game Awards 2026</a>, we finally got our next look at <em>The Witcher 4</em>. In a new extended trailer, we got a new look at Ciri's adventures. More importantly, we learned that Geralt will return and that Lady Gaga will be playing a major character who appears to be the main villain of the adventure.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-witcher-4.png",
+      "type": "image/jpeg",
+      "length": "1884"
+    },
+    "decision": "keep",
+    "reason": "The Witcher 4 news with release date confirmation and new footage.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-11T01:55:09.442Z"
+  },
+  {
+    "guid": "https://www.polygon.com/gta-6-lucia-manni-perez-actor-tga-2026-best-performance/",
+    "title": "'GTA 6' Lucia Star Manni Perez Has Something to Say After Her Big TGA Win",
+    "link": "https://www.polygon.com/gta-6-lucia-manni-perez-actor-tga-2026-best-performance/",
+    "creator": "Patricia Hernandez",
+    "pubDate": "Fri, 11 Dec 2026 01:21:52 GMT",
+    "categories": [
+      "News",
+      "Grand Theft Auto",
+      "Grand Theft Auto 6"
+    ],
+    "description": "The voice actor and model for Lucia Caminos in GTA 6 gave a speech at The Game Awards 2026 after winning Best Performance",
+    "contentEncoded": "<p>After spending years avoiding the general topic of <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a>, actor Manni Perez finally broke her silence <span>onstage</span> at <a href=\"https://www.polygon.com/game-awards-tga/\" target=\"_blank\">The Game Awards 2026</a>. It's one of the few times <span><em>the GTA 6 </em>star has publicly represented</span> Rockstar Games' open-world adventure, much less acknowledged her role as Lucia Caminos in the game.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-game-awards-2026_-official-4k60-livestream-today-7_30p-et_4_30p-pt_12_30a-gmt-1-16-39-screenshot.jpg",
+      "type": "image/jpeg",
+      "length": "526"
+    },
+    "decision": "toss",
+    "reason": "Award ceremony gossip about an actor's speech, not substantive.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-11T01:55:09.442Z"
+  },
+  {
+    "guid": "https://www.polygon.com/street-fighter-6-tifa-gameplay-footage/",
+    "title": "Tifa Officially Gets First Street Fighter 6 Trailer and It Didn’t Dissapoint",
+    "link": "https://www.polygon.com/street-fighter-6-tifa-gameplay-footage/",
+    "creator": "Elijah Gonzalez",
+    "pubDate": "Fri, 11 Dec 2026 01:16:17 GMT",
+    "categories": [
+      "Gaming",
+      "Street Fighter 6"
+    ],
+    "description": "Tifa finally got her first trailer for her guest appearance in Street Fighter 6, and she didn't disappoint.",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/game/street-fighter-6/40838/\" target=\"_blank\"><em>Street Fighter 6</em></a> has been having a bit of a rough patch. After the most recent DLC character, Arjun, was met with genuine disdain from the player base, the game's seemingly untouchable active player count on Steam took a noticeable hit (granted, <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> probably had something to do with that, too). Luckily for Capcom,<em><a href=\"https://www.polygon.com/street-fighter-6-tifa-lockheart-year-4-pass/\" target=\"_blank\">Final Fantasy 7</a></em><a href=\"https://www.polygon.com/street-fighter-6-tifa-lockheart-year-4-pass/\" target=\"_blank\">'s rightfully beloved Tifa</a> is here to bail the game out.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/videoframe_140894.png",
+      "type": "image/jpeg",
+      "length": "5530"
+    },
+    "decision": "keep",
+    "reason": "Game update with new character trailer and gameplay footage.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-11T01:55:09.442Z"
+  },
+  {
+    "guid": "https://www.polygon.com/the-game-awards-2026-biggest-reveals-trailers-announcements/",
+    "title": "The Game Awards 2026: The biggest reveals, trailers, and announcements",
+    "link": "https://www.polygon.com/the-game-awards-2026-biggest-reveals-trailers-announcements/",
+    "creator": "Austin Manchester",
+    "pubDate": "Fri, 11 Dec 2026 01:05:32 GMT",
+    "categories": [
+      "The Game Awards",
+      "The Game Awards"
+    ],
+    "description": "The Game Awards 2026 included a bounty of new game reveals and fresh looks at upcoming releases.",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/game-awards-tga/\" target=\"_blank\">The Game Awards</a> crowns the best in gaming each year, but it’s also a marketing extravaganza that showcases new game reveals and fresh looks at upcoming games. This year’s show included new trailers for <a href=\"https://www.polygon.com/game/witcher-4/529845/\" target=\"_blank\"><em>The Witcher 4</em></a> and <a href=\"https://www.polygon.com/resident-evil-veronica-remake-preview-sgf-2026/\" target=\"_blank\"><em>Resident Evil Veronica</em></a>, Capcom’s next Resident Evil remake, among dozens of other announcements.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/tga26_closeup_textless.jpg",
+      "type": "image/jpeg",
+      "length": "1780"
+    },
+    "decision": "keep",
+    "reason": "Game Awards roundup covers multiple game announcements and reveals.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-11T01:55:09.442Z"
+  },
+  {
+    "guid": "https://www.polygon.com/tales-abyss-reprise-reveal-game-awards-2026/",
+    "title": "Tales of the Abyss Is Officially Getting a Remake",
+    "link": "https://www.polygon.com/tales-abyss-reprise-reveal-game-awards-2026/",
+    "creator": "Ari Notis",
+    "pubDate": "Fri, 11 Dec 2026 01:02:37 GMT",
+    "categories": [
+      "Interview",
+      "Tales of the Abyss"
+    ],
+    "description": "Tales of the Abyss, one of the most beloved games in Bandai Namco's series of action RPGs, is getting a remake, revealed at TGA 2026.",
+    "contentEncoded": "<p>The Tales of Nostalgia Train can't be stopped. Next up is <em>Tales of the Abyss Reprise</em>, a remake of the 2005 action-RPG <em>Tales of the Abyss. </em>It will be released in 2027, Bandai Namco announced on Thursday during <a href=\"https://www.polygon.com/game-awards-tga/\" target=\"_blank\">The Game Awards 2026</a>.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/toar-screenshot-6.jpg",
+      "type": "image/jpeg",
+      "length": "737"
+    },
+    "decision": "keep",
+    "reason": "Game remake announcement is substantive video game news.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-11T01:55:09.442Z"
+  },
+  {
+    "guid": "https://www.polygon.com/the-game-awards-2026-all-winners/",
+    "title": "The Game Awards 2026 Full Winners List",
+    "link": "https://www.polygon.com/the-game-awards-2026-all-winners/",
+    "creator": "Josh Broadwell",
+    "pubDate": "Fri, 11 Dec 2026 00:41:00 GMT",
+    "categories": [
+      "News",
+      "The Game Awards"
+    ],
+    "description": "The Game Awards 2026 winners include GTA 6, unsurprisingly, but quite a few more besides",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/game-awards-tga/\" target=\"_blank\">The Game Awards 2026</a> winners are rolling out now, as Geoff Keighley presents another year of world premiers and acknowledgments of the year's best games. While <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> is nominated for most things, there's still room for quite a few others to have their moment in the spotlight, including <em><a href=\"https://www.polygon.com/007-first-light/\" target=\"_blank\">007: First Light</a>, <a href=\"https://www.polygon.com/control-2-resonant-announcement-remedy-the-game-awards-trailer-release-date/\" target=\"_blank\">Control Resonant</a>, <a href=\"https://www.polygon.com/resident-evil-requiem/\" target=\"_blank\">Resident Evil Requiem</a>,</em> and <a href=\"https://www.polygon.com/game/the-legend-of-zelda-ocarina-of-time/1399/\" target=\"_blank\"><em>The Legend of Zelda: Ocarina of Time</em></a>.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/12/TGA24_KV_02.jpg",
+      "type": "image/jpeg",
+      "length": "1940427"
+    },
+    "decision": "keep",
+    "reason": "Game Awards winners list includes game coverage and announcements.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-11T01:55:09.442Z"
+  },
+  {
+    "guid": "https://www.polygon.com/the-game-awards-2026-all-news-trailers-reveals/",
+    "title": "The Game Awards 2026: All the Winners, News, and Big Reveals",
+    "link": "https://www.polygon.com/the-game-awards-2026-all-news-trailers-reveals/",
+    "creator": "Michael McWhertor",
+    "pubDate": "Fri, 11 Dec 2026 00:28:56 GMT",
+    "categories": [
+      "Gaming"
+    ],
+    "description": "All news, trailers, game reveals, and winners from The Game Awards 2026",
+    "contentEncoded": "<p>Expect world premieres from major studios, updates on upcoming Nintendo Switch, PC, PlayStation, and Xbox games, buzz around indie breakouts, and all the announcements, winners, and celebrity appearances that make <a href=\"https://www.polygon.com/game-awards-tga/\" target=\"_blank\">The Game Awards</a> gaming’s biggest night.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/tga26_closeup_textless.jpg",
+      "type": "image/jpeg",
+      "length": "1780"
+    },
+    "decision": "keep",
+    "reason": "Comprehensive Game Awards coverage of reveals and game news.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-11T01:55:09.442Z"
+  },
+  {
     "guid": "https://www.polygon.com/frank-miller-best-comics/",
     "title": "Batman: The Dark Knight Returns, Sin City, and 5 Other Essential Frank Miller Comics",
     "link": "https://www.polygon.com/frank-miller-best-comics/",
@@ -14464,464 +14688,5 @@
     "reason": "Marvel franchise churn with 'fans furious' premise.",
     "decidedBy": "claude",
     "firstSeen": "2026-11-11T07:01:32.604Z"
-  },
-  {
-    "guid": "https://www.polygon.com/the-odyssey-christopher-nolan-home-release-date/",
-    "title": "Christopher Nolan's The Odyssey Officially Sets Home Release Date",
-    "link": "https://www.polygon.com/the-odyssey-christopher-nolan-home-release-date/",
-    "creator": "Michael McWhertor",
-    "pubDate": "Tue, 10 Nov 2026 22:52:17 GMT",
-    "categories": [
-      "Movies",
-      "The Odyssey"
-    ],
-    "description": "The Odyssey, Christopher Nolan's historical epic, is coming home to VOD and Blu-ray/DVD on Nov. 19.",
-    "contentEncoded": "<p>After a $1.8 billion run at the global box office, Christopher Nolan's <a href=\"https://www.polygon.com/the-odyssey-2026/\" target=\"_blank\"><em>The Odyssey</em></a> is coming home. Universal Pictures Home Entertainment confirmed that Nolan's adaptation of Homer's epic will get a digital and physical release in November, letting viewers relive <em>The Odyssey</em> at home — now with \"exclusive content never-before-seen by audiences.\"</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/the-odyssey.jpg",
-      "type": "image/jpeg",
-      "length": "5865"
-    },
-    "decision": "keep",
-    "reason": "Christopher Nolan prestige film home release news, substantial announcement.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-11T00:34:15.775Z"
-  },
-  {
-    "guid": "https://www.polygon.com/fire-emblem-fortunes-weave-best-games-replacements/",
-    "title": "10 Best Fire Emblem: Fortune's Weave Replacements",
-    "link": "https://www.polygon.com/fire-emblem-fortunes-weave-best-games-replacements/",
-    "creator": "Jen Glennon",
-    "pubDate": "Tue, 10 Nov 2026 22:18:49 GMT",
-    "categories": [
-      "Gaming",
-      "Fire Emblem: Fortune's Weave"
-    ],
-    "description": "If Fire Emblem: Fortune's Weave has got you craving more tactical battles and plenty of allies to recruit, here are a few of our favorites",
-    "contentEncoded": "<p>It's been several weeks now since <em><a href=\"https://www.polygon.com/fire-emblem-fortunes-weave/\" target=\"_blank\">Fire Emblem: Fortune's Weave</a></em>was released for <a href=\"https://www.polygon.com/nintendo-switch-2/\" target=\"_blank\">Nintendo Switch 2</a>, and fans around the world are still exploring this massive game. While you could easily sink hundreds of hours into playing through every Flame Lord's story, you may be wondering what to play after your adventures in Dagda are through. Worry not: we've compiled a list of games like <em>Fortune's Weave</em> to keep your strategic skills sharp while you wait for the story expansion DLC that's slated to be released sometime in 2027. While many of the games on this list are strategy RPGs, some incorporate other standout elements of <em>Fortune's Weave</em>, like its tournament-focused story or the opportunity to recruit dozens of allies. </p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/fire-emblem-fortunes-weave-dietrich.jpg",
-      "type": "image/jpeg",
-      "length": "1178"
-    },
-    "decision": "toss",
-    "reason": "Game recommendations/alternatives list; filler-adjacent content.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-11T00:34:15.775Z"
-  },
-  {
-    "guid": "https://www.polygon.com/sony-cancels-fairgames-live-service-shooter-ps5/",
-    "title": "PlayStation Officially Cancels Live-service Shooter Fairgames",
-    "link": "https://www.polygon.com/sony-cancels-fairgames-live-service-shooter-ps5/",
-    "creator": "Austin Manchester",
-    "pubDate": "Tue, 10 Nov 2026 21:27:49 GMT",
-    "categories": [
-      "News",
-      "Fairgames",
-      "PlayStation",
-      "PC"
-    ],
-    "description": "Sony has canceled Haven's Fairgames, a live-service shooter revealed in 2023. The studio will now become a support team.",
-    "contentEncoded": "<p><a href=\"http://polygon.com/playstation?_gl=1*1h5r53m*_ga*MTI2MDMyNTA1MC4xNzkyNjczMzQ4*_ga_3RRF1V8L1B*czE3OTQzNDMxNzIkbzYzJGcxJHQxNzk0MzQ1MzEyJGo2MCRsMCRoMA..\" target=\"_blank\">Sony</a> has canceled <a href=\"https://www.polygon.com/23736464/fairgames-trailer-jade-raymond-haven-studio-sony-playstation-showcase/\" target=\"_blank\"><em>Fairgames</em></a> (aka <em>Fairgame$</em>) three years after the live-service shooter was announced, <a href=\"https://www.bloomberg.com/news/articles/2026-11-10/playstation-cancels-online-shooting-title-fairgames\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Bloomberg</a> reported on Tuesday. No one at its developer, Haven Studios, is getting laid off, and instead Haven will support other Sony Interactive Entertainment-owned studios, according to that report.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/9a417a36-b37d-4788-8a49-0111aee41351.jpeg",
-      "type": "image/jpeg",
-      "length": "1862"
-    },
-    "decision": "keep",
-    "reason": "Video game business/industry news; PlayStation development update.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-11T00:34:15.775Z"
-  },
-  {
-    "guid": "https://www.polygon.com/dragon-age-alternatives-upcoming-rpgs/",
-    "title": "4 Upcoming Fantasy RPGs Better Than Waiting for a New Dragon Age",
-    "link": "https://www.polygon.com/dragon-age-alternatives-upcoming-rpgs/",
-    "creator": "Rebecca Corgan",
-    "pubDate": "Tue, 10 Nov 2026 21:00:17 GMT",
-    "categories": [
-      "Polygon Lists",
-      "Dragon Age",
-      "Solasta II",
-      "Outward 2",
-      "Fable",
-      "Clockwork Revolution"
-    ],
-    "description": "Want more Dragon Age? These four upcoming RPGs, one playable today, deliver the companions, tactical fights, and choices that follow you around.",
-    "contentEncoded": "<p>The fire’s burning low. The road ahead looks grim. The companion who has spent half your journey needling you clearly has something on their mind, and you’re one or two correct dialogue choices away from getting them to spill. You pick a reply. You feel it land. Then somebody makes a joke about cheese, and the tension breaks.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/solasta-2-party-loading-screen.jpg",
-      "type": "image/jpeg",
-      "length": "324"
-    },
-    "decision": "toss",
-    "reason": "Game recommendations list; alternatives-based filler content.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-11T00:34:15.775Z"
-  },
-  {
-    "guid": "https://www.polygon.com/zelda-ocarina-of-time-oot-remake-sinking-lure-location/",
-    "title": "How to get the Sinking Lure in Zelda Ocarina of Time",
-    "link": "https://www.polygon.com/zelda-ocarina-of-time-oot-remake-sinking-lure-location/",
-    "creator": "Julia Lee",
-    "pubDate": "Tue, 10 Nov 2026 20:23:51 GMT",
-    "categories": [
-      "Guides",
-      "The Legend of Zelda: Ocarina of Time"
-    ],
-    "description": "The Sinking Lure makes fishing easier in Ocarina of Time, but also helps hook the Hylian loach. Here's where it's located and how to get it.",
-    "contentEncoded": "<p>The <strong>Sinking Lure</strong> is an optional item you can find in <a href=\"https://www.polygon.com/the-legend-of-zelda-ocarina-of-time-remake/\" target=\"_blank\"><em>The Legend of Zelda: Ocarina of Time</em></a> remake, but the conditions for finding it are a little confusing. The lure itself isn't necessary for beating the game, and you can't even leave the fishing pond with it, so don't fret if this is something you're stuck on.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/obs64_2026-11-10_14-11-36.jpg",
-      "type": "image/jpeg",
-      "length": "346"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-11T00:34:15.775Z"
-  },
-  {
-    "guid": "https://www.polygon.com/big-walks-ai-controversy-goty-2026/",
-    "title": "Big Walk AI Controversy Is a GOTY Awards Twist Sparking a Bigger Debate",
-    "link": "https://www.polygon.com/big-walks-ai-controversy-goty-2026/",
-    "creator": "Ari Notis",
-    "pubDate": "Tue, 10 Nov 2026 19:25:34 GMT",
-    "categories": [
-      "Analysis",
-      "Big Walk"
-    ],
-    "description": "Big Walk faces a hurdle ahead of GOTY season, as IGF jury members draw a hardline stance against voting for games that have any AI use whatsoever.",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/big-walk/\" target=\"_blank\"><em>Big Walk</em></a>, one of the <a href=\"https://www.polygon.com/big-walk-review-roundup/\" target=\"_blank\">best-reviewed games of 2026</a> and by all measures a Game of the Year darling, faces a crossroads on the eve of awards season. Following a recent disclosure of AI use from its developer, <em>Big Walk</em>’s chances at one awards show seem fraught. And its shot at the big one (December’s Game Awards) might be impacted. But it’s not just a chapter in 2026’s awards show saga. In many ways, it’s a boiling over of a debate that’s been bubbling in the games industry for several years now.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/big-walk.png",
-      "type": "image/jpeg",
-      "length": "6721"
-    },
-    "decision": "keep",
-    "reason": "Game industry news and GOTY awards debate affecting game releases.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-10T19:38:05.975Z"
-  },
-  {
-    "guid": "https://www.polygon.com/zelda-ocarina-time-remake-funny-moments/",
-    "title": "Nobody Said The Legend of Zelda: Ocarina of Time Was This Funny",
-    "link": "https://www.polygon.com/zelda-ocarina-time-remake-funny-moments/",
-    "creator": "Jen Glennon",
-    "pubDate": "Tue, 10 Nov 2026 19:19:58 GMT",
-    "categories": [
-      "Opinion",
-      "The Legend of Zelda: Ocarina of Time"
-    ],
-    "description": "It may be impossible to play Zelda: Ocarina of Time totally free of spoilers in 2026, but the jokes are 100% fresh.",
-    "contentEncoded": "<p>Though I’ve never played <a href=\"https://www.polygon.com/the-legend-of-zelda-ocarina-of-time-remake/\" target=\"_blank\"><em>The Legend of Zelda: Ocarina of Time</em></a> until now, I’ve heard people sing its praises for years. Mostly, this revolved around its <a href=\"https://www.metacritic.com/game/the-legend-of-zelda-ocarina-of-time/\" target=\"_blank\">impossibly high score of 99</a> on Metacritic, its influential open world and combat design, and its memorable dungeons. But none of those ardent fans bothered to tell me that this classic game has some genuinely hilarious moments. Because the game was originally released 28 years ago, a spoiler-free experience is pretty much off the table for me. But the goofs and gags? Those are all 100% fresh.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zeldaootremake_guide_princessruto_lead.jpg",
-      "type": "image/jpeg",
-      "length": "271"
-    },
-    "decision": "toss",
-    "reason": "Nostalgia retrospective of old game with no new substance.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-10T19:38:05.975Z"
-  },
-  {
-    "guid": "https://www.polygon.com/tsarevna-official-gameplay-trailer-dancer-slasher-game/",
-    "title": "2027's Most Stylish Action Game Looks Spectacular in First Official Gameplay",
-    "link": "https://www.polygon.com/tsarevna-official-gameplay-trailer-dancer-slasher-game/",
-    "creator": "Austin Manchester",
-    "pubDate": "Tue, 10 Nov 2026 19:07:20 GMT",
-    "categories": [
-      "News",
-      "PC"
-    ],
-    "description": "Tsarevna is an upcoming hack-and-slash action game that uses motion capture from a real ballerina for its dance-inspired melee combat.",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/gaming/607577/tsarevna-ballet-combat-slasher-game-announced/\" target=\"_blank\"><em>Tsarevna</em> was announced last year</a>, and immediately grabbed our attention. Billed as the \"world's first ballet-inspired\" action game on its <a href=\"https://store.steampowered.com/app/3348640/TSAREVNA_Age_of_Tales/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Steam page</a>, it features motion capture from real-life ballerina Alyona Kovalyova for its hack-and-slash gameplay. In a new gameplay trailer released Tuesday, that ballet action is on full display, making <em>Tsarevna</em> shoot up my list of most anticipated 2027 games.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/tsarevna-screenshot.jpg",
-      "type": "image/jpeg",
-      "length": "529"
-    },
-    "decision": "keep",
-    "reason": "New action game announcement with official gameplay reveal.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-10T19:38:05.975Z"
-  },
-  {
-    "guid": "https://www.polygon.com/absolute-batman-saves-dc-comics-skydance-shakeup-james-gunn-fired/",
-    "title": "Batman Just Officially Saved DC Comics From a Terrible Fate",
-    "link": "https://www.polygon.com/absolute-batman-saves-dc-comics-skydance-shakeup-james-gunn-fired/",
-    "creator": "Willa Rowe",
-    "pubDate": "Tue, 10 Nov 2026 19:06:46 GMT",
-    "categories": [
-      "News",
-      "DC Universe",
-      "Batman"
-    ],
-    "description": "After James Gunn is ousted by Skydance, DC Comics may have avoided a similiar fate thanks to Absolute Batman",
-    "contentEncoded": "<p>Business mergers always come with shake-ups, and Skydance's recent acquisition of Warner Bros. Discovery was inevitably going to be messy in some way. What was unexpected, however, was this week's announcement that <a href=\"https://www.polygon.com/dc-studios-james-gunn-peter-safran-jeremy-latcham-skydance/\" target=\"_blank\">James Gunn and Peter Safran would be stepping down as co-heads of DC Studios</a>. At the same time, Skydance has initiated layoffs in other divisions such as <a href=\"https://variety.com/2026/gaming/news/skydance-games-warner-bros-layoffs-1236943276/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Skydance Games</a>. One area that seems to have escaped the chopping block for now, though, is DC Comics.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/absolute-batman-cover.jpg",
-      "type": "image/jpeg",
-      "length": "744"
-    },
-    "decision": "toss",
-    "reason": "Big-franchise DC churn: casting/business gossip, not prestige film.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-10T19:38:05.975Z"
-  },
-  {
-    "guid": "https://www.polygon.com/zelda-ocarina-of-time-remake-oot-fire-arrow-how-to-unlock/",
-    "title": "How to unlock Fire Arrows in Zelda Ocarina of Time",
-    "link": "https://www.polygon.com/zelda-ocarina-of-time-remake-oot-fire-arrow-how-to-unlock/",
-    "creator": "Paulo Kawanishi",
-    "pubDate": "Tue, 10 Nov 2026 19:02:49 GMT",
-    "categories": [
-      "Guides",
-      "The Legend of Zelda: Ocarina of Time"
-    ],
-    "description": "Here's how to unlock fire arrows in The Legend of Zelda: Ocarina of Time remake and the prerequisites you must meet.",
-    "contentEncoded": "<p>Unlocking <strong>Fire Arrows</strong> is a great way to expand Link's arsenal in <a href=\"https://www.polygon.com/the-legend-of-zelda-ocarina-of-time-remake/\" target=\"_blank\"><em>The Legend of Zelda: Ocarina of Time</em></a><em></em>remake. By hitting targets with these special arrows, Link can set them on fire, which is fairly useful in different scenarios, from fighting certain enemies to lighting totems to open doors. Before you can get your hands on them, you will need to progress through the story and solve a riddle.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/fire-arrow_oot.jpg",
-      "type": "image/jpeg",
-      "length": "644"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-10T19:38:05.975Z"
-  },
-  {
-    "guid": "https://www.polygon.com/target-pokemon-drawing-30th-anniversary-booster-bundle-tcg-how-to-enter/",
-    "title": "Target's New 'Pokémon' 30th Anniversary Drawing Is A Must-See For TCG Fans",
-    "link": "https://www.polygon.com/target-pokemon-drawing-30th-anniversary-booster-bundle-tcg-how-to-enter/",
-    "creator": "Patricia Hernandez",
-    "pubDate": "Tue, 10 Nov 2026 18:23:18 GMT",
-    "categories": [
-      "News",
-      "Pokemon",
-      "Pokemon Trading Card Game"
-    ],
-    "description": "Target is raffling Ascended Heroes & the best Pokémon TCG set of 2026 for a limited time, and it's a good deal when you break down cost-per-pack",
-    "contentEncoded": "<p>Pokémon fans were thrilled to hear about <a href=\"https://www.polygon.com/target-pokemon-raffle-lottery-tcg-how-does-it-work-enter-rules-where/\" target=\"_blank\">Target's new trading card game raffle system</a>, which gives collectors a fairer chance to secure products against retail bots. The retailer initially debuted the drawing system with a small three-pack of an older Pokémon set, Destined Rivals. Now, however, Target has begun raffling out two products fans were hoping for all along: <a href=\"https://www.polygon.com/pokemon-30th-anniversary-tcg-expansion-product-list-etb-ultra-premium/\" target=\"_blank\">the 30th Anniversary TCG set</a>, and the Ascended Heroes set. </p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24836298/pikachu_artwork.jpg",
-      "type": "image/jpeg",
-      "length": "235753"
-    },
-    "decision": "toss",
-    "reason": "Pokémon TCG retail/restock story; trading card scalper content.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-10T19:38:05.975Z"
-  },
-  {
-    "guid": "https://www.polygon.com/ps-plus-game-catalog-november-2026-update-death-stranding-2/",
-    "title": "PlayStation Plus November Games Lineup Officially Announced, Includes Death Stranding 2",
-    "link": "https://www.polygon.com/ps-plus-game-catalog-november-2026-update-death-stranding-2/",
-    "creator": "Austin Manchester",
-    "pubDate": "Tue, 10 Nov 2026 18:19:38 GMT",
-    "categories": [
-      "News",
-      "PlayStation",
-      "Death Stranding 2: On the Beach",
-      "Like a Dragon: Pirate Yakuza in Hawaii"
-    ],
-    "description": "PlayStation adds new games each month to its PS Plus Games Catalog for subscribers to enjoy. Here's what Extra/Premium users get in November 2026.",
-    "contentEncoded": "<p>On Tuesday, <a href=\"https://blog.playstation.com/2026/11/10/playstation-plus-game-catalog-for-november-death-stranding-2-on-the-beach-like-a-dragon-pirate-yakuza-in-hawaii-atomfall-dragon-quest-iii-hd-2d-remake-and-more/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Sony Interactive Entertainment revealed</a> the lineup of games joining the <a href=\"http://polygon.com/playstation\" target=\"_blank\">PlayStation</a> Plus Game Catalog in November. <em>Death Stranding 2: On the Beach</em>, <em>Like a Dragon: Pirate Yakuza in Hawaii</em>, <em>Dragon Quest 3 HD-2D Remake</em>, and more will be available to play on Sony's subscription service.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/06/death-stranding-2-porter-grade-stats.jpg",
-      "type": "image/jpeg",
-      "length": "864949"
-    },
-    "decision": "keep",
-    "reason": "PlayStation service news with major game availability updates.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-10T19:38:05.975Z"
-  },
-  {
-    "guid": "https://www.polygon.com/costco-pokemon-30th-anniversary-etb-booster-bundle-stock-price-when-locations/",
-    "title": "Costco’s New 'Pokémon' 30th Anniversary Bundle Is An Unbelievable Deal",
-    "link": "https://www.polygon.com/costco-pokemon-30th-anniversary-etb-booster-bundle-stock-price-when-locations/",
-    "creator": "Patricia Hernandez",
-    "pubDate": "Tue, 10 Nov 2026 18:18:00 GMT",
-    "categories": [
-      "News",
-      "Pokemon",
-      "Pokemon Trading Card Game"
-    ],
-    "description": "Pokémon TCG collectors can nab a 30th Anniversary ETB and Booster Bundle cheaper than at Target, Walmart, and Best Buy",
-    "contentEncoded": "<p>Warehouse retailer Costco is determined to blow its competitors out of the water when it comes to selling <a href=\"https://www.polygon.com/pokemon/?_gl=1%2A1g7ps4o%2A_ga%2AOTQzMDQxNDc3LjE3NzA5NjcxMjg.%2A_ga_3RRF1V8L1B%2AczE3OTQzMzY1MDUkbzQ5NiRnMSR0MTc5NDMzOTY5MiRqNDgkbDAkaDA.\" target=\"_blank\">Pokémon</a> Trading Card Game products. A couple of months after debuting <a href=\"https://www.polygon.com/pokemon-tcg-ascended-heroes-etb-costco-price-restock-locations-when/\" target=\"_blank\">the best Pokémon deal of 2026</a>, the members-only retailer is back with another offer that sounds too good to be true. This time, Costco's promotion targets Pokémon collectors hunting for <a href=\"https://www.polygon.com/pokemon-30th-anniversary-upc-ultra-premium-preorder-target-walmart-prices/\" target=\"_blank\">the elusive</a><a href=\"https://www.polygon.com/pokemon-30th-anniversary-tcg-expansion-product-list-etb-ultra-premium/\" target=\"_blank\">30th Anniversary collection</a>.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/pikachu-025-thumbnail.jpg",
-      "type": "image/jpeg",
-      "length": "1023"
-    },
-    "decision": "toss",
-    "reason": "Pokémon TCG retail/pricing story; trading card scalper content.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-10T19:38:05.975Z"
-  },
-  {
-    "guid": "https://www.polygon.com/marvel-rivals-new-heroes-nightcrawler-dracula-season-11/",
-    "title": "Doomsday Officially Comes to Marvel Rivals With an X-Men Icon",
-    "link": "https://www.polygon.com/marvel-rivals-new-heroes-nightcrawler-dracula-season-11/",
-    "creator": "Elijah Gonzalez",
-    "pubDate": "Tue, 10 Nov 2026 18:12:27 GMT",
-    "categories": [
-      "Gaming",
-      "Marvel Rivals",
-      "Avengers: Doomsday"
-    ],
-    "description": "Marvel Rivals announced its next two heroes coming to Season 11.",
-    "contentEncoded": "<p>As usual with <a href=\"https://www.polygon.com/game/marvel-rivals/443869/\" target=\"_blank\"><em>Marvel Rivals</em></a>, it seems NetEase’s hints about the game's next hero panned out. Nightcrawler is on the way. He's releasing Season 11: Doomsday, which will be out on Nov. 13. The animated trailer revealing this beloved X-Man does a great job of conveying the character’s selflessness as he warps to and fro to save as many innocent bystanders as he can before getting hit by an airplane. Is it a little on the nose when he warps onto a cross as the sun filters in like a Renaissance painting? Yes, but it goes very hard. Nightcrawler’s official announcement comes after NetEase teased his appearance in the Gallery Card hints, and after a leak from well-known <em>Rivals </em>dataminer <a href=\"https://x.com/X0X_LEAK/status/2119067352318845361?a=ftdAzC7P5kpJf4CYbJA&s=20\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">X0X_LEAK</a>.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/marvel-rivals-season-10-5-release-time.jpg",
-      "type": "image/jpeg",
-      "length": "1245"
-    },
-    "decision": "toss",
-    "reason": "Big-franchise Marvel churn: hero announcements and casting gossip.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-10T19:38:05.975Z"
-  },
-  {
-    "guid": "https://www.polygon.com/sony-shuts-down-playstation-plus-pc-app-december-2026/",
-    "title": "PlayStation Pulls Back Further From PC With End of PS Plus App",
-    "link": "https://www.polygon.com/sony-shuts-down-playstation-plus-pc-app-december-2026/",
-    "creator": "Sam Hill",
-    "pubDate": "Tue, 10 Nov 2026 18:05:04 GMT",
-    "categories": [
-      "Gaming",
-      "PlayStation",
-      "PS5"
-    ],
-    "description": "PlayStation Plus is losing its PC streaming app in December as Sony makes another change to its gaming business.",
-    "contentEncoded": "<p>Sony is making another change to how PlayStation users access its games outside its consoles, with the company preparing to shut down the PlayStation Plus app on PC next month.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/10/ps5-pro-games-list.jpg",
-      "type": "image/jpeg",
-      "length": "70364"
-    },
-    "decision": "keep",
-    "reason": "PlayStation/Sony gaming business news affecting service availability.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-10T19:38:05.975Z"
-  },
-  {
-    "guid": "https://www.polygon.com/booker-prize-2026-the-end-of-everything-harrison-sci-fi/",
-    "title": "A Sci-Fi Novel Just Won the Booker Prize for the First Time",
-    "link": "https://www.polygon.com/booker-prize-2026-the-end-of-everything-harrison-sci-fi/",
-    "creator": "Francesco Cacciatore",
-    "pubDate": "Tue, 10 Nov 2026 10:37:10 GMT",
-    "categories": [
-      "News",
-      "Sci-Fi"
-    ],
-    "description": "M. John Harrison is the first science fiction author to win the Booker Prize, receiving the award for his novel The End of Everything",
-    "contentEncoded": "<p>M. John Harrison's <a href=\"https://thebookerprizes.com/the-booker-library/books/the-end-of-everything\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><em>The End of Everything</em></a> was awarded the 2026 Booker Prize. This marks the first time that a sci-fi novel has won the prestigious literary award for works of fiction in English published in the United Kingdom or Ireland.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/bp-2022_trophy-02.jpg",
-      "type": "image/jpeg",
-      "length": "49"
-    },
-    "decision": "toss",
-    "reason": "Book/literary news, not game-related or horror content.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-10T11:40:17.674Z"
-  },
-  {
-    "guid": "https://www.polygon.com/warhammer-survivors-impressions/",
-    "title": "Warhammer Survivors Isn’t Good Enough to Be a Vampire Survivors Replacement",
-    "link": "https://www.polygon.com/warhammer-survivors-impressions/",
-    "creator": "Tomas Franzese",
-    "pubDate": "Tue, 10 Nov 2026 10:00:18 GMT",
-    "categories": [
-      "Warhammer 40,000",
-      "Warhammer Survivors",
-      "Vampire Survivors"
-    ],
-    "description": "Warhammer Survivors isn’t quite good enough to be a Vampire Survivors replacement, but it’s the next best thing",
-    "contentEncoded": "<p><em>Vampire</em><a href=\"https://www.polygon.com/warhammer-survivors-release-vampire-survivors-clone/\" target=\"_blank\"><em></em></a><em>Survivors</em> and its plethora of clones are always more fun in hour ten than hour one. The passive nature of the auto-attack gameplay means this style of experience lives or dies by how fun and visually over-the-top the action can get once you upgrade your character, gain access to more weapons, and manage to survive long enough to level up or evolve your weapons.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/warhammer-survivors-screenshot-brother-luca-s-might.png",
-      "type": "image/jpeg",
-      "length": "3099"
-    },
-    "decision": "keep",
-    "reason": "Game review/impression of a roguelike title.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-10T11:40:17.674Z"
-  },
-  {
-    "guid": "https://www.polygon.com/nintendo-switch-2-digital-games-eshop-gifts/",
-    "title": "Nintendo Adds eShop Gifting to Switch Consoles",
-    "link": "https://www.polygon.com/nintendo-switch-2-digital-games-eshop-gifts/",
-    "creator": "Ashely Claudino",
-    "pubDate": "Tue, 10 Nov 2026 09:52:40 GMT",
-    "categories": [
-      "News",
-      "Nintendo",
-      "Nintendo Switch 2",
-      "nintendo switch"
-    ],
-    "description": "Nintendo Switch update introduces the ability to gift digital software purchased on the eShop.",
-    "contentEncoded": "<p>The latest <a href=\"https://www.polygon.com/tag/nintendo-switch/\" target=\"_blank\">Nintendo Switch</a> system update added support for an upcoming feature that will let users gift digital software purchased through the eShop. The gifting system is set to launch this month, meaning Switch users will be able to add digital games to their letters to Santa this festive season.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/mario-christmas.jpg",
-      "type": "image/jpeg",
-      "length": "604"
-    },
-    "decision": "keep",
-    "reason": "Video game platform news and feature update.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-10T11:40:17.674Z"
-  },
-  {
-    "guid": "https://www.polygon.com/godzilla-minus-zero-christopher-nolan-oppenheimer-nuclear-war/",
-    "title": "'Godzilla Minus Zero' Exposes the Biggest Problem with Christopher Nolan's World War II Epic",
-    "link": "https://www.polygon.com/godzilla-minus-zero-christopher-nolan-oppenheimer-nuclear-war/",
-    "creator": "Jake Kleinman",
-    "pubDate": "Tue, 10 Nov 2026 09:00:17 GMT",
-    "categories": [
-      "Analysis",
-      "Movies",
-      "Godzilla Minus Zero",
-      "Godzilla Minus One",
-      "Oppenheimer"
-    ],
-    "description": "Director Takashi Yamazaki made his new Godzilla movie in direct response to Christopher Nolan's film",
-    "contentEncoded": "<p>Notably, neither movie actually depicted those nuclear explosions or their immediate aftermath onscreen, but three years later, one of those directors has done exactly that — and it's not Nolan.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/mcdinte_ec196.jpg",
-      "type": "image/jpeg",
-      "length": "1051"
-    },
-    "decision": "keep",
-    "reason": "Substantive film analysis comparing prestige projects.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-10T11:40:17.674Z"
-  },
-  {
-    "guid": "https://www.polygon.com/best-far-side-comics-dinosaurs/",
-    "title": "10 Funniest 'Far Side' Comics About Dinosaurs That Prove Gary Larson Is a Mad Genius",
-    "link": "https://www.polygon.com/best-far-side-comics-dinosaurs/",
-    "creator": "Brian VanHooker",
-    "pubDate": "Tue, 10 Nov 2026 08:20:17 GMT",
-    "categories": [
-      "Polygon Lists",
-      "comic strip"
-    ],
-    "description": "The Far Side ran from 1980 until 1995 and Larson created over 4,000 strips during that time. Dozens of them featured dinosaurs.",
-    "contentEncoded": "<p><a id=\"pwos-start-7762\" target=\"_blank\"></a></p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/screen-shot-2026-09-01-at-9-35-25-am.jpg",
-      "type": "image/jpeg",
-      "length": "191"
-    },
-    "decision": "toss",
-    "reason": "Retrospective list of old comic strips, not game/horror related.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-10T11:40:17.674Z"
   }
 ]
