@@ -1,5 +1,204 @@
 [
   {
+    "guid": "https://www.polygon.com/10-funniest-far-side-comics-about-penguins/",
+    "title": "10 Funniest 'Far Side' Comics About Penguins That Prove Gary Larson Is Unbeatable",
+    "link": "https://www.polygon.com/10-funniest-far-side-comics-about-penguins/",
+    "creator": "Brian VanHooker",
+    "pubDate": "Sat, 12 Dec 2026 09:04:17 GMT",
+    "categories": [
+      "Analysis"
+    ],
+    "description": "In addition to cows and dinosaurs, Gary Larson loved to make fun of penguins. Here are his 10 best penguin-focused Far Side comics",
+    "contentEncoded": "<p>Everybody agrees that penguins are funny. They walk funny. They sound funny. They all look like they’re wearing tiny little tuxedos. They’re birds, but they can’t fly — that’s very funny. They live in utterly ridiculous places, and they fall down all the time.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/screen-shot-2026-11-11-at-7-38-12-am-1.jpg",
+      "type": "image/jpeg",
+      "length": "72"
+    },
+    "decision": "toss",
+    "reason": "Nostalgia retrospective about classic comic strips; filler content.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-12T09:22:44.417Z"
+  },
+  {
+    "guid": "https://www.polygon.com/calvin-and-hobbes-best-sledding-comics/",
+    "title": "5 'Calvin and Hobbes' Sledding Comics That Make the Final Strip Even Better",
+    "link": "https://www.polygon.com/calvin-and-hobbes-best-sledding-comics/",
+    "creator": "Brian VanHooker",
+    "pubDate": "Sat, 12 Dec 2026 09:00:17 GMT",
+    "categories": [
+      "Polygon Lists",
+      "comic strip"
+    ],
+    "description": "Bill Watterson loved to depict Calvin and Hobbes sledding in the snow. Here are the five best.",
+    "contentEncoded": "<p>Without a doubt, the best-ever depiction of Calvin and Hobbes sledding is during the final <a href=\"https://www.polygon.com/comics/\" target=\"_blank\">comic</a> strip of the whole series, which ran on Dec. 31, 1995. After just 10 years of publishing the beloved comic, cartoonist Bill Watterson bucked the trend of popular comic strips running for decades by concluding <a href=\"https://www.polygon.com/calvin-and-hobbes-best-christmas-comics/\" target=\"_blank\"><em>Calvin and Hobbes</em></a> before it wore out its welcome. The final strip features the duo early on New Year’s Day after a fresh snowfall. They’re excited by the possibilities that lay ahead; then they get on Calvin’s sled and ride off into the distance.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-10-at-4-49-17-pm.jpg",
+      "type": "image/jpeg",
+      "length": "34"
+    },
+    "decision": "toss",
+    "reason": "Nostalgia retrospective about classic comic strips; filler content.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-12T09:22:44.417Z"
+  },
+  {
+    "guid": "https://www.polygon.com/paramount-plus-hbo-max-streaming-service-skydance-warner-bros/",
+    "title": "Say Goodbye to a Major Streaming Service: Paramount Plus Is Officially Being Phased Out",
+    "link": "https://www.polygon.com/paramount-plus-hbo-max-streaming-service-skydance-warner-bros/",
+    "creator": "Michael McWhertor",
+    "pubDate": "Sat, 12 Dec 2026 02:30:17 GMT",
+    "categories": [
+      "News"
+    ],
+    "description": "HBO Max and Paramount Plus are officially becoming one streaming service under Skydance as the Warner Bros.-Paramount merger completes.",
+    "contentEncoded": "<p>HBO Max and Paramount Plus are two of the leading players in <a href=\"https://www.polygon.com/what-to-watch/\" target=\"_blank\">streaming</a>, but the two will soon officially become one thanks to the recently completed merger of Paramount and Warner Bros. Discovery.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/lioness.jpg",
+      "type": "image/jpeg",
+      "length": "411"
+    },
+    "decision": "toss",
+    "reason": "Generic streaming service news; not game/horror/prestige film related.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-12T09:22:44.417Z"
+  },
+  {
+    "guid": "https://www.polygon.com/pokemon-go-december-community-weekend-2026-event-shiny-best/",
+    "title": "Pokémon Go December Community Weekend 2026 event guide",
+    "link": "https://www.polygon.com/pokemon-go-december-community-weekend-2026-event-shiny-best/",
+    "creator": "Julia Lee",
+    "pubDate": "Sat, 12 Dec 2026 02:00:16 GMT",
+    "categories": [
+      "Guides",
+      "Pokemon GO"
+    ],
+    "description": "Here's everything you need to know about Pokémon Go's 2026 December Community Day event.",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/game/pokemon-go/38713/\" target=\"_blank\"><em>Pokémon Go</em></a>'s big yearly <strong>December Community Day</strong> (or Community Weekend) event for 2026 is kicking off soon, and will take place on <strong>Dec. 12 and 13 from 2-5 p.m</strong>. in your local time zone on both days. This is a great time to catch up on Pokémon you may have missed throughout the year, whether you just need to evolve them to get special moves or you're on the hunt for a shiny.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jlee_261210_1001_pogo_deccd.jpg",
+      "type": "image/jpeg",
+      "length": "1563"
+    },
+    "decision": "toss",
+    "reason": "Rule: category \"Guides\"",
+    "decidedBy": "rule",
+    "firstSeen": "2026-12-12T09:22:44.417Z"
+  },
+  {
+    "guid": "https://www.polygon.com/predator-prey-dan-trachtenberg-sleeping-beauty-disney/",
+    "title": "Predator Director Is Officially Rebooting Another Cinematic Classic",
+    "link": "https://www.polygon.com/predator-prey-dan-trachtenberg-sleeping-beauty-disney/",
+    "creator": "Sam Hill",
+    "pubDate": "Sat, 12 Dec 2026 01:30:17 GMT",
+    "categories": [
+      "News"
+    ],
+    "description": "Prey and Predator: Badlands director Dan Trachtenberg is rebooting another classic, with a new Sleeping Beauty movie for Disney.",
+    "contentEncoded": "<p>Dan Trachtenberg has spent the past few years proving he can put a fresh spin on some of Hollywood’s most recognizable franchises. After making his feature debut with the tense 2016 thriller <a href=\"https://www.polygon.com/2016/3/11/11194186/10-cloverfield-lane-review-an-intense-and-thrilling-joyride/\" target=\"_blank\"><em>10 Cloverfield Lane</em></a>, Trachtenberg moved into the Predator universe with 2022’s <a href=\"https://www.polygon.com/reviews/23287600/prey-review-predator-hulu/\" target=\"_blank\"><em>Prey</em></a>, followed by <a href=\"https://www.polygon.com/predator-badlands-review/\" target=\"_blank\"><em>Predator: Badlands</em></a> and the animated <a href=\"https://www.polygon.com/sci-fi/604315/predator-killer-of-killers-arnold-schwarzeneggers-dutch-return/\" target=\"_blank\"><em>Predator: Killer of Killers</em></a>.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/pb-tp2-088901.jpg",
+      "type": "image/jpeg",
+      "length": "670"
+    },
+    "decision": "toss",
+    "reason": "Disney remake news without prestige/substance; not anticipated project.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-12T09:22:44.417Z"
+  },
+  {
+    "guid": "https://www.polygon.com/free-games-right-now-steam-epic-ps-plus-dec-11-17/",
+    "title": "Every Free Game on Steam, Epic, and Xbox Right Now (Dec. 11-17)",
+    "link": "https://www.polygon.com/free-games-right-now-steam-epic-ps-plus-dec-11-17/",
+    "creator": "Ashely Claudino",
+    "pubDate": "Fri, 11 Dec 2026 22:48:28 GMT",
+    "categories": [
+      "Gaming",
+      "Steam"
+    ],
+    "description": "Check out the free games you can try out this week across all digital platforms.",
+    "contentEncoded": "<p>Every week, there are limited-time offers that allow players to enjoy games for free, whether as temporary or permanent additions to their digital libraries. Here's everything that frugal and curious gaming fans can enjoy between Dec. 4 and Dec. 10, so they can make the most of their week without spending a dime.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/s-box.jpg",
+      "type": "image/jpeg",
+      "length": "744"
+    },
+    "decision": "toss",
+    "reason": "Generic free games list; filler/guide content.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-12T09:22:44.417Z"
+  },
+  {
+    "guid": "https://www.polygon.com/palworld-free-weekend-steam-december-2026/",
+    "title": "Brilliant 'Pokémon With Guns' Game Is Completely Free to Play for a Limited Time",
+    "link": "https://www.polygon.com/palworld-free-weekend-steam-december-2026/",
+    "creator": "Sam Hill",
+    "pubDate": "Fri, 11 Dec 2026 21:06:19 GMT",
+    "categories": [
+      "Gaming",
+      "Palworld",
+      "Steam"
+    ],
+    "description": "Palworld is free to play on Steam this weekend. Here’s how to claim it, what the game is about, and how your save carries over.",
+    "contentEncoded": "<p>Imagine catching a cuddly monster, putting it to work on your assembly line, and then handing it a rocket launcher when raiders show up. That's the pitch for <em><a href=\"https://www.polygon.com/game/palworld/40938/\" target=\"_blank\">Palworld</a></em>, Pocketpair's chaotic mix of creature collecting, base building, and survival, and it's <a href=\"https://store.steampowered.com/app/1623730/Palworld/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">free to play on Steam this weekend</a>. The free weekend gives anyone who hasn't tried the game a chance to jump in ahead of <a href=\"https://x.com/Palworld_EN/status/2128655697135247578\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">its next major update</a> releasing next week.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/panthalus.JPG",
+      "type": "image/jpeg",
+      "length": "79"
+    },
+    "decision": "keep",
+    "reason": "Relevant video game news and free-play opportunity announcement.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-12T09:22:44.417Z"
+  },
+  {
+    "guid": "https://www.polygon.com/the-matrix-movies-streaming-free-pluto-tv-december-2026/",
+    "title": "27 Years Later, Science-Fiction's Groundbreaking 4-Part Saga Is Free to Watch on Streaming",
+    "link": "https://www.polygon.com/the-matrix-movies-streaming-free-pluto-tv-december-2026/",
+    "creator": "Corey Plante",
+    "pubDate": "Fri, 11 Dec 2026 21:04:17 GMT",
+    "categories": [
+      "What to Watch",
+      "The Matrix",
+      "The Matrix",
+      "The Matrix Reloaded",
+      "The Matrix Revolutions"
+    ],
+    "description": "Rediscover the groundbreaking sci-fi saga that changed action cinema forever, now streaming free on Pluto TV.",
+    "contentEncoded": "<p>Some science fiction franchises are so ambitious they become their own cinematic languages. <a href=\"https://www.polygon.com/star-wars/\" target=\"_blank\">Star Wars</a> built an entire galaxy with a mythology that’s still growing almost 50 years later, while <a href=\"https://www.polygon.com/blade-runner-2099/\" target=\"_blank\"><em>Blade Runner</em></a> helped define the vision of a far-future Los Angeles through <span>rapid technological advancement</span> and unchecked capitalism. They’re the kinds of franchises that can change the way we imagine the future, influencing everything from fashion and technology to the stories other filmmakers want to tell. Plenty of franchises have tried to capture that same vibe, but few have managed to pull it off quite like <a href=\"https://www.polygon.com/tag/the-matrix/\" target=\"_blank\"><em>The Matrix</em></a>.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/mcdmare_ec116.jpg",
+      "type": "image/jpeg",
+      "length": "874"
+    },
+    "decision": "toss",
+    "reason": "Streaming clickbait headline; classic film now free on streaming.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-12T09:22:44.417Z"
+  },
+  {
+    "guid": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-11-13/",
+    "title": "10 New Movies to Watch This Weekend on Netflix, Prime Video, and HBO Max (December 11 - 13)",
+    "link": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-11-13/",
+    "creator": "Maria Loreto",
+    "pubDate": "Fri, 11 Dec 2026 21:00:18 GMT",
+    "categories": [
+      "Polygon Lists",
+      "Movies"
+    ],
+    "description": "In this week's movie column, there's a gorgeous stop-motion animated movie and some big releases from over the past year.",
+    "contentEncoded": "<p>Happy weekend! As we enter the holidays, some of the year’s biggest movies will be premiering in theaters, including <a href=\"https://www.polygon.com/avengers-doomsday/\" target=\"_blank\"><em>Avengers: Doomsday</em></a> and <a href=\"https://www.polygon.com/dune-part-3/\" target=\"_blank\"><em>Dune: Part Three</em></a><em>.</em> Be sure to check out our coverage. But, if you’re not feeling like leaving your house, we have a few options for you, including some of big releases that came out this year. It’s a big week for Travis Knight — <em>Wildwood</em>, Laika’s latest fantasy stop-motion movie, is available on VOD. The film follows a girl on the hunt for her brother, who disappeared into an enchanted forest just off of Portland, Oregon. <em>Masters of the Universe,</em> Knight’s live-action adaptation of He-Man and his surrounding cast, is now available on VOD after being exclusively on Prime Video since the summer.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/how-to-rob-a-bank-1.jpg",
+      "type": "image/jpeg",
+      "length": "1444"
+    },
+    "decision": "toss",
+    "reason": "Generic streaming roundup; filler content without prestige substance.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-12T09:22:44.417Z"
+  },
+  {
     "guid": "https://www.polygon.com/critical-role-video-game-update-adhoc-studio-dispatch/",
     "title": "Critical Role’s Long-Awaited Video Game Is More Than a Dream: ‘We’re Deep in the Laboratory'",
     "link": "https://www.polygon.com/critical-role-video-game-update-adhoc-studio-dispatch/",
@@ -14163,408 +14362,5 @@
     "reason": "Big-franchise churn: Lord of the Rings casting/character gossip.",
     "decidedBy": "claude",
     "firstSeen": "2026-11-12T10:53:48.940Z"
-  },
-  {
-    "guid": "https://www.polygon.com/funniest-far-side-comics-about-penguins/",
-    "title": "10 Funniest 'Far Side' Comics About Penguins That Prove Gary Larson Is Unbeatable",
-    "link": "https://www.polygon.com/funniest-far-side-comics-about-penguins/",
-    "creator": "Brian VanHooker",
-    "pubDate": "Thu, 12 Nov 2026 09:00:18 GMT",
-    "categories": [
-      "Analysis"
-    ],
-    "description": "In addition to cows and dinosaurs, Gary Larson loved to make fun of penguins. Here are his 10 best penguin-focused Far Side comics",
-    "contentEncoded": "<p>Everybody agrees that penguins are funny. They walk funny. They sound funny. They all look like they’re wearing tiny little tuxedos. They’re birds, but they can’t fly — that’s very funny. They live in utterly ridiculous places, and they fall down all the time.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/screen-shot-2026-11-11-at-7-38-12-am-1.jpg",
-      "type": "image/jpeg",
-      "length": "72"
-    },
-    "decision": "toss",
-    "reason": "Nostalgia retrospective about old comics, not new content.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-12T10:53:48.940Z"
-  },
-  {
-    "guid": "https://www.polygon.com/for-a-few-dollars-more-clint-eastwood-streaming-november-2026/",
-    "title": "Clint Eastwood's Legendary Western Sequel Is Waiting to Be Discovered on Streaming",
-    "link": "https://www.polygon.com/for-a-few-dollars-more-clint-eastwood-streaming-november-2026/",
-    "creator": "Brian VanHooker",
-    "pubDate": "Thu, 12 Nov 2026 06:53:17 GMT",
-    "categories": [
-      "What to Watch",
-      "Movies"
-    ],
-    "description": "The second film in Clint Eastwood's \"The Man with No Name Trilogy,\" For a Few Dollars More, is free on youtube, making this perfect time to watch",
-    "contentEncoded": "<p>In 1964, Italian director Sergio Leone redefined the Western movie genre with <a href=\"https://www.polygon.com/a-fistful-of-dollars-clint-eastwood-free-to-stream/\" target=\"_blank\"><em>A Fistful of Dollars</em></a>. Eschewing the relatively simplistic morality tales of earlier films, Leone’s protagonist wasn’t a noble hero, but an opportunistic gunslinger who pits two rival Old West gangs against each other to score a big payday. Despite the moral complexity of it all — or, more likely, <em>because</em> of it — <em>A Fistful of Dollars</em> was an international success that proved three things: audiences were ready for a new kind of Western, America no longer had a monopoly on the genre, and <a href=\"https://www.polygon.com/movies/\" target=\"_blank\">Clint Eastwood</a> was a bankable movie star.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/clint-eastwood.jpg",
-      "type": "image/jpeg",
-      "length": "5884"
-    },
-    "decision": "toss",
-    "reason": "Streaming clickbait: old classic film available on free platform.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-12T10:53:48.940Z"
-  },
-  {
-    "guid": "https://www.polygon.com/assassins-creed-games-all-updates/",
-    "title": "What We Know About Every Assassin’s Creed Project in Active Development",
-    "link": "https://www.polygon.com/assassins-creed-games-all-updates/",
-    "creator": "Austin Manchester",
-    "pubDate": "Thu, 12 Nov 2026 03:37:51 GMT",
-    "categories": [
-      "Analysis",
-      "Assassin's Creed",
-      "Assassin's Creed Codename Hexe"
-    ],
-    "description": "The latest news and release dates for every known Assassin’s Creed project, like Jade and Codename Hexe.",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/assassins-creed/\" target=\"_blank\">Assassin’s Creed</a> will turn 20 years old in 2027. After 15 main series entries and even more handheld and mobile spinoffs, the series is showing no signs of slowing down. Its latest entry was <a href=\"https://www.polygon.com/assassins-creed-black-flag-resynced/\" target=\"_blank\"><em>Assassin's Creed Black Flag Resynced</em></a>, a remake of 2013’s <em>Assassin’s Creed 4: Black Flag</em>.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/assassins-creed-franchise.jpg",
-      "type": "image/jpeg",
-      "length": "919"
-    },
-    "decision": "keep",
-    "reason": "Video game news and release dates for multiple projects.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-12T10:53:48.940Z"
-  },
-  {
-    "guid": "https://www.polygon.com/queens-domain-review/",
-    "title": "Queen’s Domain Review: The Perfect Skyrim Replacement for Right Now",
-    "link": "https://www.polygon.com/queens-domain-review/",
-    "creator": "Matt Patches",
-    "pubDate": "Thu, 12 Nov 2026 01:00:17 GMT",
-    "categories": [
-      "Impressions",
-      "Queen's Domain"
-    ],
-    "description": "Queen's Domain is a brutal first-person Soulslike that borrows all the right things from Dark Souls and Elder Scrolls.",
-    "contentEncoded": "<p>I love <a href=\"https://www.polygon.com/game/the-elder-scrolls-5-skyrim/1789/\" target=\"_blank\"><em>Skyrim</em></a>. I love returning to the spine-tingling haze of ’90s first-person games like <em>Doom</em>, <em>Quake</em>, and <em>Myst</em>. But what I really love is a modern game that feels like a lost relic from that era, not a nostalgic imitation but something that might have actually existed.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ss_cebd8ec0eead3f1f81591c1eae7d9b49169a6a07-1920x1080.jpg",
-      "type": "image/jpeg",
-      "length": "931"
-    },
-    "decision": "keep",
-    "reason": "Game review and impressions of a Soulslike RPG.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-12T02:50:25.663Z"
-  },
-  {
-    "guid": "https://www.polygon.com/legend-of-zelda-totk-collectible-december-2026/",
-    "title": "Legend of Zelda Officially Returns to The Wilds Era in December",
-    "link": "https://www.polygon.com/legend-of-zelda-totk-collectible-december-2026/",
-    "creator": "Ashley Potter",
-    "pubDate": "Thu, 12 Nov 2026 00:00:18 GMT",
-    "categories": [
-      "FYI",
-      "The Legend of Zelda: Tears of the Kingdom"
-    ],
-    "description": "Collectors score as a Tears of the Kingdom Link statue gets a rerelease next month.",
-    "contentEncoded": "<p>All eyes are on <em><a href=\"https://www.polygon.com/zelda/\" target=\"_blank\">The Legend of Zelda</a></em>right now — and for good reason. The franchise is currently in the midst of celebrating its 40th anniversary and the long-awaited remake of <em>Ocarina of Time</em> was released on Nov. 5, 2026, becoming the second best-selling game on the Nintendo Switch 2 <a href=\"https://www.polygon.com/zelda-ocarina-of-time-sales-second-best-selling-switch-2-game/\" target=\"_blank\">less than a week</a> after its release. But, even amid all the <em>Ocarina</em> excitement, it's hard to forget just how memorable earlier Switch-era Zelda titles were — particularly <em>Breath of the Wild</em> and <em>Tears of the Kingdom.</em></p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/scaoj8-1.jpg",
-      "type": "image/jpeg",
-      "length": "1143"
-    },
-    "decision": "toss",
-    "reason": "Collectible merchandise/restock news, not game-related.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-12T02:50:25.663Z"
-  },
-  {
-    "guid": "https://www.polygon.com/keira-knightley-black-doves-netflix-streaming-hit-season-2/",
-    "title": "Netflix's Hit Spy Thriller Returns and Takes Over Streaming Charts",
-    "link": "https://www.polygon.com/keira-knightley-black-doves-netflix-streaming-hit-season-2/",
-    "creator": "Sam Hill",
-    "pubDate": "Wed, 11 Nov 2026 22:42:56 GMT",
-    "categories": [
-      "TV",
-      "Black Doves"
-    ],
-    "description": "Netflix’s Black Doves is back with new episodes, and Keira Knightley’s spy thriller is climbing the streaming charts.",
-    "contentEncoded": "<p>Keira Knightley has a knack for playing smart, determined women who refuse to back down when things get dangerous. Whether she's exposing government secrets in <em>Official Secrets</em>, investigating a serial killer in <em>Boston Strangler</em>, or navigating a deadly mystery aboard a luxury yacht in Netflix's <a href=\"https://www.polygon.com/the-woman-in-cabin-10-netflix-review/\" target=\"_blank\"><em>The Woman in Cabin 10</em></a>, Knightley has become a natural fit for tense thrillers.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/black-doves-keira-knightly.jpg",
-      "type": "image/jpeg",
-      "length": "259"
-    },
-    "decision": "toss",
-    "reason": "Generic TV renewal with streaming chart clickbait.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-12T02:50:25.663Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-new-gameplay-onlyindade-ai-real-fake-rockstar-instagram/",
-    "title": "New 'GTA 6' Gameplay Leaves Fans Stunned",
-    "link": "https://www.polygon.com/gta-6-new-gameplay-onlyindade-ai-real-fake-rockstar-instagram/",
-    "creator": "Patricia Hernandez",
-    "pubDate": "Wed, 11 Nov 2026 22:39:52 GMT",
-    "categories": [
-      "News",
-      "Grand Theft Auto",
-      "Grand Theft Auto 6"
-    ],
-    "description": "GTA 6 fans are doing a double-take on a new gameplay clip shared by Rockstar that almost looks too good to be true",
-    "contentEncoded": "<p>With only a week left before the release of <a href=\"https://www.polygon.com/gta-grand-theft-auto/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a>, there's little in Rockstar Games' marketing that players haven't seen before. That familiarity is true of new <a href=\"https://www.polygon.com/gta-6-ps5-pro-features-exclusive-what-are-nov-trailer/\" target=\"_blank\"><em>GTA 6</em> features,</a> at least. In terms of visuals, the game developer just proved it still has plenty of Leonida to show off.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jason_lucia_rooftop_landscape.jpg",
-      "type": "image/jpeg",
-      "length": "1821"
-    },
-    "decision": "keep",
-    "reason": "GTA 6 gameplay news and updates.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-12T02:50:25.663Z"
-  },
-  {
-    "guid": "https://www.polygon.com/zelda-ocarina-of-time-remake-oot-bomb-bag-upgrade-location/",
-    "title": "All Bomb Bag upgrade locations in Ocarina of Time",
-    "link": "https://www.polygon.com/zelda-ocarina-of-time-remake-oot-bomb-bag-upgrade-location/",
-    "creator": "Julia Lee",
-    "pubDate": "Wed, 11 Nov 2026 21:55:48 GMT",
-    "categories": [
-      "Guides",
-      "The Legend of Zelda: Ocarina of Time"
-    ],
-    "description": "Here's where you can find the two Bomb Bag upgrades in The Legend of Zelda: Ocarina of Time remake.",
-    "contentEncoded": "<p>You can upgrade your <strong>Bomb Bag</strong> in <em><a href=\"https://www.polygon.com/the-legend-of-zelda-ocarina-of-time-remake/\" target=\"_blank\">The Legend of Zelda: Ocarina of Time</a></em>remake, allowing you to carry more bombs and make more enemies explode. While not required to beat the game, if you want to be able to fling bombs freely, you should definitely upgrade your Bomb Bags and max out their capacity.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/obs64_2026-11-11_16-18-18.jpg",
-      "type": "image/jpeg",
-      "length": "292"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-12T02:50:25.663Z"
-  },
-  {
-    "guid": "https://www.polygon.com/visionquest-first-episode-free-streaming-youtube/",
-    "title": "Marvel Makes VisionQuest’s First Episode Free To Stream",
-    "link": "https://www.polygon.com/visionquest-first-episode-free-streaming-youtube/",
-    "creator": "Austin Manchester",
-    "pubDate": "Wed, 11 Nov 2026 21:44:17 GMT",
-    "categories": [
-      "News",
-      "Marvel",
-      "VisionQuest",
-      "WandaVision"
-    ],
-    "description": "Marvel and Disney have uploaded the first episode of VisionQuest to YouTube, meaning you can now check it out for free.",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/visionquest/\" target=\"_blank\"><em>VisionQuest</em></a> came to an end this week, putting a bow on one of Marvel's best Disney Plus shows ahead of the Marvel Cinematic Universe's next blockbuster film, December's <a href=\"https://www.polygon.com/avengers-doomsday/\" target=\"_blank\"><em>Avengers: Doomsday</em></a>. If you're curious about the show, but don't have a Disney Plus subscription (and after its <a href=\"https://www.polygon.com/disney-plus-new-price-hike-september-2027/\" target=\"_blank\">recent price hikes</a>, who can blame you), <a href=\"https://www.polygon.com/tag/marvel/\" target=\"_blank\">Marvel</a> and <a href=\"http://polygon.com/disney\" target=\"_blank\">Disney</a> have made the first episode of <em>VisionQuest</em> free to watch on YouTube.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/visionquest-1.jpg",
-      "type": "image/jpeg",
-      "length": "7503"
-    },
-    "decision": "toss",
-    "reason": "Streaming clickbait about free episode on YouTube; Marvel franchise.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-11T21:51:37.352Z"
-  },
-  {
-    "guid": "https://www.polygon.com/conan-black-pyramid-2027-announcement/",
-    "title": "Diablo Meets Hades in New Conan the Barbarian Game",
-    "link": "https://www.polygon.com/conan-black-pyramid-2027-announcement/",
-    "creator": "Michael McWhertor",
-    "pubDate": "Wed, 11 Nov 2026 21:41:47 GMT",
-    "categories": [
-      "Gaming"
-    ],
-    "description": "Conan: The Black Pyramid brings Robert E Howard's famous barbarian to life in a new cosmic horror action RPG a la Diablo and Hades.",
-    "contentEncoded": "<p>Conan the Barbarian has managed to remain relevant in pop culture for more than 90 years, thanks to <a href=\"http://polygon.com/books\" target=\"_blank\">literature</a>, <a href=\"http://polygon.com/movies\" target=\"_blank\">film</a>, and <a href=\"http://polygon.com/gaming\" target=\"_blank\">video games</a>. In 2028, Conan will return in a new adventure that combines the fantasy franchise's sword-and-sworcery themes with a dash of cosmic horror.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gja_conan_keyart_nologo.jpg",
-      "type": "image/jpeg",
-      "length": "1146"
-    },
-    "decision": "keep",
-    "reason": "New game announcement with cosmic horror RPG gameplay details.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-11T21:51:37.352Z"
-  },
-  {
-    "guid": "https://www.polygon.com/zelda-ocarina-of-time-remake-oot-goron-tunic-how-to-get/",
-    "title": "How to get the Goron Tunic in Zelda Ocarina of Time",
-    "link": "https://www.polygon.com/zelda-ocarina-of-time-remake-oot-goron-tunic-how-to-get/",
-    "creator": "Paulo Kawanishi",
-    "pubDate": "Wed, 11 Nov 2026 21:37:00 GMT",
-    "categories": [
-      "Guides",
-      "The Legend of Zelda: Ocarina of Time"
-    ],
-    "description": "Here's how to get the Goron Tunic in The Legend of Zelda: Ocarina of Time remake so you can survive the extreme heat of Death Mountain Crater",
-    "contentEncoded": "<p>The <strong>Goron Tunic</strong> is a unique piece of equipment that allows Link to withstand high temperatures in <a href=\"https://www.polygon.com/the-legend-of-zelda-ocarina-of-time-remake/\" target=\"_blank\"><em>The Legend of Zelda: Ocarina of Time</em></a> remake. If you try to explore the Death Mountain Crater without this item, Link's clothes will catch fire, and he will start losing health. While entering such a dangerous place might not sound like a good idea, you can't actually avoid it, as you'll need to traverse the area to reach the <a href=\"https://www.polygon.com/zelda-ocarina-of-time-remake-oot-fire-temple-dungeon-walkthrough/\" target=\"_blank\">Fire Temple</a> during the story.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zeldaootremake_guide_gorontunic_lead.jpg",
-      "type": "image/jpeg",
-      "length": "191"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-11T21:51:37.352Z"
-  },
-  {
-    "guid": "https://www.polygon.com/zelda-ocarina-of-time-remake-oot-deku-seed-bag-upgrade-slingshot-ammo/",
-    "title": "All Deku-Seed Bag upgrade locations in Ocarina of Time",
-    "link": "https://www.polygon.com/zelda-ocarina-of-time-remake-oot-deku-seed-bag-upgrade-slingshot-ammo/",
-    "creator": "Julia Lee",
-    "pubDate": "Wed, 11 Nov 2026 21:09:44 GMT",
-    "categories": [
-      "Guides",
-      "The Legend of Zelda: Ocarina of Time"
-    ],
-    "description": "Here's where you can upgrade how many seeds you carry around for your Fairy Slingshot in the Ocarina of Time remake.",
-    "contentEncoded": "<p><strong>Deku-Seed Bag upgrades</strong> are a must in <a href=\"https://www.polygon.com/the-legend-of-zelda-ocarina-of-time-remake/\" target=\"_blank\"><em>The Legend of Zelda: Ocarina of Time</em></a> remake, if you want to be able to beam your opponents from afar without worrying about running out of seeds. Not to be confused with the <a href=\"https://www.polygon.com/zelda-ocarina-of-time-remake-oot-deku-nut-bag-upgrade-locations-how-to-unlock/\" target=\"_blank\">Deku-Nut Bag</a>, which holds the nuts you can use to flash-stun enemies, the Deku-Seed Bag holds ammo for your Fairy Slingshot.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/obs64_2026-11-11_15-04-10.jpg",
-      "type": "image/jpeg",
-      "length": "281"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-11T21:51:37.352Z"
-  },
-  {
-    "guid": "https://www.polygon.com/zelda-ocarina-of-time-remake-oot-deku-nut-bag-upgrade-locations-how-to-unlock/",
-    "title": "All Deku-Nut Bag upgrade locations in Zelda Ocarina of Time",
-    "link": "https://www.polygon.com/zelda-ocarina-of-time-remake-oot-deku-nut-bag-upgrade-locations-how-to-unlock/",
-    "creator": "Paulo Kawanishi",
-    "pubDate": "Wed, 11 Nov 2026 20:44:11 GMT",
-    "categories": [
-      "Guides",
-      "The Legend of Zelda: Ocarina of Time"
-    ],
-    "description": "Here are all the Deku-Nut Bag upgrade locations in The Legend of Zelda: Ocarina of Time remake, and the prerequisites to unlock the upgrades.",
-    "contentEncoded": "<p><strong>Upgrading Link's Deku-Nut Bag</strong> increases the number of flashy nuts that you carry in <a href=\"https://www.polygon.com/the-legend-of-zelda-ocarina-of-time-remake/\" target=\"_blank\"><em>The Legend of Zelda: Ocarina of Time</em></a> remake. As young Link, Deku nuts are extremely useful items, as they stun enemies and create the perfect moment to attack. Unfortunately, you can carry a limited number of nuts early in the game. However, if you know where to look — and which holes to jump into — you can find bigger bags to carry more nuts.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zeldaootremake_guide_dekunutbag_lead.jpg",
-      "type": "image/jpeg",
-      "length": "282"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-11T21:51:37.352Z"
-  },
-  {
-    "guid": "https://www.polygon.com/alec-baldwin-western-rust-prime-video-streaming-success-november-2026/",
-    "title": "2024's Most Controversial Western Thriller Is Suddenly a Hit on Prime Video",
-    "link": "https://www.polygon.com/alec-baldwin-western-rust-prime-video-streaming-success-november-2026/",
-    "creator": "Sam Hill",
-    "pubDate": "Wed, 11 Nov 2026 20:18:16 GMT",
-    "categories": [
-      "Movies",
-      "Rust",
-      "The Trial of Alec Baldwin"
-    ],
-    "description": "Alec Baldwin’s Western Rust is climbing Amazon Prime Video’s charts, years after its controversial production and limited release.",
-    "contentEncoded": "<p>Alec Baldwin has spent decades as one of Hollywood's most recognizable actors, moving between blockbuster <a href=\"http://polygon.com/movies\" target=\"_blank\">movies</a>, acclaimed dramas, and television comedy. From <em>The Hunt for Red October</em> and <em>Glengarry Glen Ross</em> to <a href=\"https://www.polygon.com/best-quote-gangster-movie-the-departed/\" target=\"_blank\"><em>The Departed</em></a> and <em>The Aviator</em>, Baldwin has built an extensive filmography, while his Emmy-winning role as Jack Donaghy in <em>30 Rock</em> remains one of his most memorable performances.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/alec-baldwin.jpg",
-      "type": "image/jpeg",
-      "length": "87"
-    },
-    "decision": "toss",
-    "reason": "Streaming clickbait; not prestige/anticipated film; controversial drama.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-11T21:51:37.352Z"
-  },
-  {
-    "guid": "https://www.polygon.com/zelda-ocarina-of-time-remake-oot-deku-stick-bag-upgrade-locations/",
-    "title": "All Deku-Stick Bag upgrade locations in Ocarina of Time",
-    "link": "https://www.polygon.com/zelda-ocarina-of-time-remake-oot-deku-stick-bag-upgrade-locations/",
-    "creator": "Julia Lee",
-    "pubDate": "Wed, 11 Nov 2026 19:58:08 GMT",
-    "categories": [
-      "Guides",
-      "The Legend of Zelda: Ocarina of Time"
-    ],
-    "description": "Here's where you can find the two Deku-Stick Bag upgrades in the Ocarina of Time remake.",
-    "contentEncoded": "<p>If you love using Deku Sticks as a weapon in <em><a href=\"https://www.polygon.com/the-legend-of-zelda-ocarina-of-time-remake/\" target=\"_blank\">The Legend of Zelda: Ocarina of Time</a></em>remake, you'll want to upgrade your <strong>Deku-Stick Bag</strong> to carry even more sticks. You can do this pretty early in the game, but this isn't really necessary to beat the main story. Most people will beat the game without upgrading their stick bag, but if you want to do everything there is to do, don't skip out on these bag upgrades.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/obs64_2026-11-11_14-27-29.jpg",
-      "type": "image/jpeg",
-      "length": "394"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-11T21:51:37.352Z"
-  },
-  {
-    "guid": "https://www.polygon.com/wow-forever-nov-10-hotfix/",
-    "title": "Blizzard Can't Stop Tweaking WoW: Forever and It's Only Been 6 Days",
-    "link": "https://www.polygon.com/wow-forever-nov-10-hotfix/",
-    "creator": "Oli Welsh",
-    "pubDate": "Wed, 11 Nov 2026 18:42:09 GMT",
-    "categories": [
-      "Analysis",
-      "World of Warcraft: Forever",
-      "World of Warcraft",
-      "PC"
-    ],
-    "description": "Hotfix changes for World of Warcraft: Forever on Nov. 10 included class balance, quest gold rewards, and more",
-    "contentEncoded": "<p>While Blizzard has vowed to issue a major balance patch for <em><a href=\"https://www.polygon.com/world-of-warcraft-forever/\" target=\"_blank\">World of Warcraft: Forever</a></em>when the retro MMO's raids launch in December, the developer certainly doesn't seem afraid of doing some tinkering under the hood in the meantime. A <a href=\"https://news.blizzard.com/en-gb/article/24315281/wow-forever-hotfixes-november-10-2026\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">roundup of hotfixes</a> published on Nov. 10 would put the full patch notes of many live-service games to shame. And we're just six days out from launch.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/wow_forever_forsaken_paladin_launchart.png",
-      "type": "image/jpeg",
-      "length": "3241"
-    },
-    "decision": "keep",
-    "reason": "Game update and balance changes; WoW news.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-11T21:51:37.352Z"
-  },
-  {
-    "guid": "https://www.polygon.com/zelda-ocarina-of-time-remake-oot-gerudo-proving-grounds-walkthrough/",
-    "title": "Gerudo Proving Grounds walkthrough in Ocarina of Time",
-    "link": "https://www.polygon.com/zelda-ocarina-of-time-remake-oot-gerudo-proving-grounds-walkthrough/",
-    "creator": "Johnny Yu",
-    "pubDate": "Wed, 11 Nov 2026 18:33:56 GMT",
-    "categories": [
-      "Guides",
-      "The Legend of Zelda: Ocarina of Time"
-    ],
-    "description": "The Gerudo Proving Grounds is a mini dungeon in Ocarina of Time. Here's how to complete it and get the Ice Arrows.",
-    "contentEncoded": "<p>The <strong>Gerudo Proving Grounds </strong>is an area in Gerudo Fortress where you can test your battle prowess in <a href=\"https://www.polygon.com/the-legend-of-zelda-ocarina-of-time-remake/\" target=\"_blank\"><em>The Legend of Zelda: Ocarina of Time</em></a> remake.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gerudo-proving-grounds_oot.jpg",
-      "type": "image/jpeg",
-      "length": "430"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-11T21:51:37.352Z"
-  },
-  {
-    "guid": "https://www.polygon.com/lord-of-the-rings-hunt-for-gollum-filming-wrapped-announced/",
-    "title": "Lord of the Rings: The Hunt for Gollum Officially Wraps Filming",
-    "link": "https://www.polygon.com/lord-of-the-rings-hunt-for-gollum-filming-wrapped-announced/",
-    "creator": "Willa Rowe",
-    "pubDate": "Wed, 11 Nov 2026 18:30:14 GMT",
-    "categories": [
-      "News",
-      "The Lord of the Rings: The Hunt for Gollum",
-      "Fantasy",
-      "Movies"
-    ],
-    "description": "Lord of the Rings: The Hunt for Gollum director Andy Serkis confirms principal photography has finished ahead of its 2027 release.",
-    "contentEncoded": "<p>We are one step closer to seeing a new <a href=\"https://www.polygon.com/lord-of-the-rings/\" target=\"_blank\">Lord of the Rings</a> film in theaters. Andy Serkis has confirmed that principal photography on <a href=\"https://www.polygon.com/lotr-hunt-for-gollum-first-footage-teaser-andy-serkis/\" target=\"_blank\"><em>The Hunt for Gollum</em></a> has been completed, which he is directing in addition to reprising the titular role that made him famous. The movie is currently slated to be released on Dec. 17, 2027.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/gollum-with-ring.jpeg",
-      "type": "image/jpeg",
-      "length": "316"
-    },
-    "decision": "keep",
-    "reason": "Prestige film project filming update; genuine production news.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-11T21:51:37.352Z"
   }
 ]
