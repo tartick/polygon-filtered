@@ -1,5 +1,233 @@
 [
   {
+    "guid": "https://www.polygon.com/avengers-doomsday-reviews-rotten-tomatoes-score/",
+    "title": "Avengers: Doomsday Reviews Are Officially In — and They're Not Pretty",
+    "link": "https://www.polygon.com/avengers-doomsday-reviews-rotten-tomatoes-score/",
+    "creator": "Michael McWhertor",
+    "pubDate": "Tue, 15 Dec 2026 23:29:56 GMT",
+    "categories": [
+      "Movies",
+      "Avengers: Doomsday"
+    ],
+    "description": "Avengers: Doomsday reviews are live and it's looking like a disastrous revival for Marvel Studios, with a series-low Rotten Tomatoes score.",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/avengers-doomsday/\" target=\"_blank\"><em>Avengers: Doomsday</em></a> is finally here. So too are the reviews of Marvel Studios' latest comic book superhero blockbuster, and much like <a href=\"https://www.polygon.com/avengers-doomsday-first-reactions/\" target=\"_blank\"><em>Doomsday</em>'s early reactions on social media</a>, critical response to the latest Avengers movie is mixed. Polygon's <a href=\"https://www.polygon.com/avengers-doomsday-review/\" target=\"_blank\">review of <em>Avengers: Doomsday</em></a> called it \"frustrating\" and argued that it \"feels like half of a story.\" Thus, based on the highly anticipated film's critical consensus, Robert Downey Jr.'s return to the MCU is sure to make <em>Doomsday</em> a divisive entry.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-doctor-doom.jpeg",
+      "type": "image/jpeg",
+      "length": "216"
+    },
+    "decision": "toss",
+    "reason": "Big-franchise Marvel churn; review aggregate clickbait.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-16T07:57:55.831Z"
+  },
+  {
+    "guid": "https://www.polygon.com/avengers-doomsday-review/",
+    "title": "Avengers: Doomsday Review: Doomed to Tear Marvel’s Fanbase Apart",
+    "link": "https://www.polygon.com/avengers-doomsday-review/",
+    "creator": "Brian VanHooker",
+    "pubDate": "Tue, 15 Dec 2026 23:00:17 GMT",
+    "categories": [
+      "Reviews",
+      "Avengers: Doomsday"
+    ],
+    "description": "Avengers: Doomsday is a big, exciting comic book movie epic, but its marketing campaign spoiled much of the excitment.",
+    "contentEncoded": "<p>Even after <em>Avengers: Endgame</em>, I’ve remained invested in the <a href=\"https://www.polygon.com/marvel/\" target=\"_blank\">Marvel Cinematic Universe</a>, watching all of the TV shows and movies (even if at least half of them were scorched ahead of time by reviews). For <em>Avengers: Doomsday</em>, my hope was a return to big-swing epics like <em>Avengers: Infinity War </em>and <em>Avengers: Endgame</em>, both of which I love. And, with the return of Chris Evans, Robert Downey Jr., directors Joe and Anthony Russo, and the added bonus of Fox’s <a href=\"https://www.polygon.com/tag/x-men/\" target=\"_blank\">X-Men</a> characters, it seemed as though that might be possible.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/avengers_-doomsday-_-special-look-_-in-theaters-december-18-1-40-screenshot.jpg",
+      "type": "image/jpeg",
+      "length": "247"
+    },
+    "decision": "toss",
+    "reason": "Big-franchise Marvel churn; Avengers/MCU content.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-16T07:57:55.831Z"
+  },
+  {
+    "guid": "https://www.polygon.com/lego-cargo-spill-octopus-rare-shipping-container-guernsey/",
+    "title": "One of Lego's Most Elusive Pieces Just Turned Up 29 Years Later",
+    "link": "https://www.polygon.com/lego-cargo-spill-octopus-rare-shipping-container-guernsey/",
+    "creator": "Patricia Hernandez",
+    "pubDate": "Tue, 15 Dec 2026 21:16:37 GMT",
+    "categories": [
+      "News",
+      "LEGO"
+    ],
+    "description": "This Lego piece with an unusual origin story is considered a ‘holy grail’ by fans",
+    "contentEncoded": "<p>Some <a href=\"https://www.polygon.com/tag/lego/\" target=\"_blank\">Lego</a> pieces are rare because they've been out of production for a long time, while others are scarce because they were only given out under specific circumstances, like working at the Lego company for a long time. This 1995 aquatic Lego piece has a much more unusual origin story: It is exceptional because it was lost at sea.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25256543/Apr29_LEGO_MOVIE_Matinee1MHL.jpg",
+      "type": "image/jpeg",
+      "length": "143333"
+    },
+    "decision": "keep",
+    "reason": "Lego news with real substance about rare piece.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-16T07:57:55.831Z"
+  },
+  {
+    "guid": "https://www.polygon.com/the-martian-book-vs-film-matt-damon-andy-weir-free-tubi-december-2026/",
+    "title": "11 Years Later, Matt Damon’s Sci-Fi Survival Masterpiece Is Free to Watch on Tubi",
+    "link": "https://www.polygon.com/the-martian-book-vs-film-matt-damon-andy-weir-free-tubi-december-2026/",
+    "creator": "Sam Nelson",
+    "pubDate": "Tue, 15 Dec 2026 21:04:18 GMT",
+    "categories": [
+      "What to Watch",
+      "The Martian",
+      "Sci-Fi"
+    ],
+    "description": "Drew Goddard cut some of the tension and black humor from Andy Weir's bestselling novel The Martian for the film starring Matt Damon",
+    "contentEncoded": "<p>Andy Weir’s science fiction <a href=\"https://www.polygon.com/books/\" target=\"_blank\">novel</a><em>The Martian </em>became an instant bestseller when it was published in 2014, but despite its popularity, it was an odd choice for a big-budget film adaptation. Originally self-published by Weir, the novel relies extensively on the internal monologue of astrobotanist and mechanical engineer Mark Watney <span>as he painstakingly details how he survives</span> after being stranded on the red planet by growing potatoes and <span>pulling parts off old NASA vehicles</span>. The book is light on dialogue and heavy on explanations of chemical reactions.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/the-martian-matt-damon.jpg",
+      "type": "image/jpeg",
+      "length": "162"
+    },
+    "decision": "toss",
+    "reason": "Streaming clickbait; 'free to watch' hook.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-16T07:57:55.831Z"
+  },
+  {
+    "guid": "https://www.polygon.com/professor-layton-and-the-new-world-of-steam-review/",
+    "title": "Professor Layton and the New World of Steam Review: A Baffling, Illogical Mess",
+    "link": "https://www.polygon.com/professor-layton-and-the-new-world-of-steam-review/",
+    "creator": "Giovanni Colantonio",
+    "pubDate": "Tue, 15 Dec 2026 21:03:57 GMT",
+    "categories": [
+      "Reviews",
+      "Professor Layton And The New World Of Steam"
+    ],
+    "description": "Professor Layton and the New World of Steam delivers reliably fun puzzles, but its confounding story is hard to ignore.",
+    "contentEncoded": "<p>Like a lot of the series’ trick questions, Layton’s latest journey, this time to a steam-powered city populated by humans and robot helpers alike, looks pretty straightforward at first glance. It’s another point-and-click mystery game that will have you solving micro puzzles while investigating a larger mystery. The aesthetic is warm, the music is whimsical, and the riddles are occasionally clever enough to warrant a genuine aha. Elementary, right? But unravel its story, one custom-made for an era of tech apologia, and you’ll find a faulty logic puzzle that falls apart under even the slightest bit of scrutiny.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/professor-layton-and-the-new-world-of-steam.webp",
+      "type": "image/jpeg",
+      "length": "94"
+    },
+    "decision": "keep",
+    "reason": "Video game review for puzzle-adventure title.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-16T07:57:55.831Z"
+  },
+  {
+    "guid": "https://www.polygon.com/doctor-doom-powers-marvel/",
+    "title": "What Are Doctor Doom’s Powers in Avengers: Doomsday?",
+    "link": "https://www.polygon.com/doctor-doom-powers-marvel/",
+    "creator": "Thomas Hindmarch",
+    "pubDate": "Tue, 15 Dec 2026 21:00:17 GMT",
+    "categories": [
+      "Movies",
+      "Avengers: Doomsday",
+      "Marvel",
+      "Movies"
+    ],
+    "description": "Being the second best doesn't always mean you're the first loser",
+    "contentEncoded": "<p>Doctor Doom is the biggest villain in Marvel Comics. He’s also on the short list of candidates for consideration as the greatest antagonist in superhero media as a whole. While he's generally considered a Fantastic Four villain, Doom has fought every major Marvel character and, most crucially, wins more often than most villains get to do.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/doctor-doom-fortnite-sneak-peek.jpg",
+      "type": "image/jpeg",
+      "length": "212"
+    },
+    "decision": "toss",
+    "reason": "Big-franchise Marvel churn; Avengers character explainer.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-16T07:57:55.831Z"
+  },
+  {
+    "guid": "https://www.polygon.com/path-of-exile-2-poe-2-goddess-of-justice-location-chapel-key-how-to-use/",
+    "title": "Where to find the Goddess of Justice in Path of Exile 2",
+    "link": "https://www.polygon.com/path-of-exile-2-poe-2-goddess-of-justice-location-chapel-key-how-to-use/",
+    "creator": "Paulo Kawanishi",
+    "pubDate": "Tue, 15 Dec 2026 20:01:09 GMT",
+    "categories": [
+      "Guides"
+    ],
+    "description": "Here's where to find the Goddess of Justice in Path of Exile 2 and how to use the chapel key in the Abandone Prison.",
+    "contentEncoded": "<p>Praying to the <strong>Goddess of Justice</strong> in <a href=\"https://www.polygon.com/game/path-of-exile-2/445409/\" target=\"_blank\"><em>Path of Exile 2</em></a> can unlock a buff for your character that can help you survive future fights. This buff is permanent, like the one you get from completing the <a href=\"https://www.polygon.com/path-exile-2-guide/493482/ancient-vows-quest-walkthrough-poe-2/\" target=\"_blank\">\"Ancient Vows\" quest</a> in Act 2, and you can choose between two options to suit whatever build you're working with. However, before you can unlock the goddess's bonus, you will need to open the chapel where you can find her statue.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/poe2_guide_goddessofjustice_lead.jpg",
+      "type": "image/jpeg",
+      "length": "414"
+    },
+    "decision": "toss",
+    "reason": "Rule: category \"Guides\"",
+    "decidedBy": "rule",
+    "firstSeen": "2026-12-16T07:57:55.831Z"
+  },
+  {
+    "guid": "https://www.polygon.com/neil-newbon-astarion-baldurs-gate-3-updates/",
+    "title": "Baldur’s Gate 3 Star Has a Clear Message for Fans Concerned About the Upcoming HBO Series",
+    "link": "https://www.polygon.com/neil-newbon-astarion-baldurs-gate-3-updates/",
+    "creator": "Matt Patches",
+    "pubDate": "Tue, 15 Dec 2026 20:00:18 GMT",
+    "categories": [
+      "Interview",
+      "Baldur's Gate 3",
+      "Dungeons & Dragons"
+    ],
+    "description": "There's more Baldur's Gate 3 storytelling than ever before, and that's OK with the actor",
+    "contentEncoded": "<p>Neil Newbon has spent a considerable amount of time living inside Astarion’s head. The actor brought the vampire spawn to life in Larian Studios’ August 2023 game <a href=\"https://www.polygon.com/game/baldurs-gate-3/40577/\" target=\"_blank\"><em>Baldur’s Gate 3</em></a>, then recently returned to the character <a href=\"https://www.polygon.com/baldurs-gate-3-astarion-book-excerpt/\" target=\"_blank\">for the audiobook</a> the T. Kingfisher’s novel <em>Astarion</em>, exploring <a href=\"https://www.polygon.com/astarion-novel-t-kingfisher-review/\" target=\"_blank\">part of the character’s past</a> that even he had previously left to his imagination. Now he’s living the role yet again in <a href=\"https://www.youtube.com/watch?v=LsxDUwJPew8\" target=\"_blank\"><em>Heroes of Baldur’s Gate</em></a>, an official Dungeons & Dragons actual play series on D&D Beyond.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/polygon-0233.jpg",
+      "type": "image/jpeg",
+      "length": "1635"
+    },
+    "decision": "keep",
+    "reason": "Game-to-TV adaptation news (HBO Baldur's Gate 3).",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-16T07:57:55.831Z"
+  },
+  {
+    "guid": "https://www.polygon.com/spider-verse-comic-series-2027-marvel/",
+    "title": "Spider-Verse Officially Gets New Release Ahead of 2027 Film",
+    "link": "https://www.polygon.com/spider-verse-comic-series-2027-marvel/",
+    "creator": "Elijah Gonzalez",
+    "pubDate": "Tue, 15 Dec 2026 19:26:41 GMT",
+    "categories": [
+      "Marvel",
+      "Spider-Man Into the Spider-Verse",
+      "Spider-Man: Beyond the Spider-Verse",
+      "Spider-Man: Across the Spider-Verse",
+      "Spider-Man"
+    ],
+    "description": "Marvel just announced Edge of Spider-Verse, a five-issue anthology comic set in the Spider-Verse continuity.",
+    "contentEncoded": "<p>After years of waiting for the next installment in the Spider-Verse animated saga, fans are understandably a bit restless. Thankfully, it looks like <a href=\"https://www.polygon.com/tag/spider-man/\" target=\"_blank\">Spidey</a> is getting a new release ahead of <a href=\"https://www.polygon.com/spider-man-beyond-the-spider-verse-trailer-release-date/\" target=\"_blank\"><em>Spider-Man: Beyond the Spider-Verse</em></a>’s debut next June to tide fans over. The <em>Edge of Spider-Verse</em><a href=\"http://polygon.com/comics\" target=\"_blank\">comic</a> series is getting a fresh volume this March. It will be a five-issue anthology series that has two stories per issue, with \"one presenting the latest adventure of a beloved Spider-Verse icon and the other introducing an all-new hero destined to leave their mark on the Spider-Verse.\"</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/spider-gwen-in-spider-man-into-the-spider-verse.jpg",
+      "type": "image/jpeg",
+      "length": "576"
+    },
+    "decision": "toss",
+    "reason": "Graphic-novel excerpt/promo; Marvel churn.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-16T07:57:55.831Z"
+  },
+  {
+    "guid": "https://www.polygon.com/marvel-nova-movie-potential-x-men-charcters/",
+    "title": "Director of Marvel’s Next Cosmic Adventure Teases an X-Men Connection",
+    "link": "https://www.polygon.com/marvel-nova-movie-potential-x-men-charcters/",
+    "creator": "Austin Manchester",
+    "pubDate": "Tue, 15 Dec 2026 18:25:44 GMT",
+    "categories": [
+      "News",
+      "Marvel",
+      "Movies",
+      "Nova"
+    ],
+    "description": "Nova director Michael Waldron gives an update on his MCU film, which is being developed alongside X-Men and other future Marvel movies.",
+    "contentEncoded": "<p><a href=\"http://www.polygon.com/23955626/loki-season-2-ending-explained-yggdrasil-world-tree-kang-he-who-remains/\" target=\"_blank\"><em>Loki</em></a> writer and creator Michael Waldron was <a href=\"https://www.polygon.com/marvel-nova-movie-update-director-loki-creator/\" target=\"_blank\">confirmed to be directing, in addition to writing, a new Marvel Studios movie based on Nova</a>, the space-faring <a href=\"https://www.polygon.com/marvel/\" target=\"_blank\">Marvel</a> hero and member of the Nova Corps, which has already appeared in the cosmic side of the Marvel Cinematic Universe. Waldron is currently writing the sci-fi flick, and provided an interesting update on it at the <a href=\"https://www.polygon.com/avengers-doomsday/\" target=\"_blank\"><em>Avengers: Doomsday</em></a> premiere.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/sadie-sink-as-jean-grey-080726-969594efa7d0443a8c7aed356b5adc7f.jpg",
+      "type": "image/jpeg",
+      "length": "102"
+    },
+    "decision": "toss",
+    "reason": "Big-franchise Marvel movie casting/development gossip.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-16T07:57:55.831Z"
+  },
+  {
     "guid": "https://www.polygon.com/petit-planet-plump-strange-dreamcrown-crops-layout/",
     "title": "How to grow plump and strange crops in Petit Planet",
     "link": "https://www.polygon.com/petit-planet-plump-strange-dreamcrown-crops-layout/",
@@ -12848,441 +13076,5 @@
     "reason": "GTA 6 game update and patch news relevant to players.",
     "decidedBy": "claude",
     "firstSeen": "2026-11-16T17:21:46.412Z"
-  },
-  {
-    "guid": "https://www.polygon.com/5-funniest-peanuts-comics-about-dogs/",
-    "title": "5 Funniest 'Peanuts' Comics About Dogs",
-    "link": "https://www.polygon.com/5-funniest-peanuts-comics-about-dogs/",
-    "creator": "Brian VanHooker",
-    "pubDate": "Mon, 16 Nov 2026 05:00:17 GMT",
-    "categories": [
-      "Polygon Lists",
-      "comic strip"
-    ],
-    "description": "These five comic strips starry Peanuts star Snoopy are all about the life of a dog",
-    "contentEncoded": "<p>Broadly speaking, there are three types of <a href=\"https://www.polygon.com/best-peanuts-comics-1960s/\" target=\"_blank\"><em>Peanuts</em></a> comics. There are the funny ones, the sweet ones, and ones that are both funny and sweet. (And, let’s be honest, there are a good number of boring ones too.) But, very generally speaking, those are the three types of good <em>Peanuts</em><a href=\"https://www.polygon.com/comics/\" target=\"_blank\">comics</a>: funny, sweet, and the ones that do both of those things.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/snoopy-snoopys-reunion.jpg",
-      "type": "image/jpeg",
-      "length": "118"
-    },
-    "decision": "toss",
-    "reason": "Comic strip retrospective/nostalgia piece, not game-related.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-16T07:11:16.857Z"
-  },
-  {
-    "guid": "https://www.polygon.com/black-mirror-season-8-update-netflix/",
-    "title": "Netflix's Award-winning Dark Sci-fi Series is Officially Returning",
-    "link": "https://www.polygon.com/black-mirror-season-8-update-netflix/",
-    "creator": "Elijah Gonzalez",
-    "pubDate": "Mon, 16 Nov 2026 04:20:17 GMT",
-    "categories": [
-      "News"
-    ],
-    "description": "Black Mirror's eighth season is currently in production for Netflix, with series creator Charlie Brooker returning to write and produce.",
-    "contentEncoded": "<p>Get ready for more dystopian science fiction because an eighth season of <a href=\"http://polygon.com/tv\" target=\"_blank\">TV</a> series <a href=\"https://www.polygon.com/tv/555602/black-mirror-season-7-scariest-best-episode-healthcare/\" target=\"_blank\"><em>Black Mirror</em></a> is in production for Netflix. <a href=\"https://variety.com/2026/tv/global/netflix-black-mirror-season-8-legends-gordon-ramsay-1236841382/\" target=\"_blank\">Variety</a> reports that the show began filming this summer, but has no confirmed release date. Series creator Charlie Brooker is back, and he will write and executive produce the series alongside Bisha K. Ali.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24610033/BM_FirstLook_7.jpg",
-      "type": "image/jpeg",
-      "length": "3359554"
-    },
-    "decision": "toss",
-    "reason": "Generic TV renewal. Not horror, not prestige enough for Steven.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-16T07:11:16.857Z"
-  },
-  {
-    "guid": "https://www.polygon.com/upcoming-sci-fi-movies-ranked-by-hype/",
-    "title": "6 Upcoming Sci-Fi Movies, Ranked by Hype",
-    "link": "https://www.polygon.com/upcoming-sci-fi-movies-ranked-by-hype/",
-    "creator": "Ryan Epps",
-    "pubDate": "Mon, 16 Nov 2026 04:00:17 GMT",
-    "categories": [
-      "Polygon Lists",
-      "Movies",
-      "Avengers: Doomsday",
-      "Shiver",
-      "Star Wars: Starfighter",
-      "Ray Gunn",
-      "Dune: Part Three",
-      "Sci-Fi"
-    ],
-    "description": "Dune, Doom, and all the other theatrical sci-fi blockbusters headed to the big screen.",
-    "contentEncoded": "<p>As studios double down on high-stakes bets, pouring absurd budgets into sprawling worlds and complex narratives like <a href=\"https://www.polygon.com/dune-part-3/\" target=\"_blank\"><em>Dune: Part Three</em></a> and <a href=\"https://www.polygon.com/avengers-doomsday/\" target=\"_blank\"><em>Avengers: Doomsday</em></a>, speculative fiction remains Hollywood’s ultimate proving ground for event-sized storytelling. To see what’s most exciting on the near horizon, here are the biggest upcoming sci-fi movies ranked by hype.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/ray-gunn-brad-bird-3.jpg",
-      "type": "image/jpeg",
-      "length": "1783"
-    },
-    "decision": "toss",
-    "reason": "List includes Star Wars and Avengers franchises Steven actively avoids.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-16T07:11:16.857Z"
-  },
-  {
-    "guid": "https://www.polygon.com/avengers-doomsday-marvel-comics-to-read-incursions-secret-wars/",
-    "title": "Marvel's Official Avengers: Doomsday Prep Launches on Nov. 18",
-    "link": "https://www.polygon.com/avengers-doomsday-marvel-comics-to-read-incursions-secret-wars/",
-    "creator": "Willa Rowe",
-    "pubDate": "Mon, 16 Nov 2026 03:09:17 GMT",
-    "categories": [
-      "News",
-      "Avengers: Doomsday"
-    ],
-    "description": "Marvel revisits the Secret Wars event in new Incursion series with the X-Men and Fantastic Four ahead of Avengers: Doomsday",
-    "contentEncoded": "<p>The Marvel Cinematic Universe's next major event begins in December with the release of <a href=\"https://www.polygon.com/avengers-doomsday/\" target=\"_blank\"><em>Avengers: Doomsday</em></a>, which will be followed by <a href=\"https://www.polygon.com/avengers-doomsday-secret-wars-mcu-reboot-kevin-feige/\" target=\"_blank\"><em>Secret Wars</em></a> next year. While trailers have only hinted at what these massive films will have in store for the Avengers, X-Men, Fantastic Four, and more, we know they are heavily inspired by the <a href=\"https://www.polygon.com/2020/4/6/21209537/marvel-comics-infinity-gauntlet-black-panther-iron-man-jonathan-hickman-secret-wars-x-men/\" target=\"_blank\">2015 <em>Secret Wars</em> event comic</a>. Now Marvel is returning to that era with a new limited series in the lead-up to Doomsday.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/avengers_-doomsday-_-special-look-_-in-theaters-december-18-1-40-screenshot.jpg",
-      "type": "image/jpeg",
-      "length": "247"
-    },
-    "decision": "toss",
-    "reason": "Marvel/Avengers big-franchise churn Steven consistently tosses.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-16T07:11:16.857Z"
-  },
-  {
-    "guid": "https://www.polygon.com/legend-zelda-ocarina-time-bosses-ranked/",
-    "title": "All 10 Zelda: Ocarina of Time Bosses, Ranked From Worst to Best",
-    "link": "https://www.polygon.com/legend-zelda-ocarina-time-bosses-ranked/",
-    "creator": "Anthony Orlando",
-    "pubDate": "Mon, 16 Nov 2026 02:49:38 GMT",
-    "categories": [
-      "Polygon Lists",
-      "The Legend of Zelda: Ocarina of Time"
-    ],
-    "description": "Not all The Legend of Zelda: Ocarina of Time bosses are equal. We've ranked all boss fights by challenge, design, and excitement.",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/zelda-ocarina-of-time-oot-guides-walkthroughs/\" target=\"_blank\"><em>The Legend of Zelda: Ocarina of Time</em></a> brought every great aspect back from the original version — including its iconic boss fights. From fire-breathing dragons to giant spiders to wicked witches, <em>Ocarina of Time </em>features a diverse lineup of boss battles that adds to every dungeon's unique charm, making this one of the best games in <a href=\"https://www.polygon.com/zelda/\" target=\"_blank\">The Legend of Zelda</a> series.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zelda-ocarina-of-time-ganondorf-smirking.jpg",
-      "type": "image/jpeg",
-      "length": "187"
-    },
-    "decision": "toss",
-    "reason": "Game walkthrough/ranking guide content Steven tosses.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-16T07:11:16.857Z"
-  },
-  {
-    "guid": "https://www.polygon.com/doctor-who-david-tennant-returns-audio-drama-2027/",
-    "title": "David Tennant Officially Returns to Doctor Who in 2027",
-    "link": "https://www.polygon.com/doctor-who-david-tennant-returns-audio-drama-2027/",
-    "creator": "Aimee Hart",
-    "pubDate": "Mon, 16 Nov 2026 02:01:18 GMT",
-    "categories": [
-      "News"
-    ],
-    "description": "David Tennant is reprising his role as the Tenth Doctor in a new 12-part audio drama series, Doctor Who — The Tenth Doctor and Rani .",
-    "contentEncoded": "<p>The future of <a href=\"http://polygon.com/doctor-who\" target=\"_blank\"><em>Doctor Who</em></a> is uncertain, but at the very least, the universe has heard the pleas of fans who are in desperate need of more of David Tennant as the Tenth Doctor. That's right, there's even more time and space adventures for Tennant on the way, as he'll be reprising his role in a new audio drama from Big Finish — a British production company known for producing <em>Doctor Who</em><a href=\"http://www.polygon.com/doctor-who-thirteen-yaz-the-greatest-train-robbery/\" target=\"_blank\">audio dramas and shorts</a>.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24138791/Screen_Shot_2022_10_25_at_10.11.48_AM.png",
-      "type": "image/jpeg",
-      "length": "4896316"
-    },
-    "decision": "toss",
-    "reason": "Generic TV news without real substance; not horror or prestige film.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-16T07:11:16.857Z"
-  },
-  {
-    "guid": "https://www.polygon.com/halo-combat-evolve-lan-party-memories/",
-    "title": "Halo Defined a Generation of LAN Parties — Then It Killed Them",
-    "link": "https://www.polygon.com/halo-combat-evolve-lan-party-memories/",
-    "creator": "Corey Plante",
-    "pubDate": "Mon, 16 Nov 2026 02:00:17 GMT",
-    "categories": [
-      "Opinion",
-      "Halo: Combat Evolved",
-      "xbox",
-      "Halo: Combat Evolved Anniversary",
-      "Halo"
-    ],
-    "description": "As Xbox and Halo turn 25, a look back at the chaotic LAN parties that made multiplayer unforgettable — and how Halo 2 helped make gathering optional.",
-    "contentEncoded": "<p>So old, in fact, that the upcoming 25th anniversary of the Xbox and <a href=\"https://www.polygon.com/game/halo-combat-evolved/1801/\" target=\"_blank\"><em>Halo: Combat Evolved</em></a> immediately made me think about the <a href=\"https://www.polygon.com/2015/1/29/7944755/lan-party-gaming-call-of-duty/\" target=\"_blank\">LAN parties</a> my brother and I used to host in middle and high school. There were a dozen or so teenage boys, four TVs, and enough Ethernet cable to turn my parents’ house into a tripping hazard that could also burst into flames at any moment. I’ve played countless multiplayer games since, but none have come close to the majesty of those experiences.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/halo-2-map-pack-image.jpg",
-      "type": "image/jpeg",
-      "length": "822"
-    },
-    "decision": "keep",
-    "reason": "Game history and analysis essay about influential gaming experience.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-16T07:11:16.857Z"
-  },
-  {
-    "guid": "https://www.polygon.com/pokemon-pokepark-fishing-rally-ds-found/",
-    "title": "Extremely Rare Pokémon Game Found 20 Years Later",
-    "link": "https://www.polygon.com/pokemon-pokepark-fishing-rally-ds-found/",
-    "creator": "Ashely Claudino",
-    "pubDate": "Mon, 16 Nov 2026 00:59:53 GMT",
-    "categories": [
-      "Gaming",
-      "Pokemon"
-    ],
-    "description": "PSA Video Games confirms that a collector has unearthed a playable copy of PokéPark Fishing Rally DS, a previously lost piece of Pokémon history.",
-    "contentEncoded": "<p><em>PokéPark Fishing Rally DS</em> was a 2005 temporary fishing game obtainable through Download Play on the Nintendo DS. To play it, gamers had to get it from Download Play stations at PokéPark in Nagoya, Japan. The game would remain on their console for 12 hours or until the console was shut off. After this, it would delete itself.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/pokemon-winds-and-waves-screen-wailord.png",
-      "type": "image/jpeg",
-      "length": "1849"
-    },
-    "decision": "keep",
-    "reason": "Pokémon video game discovery news; video game content.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-16T07:11:16.857Z"
-  },
-  {
-    "guid": "https://www.polygon.com/best-games-like-star-wars-galactic-racer/",
-    "title": "The 7 Best Star Wars: Galactic Racer Replacements You Can Play Right Now",
-    "link": "https://www.polygon.com/best-games-like-star-wars-galactic-racer/",
-    "creator": "Oli Welsh",
-    "pubDate": "Mon, 16 Nov 2026 00:58:15 GMT",
-    "categories": [
-      "Polygon Lists",
-      "Star Wars: Galactic Racer"
-    ],
-    "description": "Star Wars: Galactic Racer has no exact replicas, but there are plenty of obvious influences. Here are the best games like Star War: Galactic Racer.",
-    "contentEncoded": "<p><strong>Where to play: </strong>Nintendo Switch, PlayStation 4, Xbox One</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/star-wars-galactic-racer-story-trailer-screenshot.jpg",
-      "type": "image/jpeg",
-      "length": "312"
-    },
-    "decision": "toss",
-    "reason": "Game recommendation list is similar to walkthrough guide filler.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-16T07:11:16.857Z"
-  },
-  {
-    "guid": "https://www.polygon.com/most-underrated-new-rpgs/",
-    "title": "10 Most Underrated RPGs of the Past Decade",
-    "link": "https://www.polygon.com/most-underrated-new-rpgs/",
-    "creator": "Jason Venter",
-    "pubDate": "Mon, 16 Nov 2026 00:50:58 GMT",
-    "categories": [
-      "Polygon Lists",
-      "Clair Obscur: Expedition 33"
-    ],
-    "description": "Some stellar RPGs have arrived over the last decade, but their brilliance made 10 absolute gems easy to miss.",
-    "contentEncoded": "<p>There’s something about RPGs. These games tell amazing stories players want to experience time and time again, are populated by memorable characters, and often explore deep themes — even if their heroes do tend to have memory problems, spiky hair, and swords the size of New Jersey.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/08/trails-in-the-sky-first-chapter-demo.jpg",
-      "type": "image/jpeg",
-      "length": "630"
-    },
-    "decision": "keep",
-    "reason": "Game recommendations and analysis essay about overlooked RPG games.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-16T07:11:16.857Z"
-  },
-  {
-    "guid": "https://www.polygon.com/brilliant-books-read-before-you-die/",
-    "title": "5 Brilliant Books To Read Before Kicking the Bucket",
-    "link": "https://www.polygon.com/brilliant-books-read-before-you-die/",
-    "creator": "Debopriyaa Dutta",
-    "pubDate": "Mon, 16 Nov 2026 00:00:17 GMT",
-    "categories": [
-      "Polygon Lists"
-    ],
-    "description": "Add these five picks to your ever-expanding list of “must-read” books.",
-    "contentEncoded": "<p>Also, tastes are subjective. Not everyone might jive with <a href=\"https://www.polygon.com/23603027/great-expectations-olivia-colman-fx-hulu-trailer-release-date/\" target=\"_blank\"><em>Great Expectations</em></a> or <a href=\"https://www.polygon.com/2020/8/20/21376400/les-miserables-movie-watch-russell-crowe-javert-netflix-tom-hooper-2012/\" target=\"_blank\"><em>Les Misérables</em></a> despite their objective artistic merit. The definition of “must-read” has drastically changed over time. Keeping this in mind, Polygon has chosen five brilliant, indisputable books to read before kicking the bucket. Some are obvious picks, while others, not so much.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/perfume-movie.jpg",
-      "type": "image/jpeg",
-      "length": "148"
-    },
-    "decision": "toss",
-    "reason": "Generic book list/retrospective; not game or horror-related",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-16T00:18:40.321Z"
-  },
-  {
-    "guid": "https://www.polygon.com/way-of-gun-movie-streaming-free-november-2026/",
-    "title": "Tom Cruise's Favorite Director's Breakout Action Thriller Is Officially Free to Stream",
-    "link": "https://www.polygon.com/way-of-gun-movie-streaming-free-november-2026/",
-    "creator": "Thomas Hindmarch",
-    "pubDate": "Sun, 15 Nov 2026 23:00:17 GMT",
-    "categories": [
-      "What to Watch",
-      "The Way of the Gun",
-      "Movies",
-      "Action"
-    ],
-    "description": "Watch it while doing your favorite man dance",
-    "contentEncoded": "<p>As strange as it may be from a modern perspective, there was a point at which Christopher McQuarrie did not work with Tom Cruise. 20 years before McQuarrie directed four <a href=\"https://www.polygon.com/mission-impossible-3-free-streaming-august-2026/\" target=\"_blank\"><em>Mission: Impossible</em></a> movies in a row, he got on moviegoers' radar by writing the Oscar-winning script for 1995's <em>The Usual Suspects</em>.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/wotg2.jpg",
-      "type": "image/jpeg",
-      "length": "71"
-    },
-    "decision": "toss",
-    "reason": "Streaming clickbait: 'free to stream' is excluded category",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-16T00:18:40.321Z"
-  },
-  {
-    "guid": "https://www.polygon.com/blood-axe-prime-video-episode-1-review/",
-    "title": "Prime Video's Near-Perfect Game of Thrones Replacement Officially Arrives in 2 Months",
-    "link": "https://www.polygon.com/blood-axe-prime-video-episode-1-review/",
-    "creator": "Jake Kleinman",
-    "pubDate": "Sun, 15 Nov 2026 21:25:25 GMT",
-    "categories": [
-      "Reviews",
-      "TV",
-      "Bloodaxe",
-      "Action"
-    ],
-    "description": "Time to start sharpening your bloodaxe...",
-    "contentEncoded": "<p><em>A weak king rules over a cobbled-together kingdom that's already coming apart at the seams. Various heroes and villains compete and scheme to claim the throne. A new challenger rises up from across the sea, full of vengeance and bloodlust... </em>If that sounds like the premise of <a href=\"https://www.polygon.com/game-of-thrones/\" target=\"_blank\"><em>Game of Thrones</em></a>, well, that's because it is, but it's also the set-up for Prime Video's thrilling new action drama from one of the 21st-century's most successful (and underappreciated) showrunners.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/bldx_s1_ut_250806_walber_00342r_cropc_f_3000-1.jpg",
-      "type": "image/jpeg",
-      "length": "963"
-    },
-    "decision": "keep",
-    "reason": "Game of Thrones adaptation news; prestige anticipated project",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-16T00:18:40.321Z"
-  },
-  {
-    "guid": "https://www.polygon.com/zelda-ocarina-of-time-remake-mobile-app-deaths/",
-    "title": "Zelda: Ocarina of Time’s No. 1 cause of death officially revealed",
-    "link": "https://www.polygon.com/zelda-ocarina-of-time-remake-mobile-app-deaths/",
-    "creator": "Ashley Potter",
-    "pubDate": "Sun, 15 Nov 2026 20:20:50 GMT",
-    "categories": [
-      "No social",
-      "The Legend of Zelda: Ocarina of Time"
-    ],
-    "description": "The most modern thing about the Zelda remake might just be its mobile app.",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/zelda/\" target=\"_blank\">The </a><em><a href=\"https://www.polygon.com/zelda/\" target=\"_blank\">Zelda: Ocarina of Time</a></em>remake has officially been out for more than two weeks, and saying its reception has been good would be an understatement. It was named the No. 2<a href=\"https://www.polygon.com/zelda-ocarina-of-time-sales-second-best-selling-switch-2-game/\" target=\"_blank\"> best-selling game on the Nintendo Switch 2</a>, with over 5.2 million copies reportedly sold less than four days after launch. Longtime Zelda fans and newcomers alike <a href=\"https://www.polygon.com/switchboard-zelda-ocarina-of-time-reception/\" target=\"_blank\">have been enjoying revisiting</a> the 1998 classic in this remake.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ocarina-of-time-remake-stalchildren.jpeg",
-      "type": "image/jpeg",
-      "length": "277"
-    },
-    "decision": "keep",
-    "reason": "Zelda remake news and analysis about gameplay mechanics",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-16T00:18:40.321Z"
-  },
-  {
-    "guid": "https://www.polygon.com/doctor-who-the-waters-of-mars-17th-anniversary-retrospective/",
-    "title": "17 Years Ago, the Longest Running Sci-Fi Show Flipped Its Core Concept On Its Head",
-    "link": "https://www.polygon.com/doctor-who-the-waters-of-mars-17th-anniversary-retrospective/",
-    "creator": "Aimee Hart",
-    "pubDate": "Sun, 15 Nov 2026 20:00:18 GMT",
-    "categories": [
-      "Analysis",
-      "Doctor Who",
-      "TV",
-      "Sci-Fi"
-    ],
-    "description": "David Tennant is king when it comes to giving complex performances. His best is in the Doctor Who episode 'The Water of Mars.'",
-    "contentEncoded": "<p>If there’s one thing you can’t say about Tennant, it’s that he lacks range. He can play a lover, a fighter, or the scummiest person you know. But his most iconic role as the time-traveling alien known as <a href=\"https://www.polygon.com/best-doctor-who-episodes-of-all-time-ranked/\" target=\"_blank\">the Doctor</a> in the sci-fi family show <a href=\"http://polygon.com/doctor-who\" target=\"_blank\"><em>Doctor Who</em></a> brings all three together.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/doctor-who-the-waters-of-mars.jpg",
-      "type": "image/jpeg",
-      "length": "75"
-    },
-    "decision": "toss",
-    "reason": "Nostalgia retrospective about old TV episode, not new news.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-15T20:18:39.574Z"
-  },
-  {
-    "guid": "https://www.polygon.com/monster-hunter-wilds-nintendo-switch-2-release-date/",
-    "title": "Nintendo Switch 2 Is Finally Getting Capcom’s Fastest-Selling Game Ever",
-    "link": "https://www.polygon.com/monster-hunter-wilds-nintendo-switch-2-release-date/",
-    "creator": "Jen Glennon",
-    "pubDate": "Sun, 15 Nov 2026 19:00:17 GMT",
-    "categories": [
-      "FYI",
-      "Monster Hunter Wilds: Ascendance",
-      "Monster Hunter Wilds"
-    ],
-    "description": "Monster Hunter Wilds is coming to Switch 2, just in time for the holiday season. And it's also a cool 25% off ahead of launch.",
-    "contentEncoded": "<p>With the success of <em><a href=\"https://www.polygon.com/resident-evil-requiem/\" target=\"_blank\">Resident Evil Requiem</a>, <a href=\"https://www.polygon.com/pragmata-review/\" target=\"_blank\">Pragmata</a>, </em>and <a href=\"https://www.polygon.com/onimusha-way-of-the-sword/\" target=\"_blank\"><em>Onimusha: Way of the Sword</em></a>, it's safe to say that Capcom has had a fantastic 2026. And the venerable developer's 2025 wasn't too shabby either. Last February, it released <em>Monster Hunter Wilds</em> for PlayStation 5, Windows PC, and Xbox Series X. It went on to sell a whopping eight million copies in just three days, making it the company's fastest-selling game of all time. As of September 2026, <a href=\"https://www.polygon.com/game/monster-hunter-wilds/40940/\" target=\"_blank\"><em>Monster Hunter Wilds</em></a> has <a href=\"https://www.capcom.co.jp/ir/english/business/million.html\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">sold 12.2 million copies</a>, making it Capcom's 11th-best-selling game of all time. That number is set to go up significantly after Dec. 4, when it finally<em></em>launches for Nintendo Switch 2.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/capcom-characters.jpg",
-      "type": "image/jpeg",
-      "length": "241"
-    },
-    "decision": "keep",
-    "reason": "Game release date news for major franchise.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-15T20:18:39.574Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-platinum-trophy-mythic-achievement-time-to-get/",
-    "title": "GTA 6 Trophy Count and Full Completion Time Leaks in New Reports",
-    "link": "https://www.polygon.com/gta-6-platinum-trophy-mythic-achievement-time-to-get/",
-    "creator": "Ashely Claudino",
-    "pubDate": "Sun, 15 Nov 2026 18:41:30 GMT",
-    "categories": [
-      "Gaming",
-      "Grand Theft Auto 6"
-    ],
-    "description": "Thanks to animal studies and RNG-based achievements, completionists will have to spend hundreds of hours in Grand Theft Auto 6 to 100% the game.",
-    "contentEncoded": "<p>Millions of players will start their adventure in Leonida with the launch of <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> later this week. They're currently preparing themselves and completing the games they've left unfinished so they can dedicate all of their time to <em>GTA 6</em> soon — especially gamers who have asked for time off from work to play it. But the question on many players' minds is how much time they will need to finish the story and 100% complete it.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/jason_and_lucia_04.jpg",
-      "type": "image/jpeg",
-      "length": "943"
-    },
-    "decision": "keep",
-    "reason": "GTA 6 game news and achievement details.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-15T20:18:39.574Z"
-  },
-  {
-    "guid": "https://www.polygon.com/open-world-rpgs-real-life-schedules/",
-    "title": "8 Must-Play Open-World RPGs for People With Real-Life Schedules",
-    "link": "https://www.polygon.com/open-world-rpgs-real-life-schedules/",
-    "creator": "Rebecca Corgan",
-    "pubDate": "Sun, 15 Nov 2026 18:00:18 GMT",
-    "categories": [
-      "Polygon Lists",
-      "Immortals Fenyx Rising",
-      "Mass Effect: Andromeda",
-      "Cat Quest II",
-      "BioMutant",
-      "Cassette Beasts",
-      "Sea of Stars",
-      "The Legend of Zelda: Breath of the Wild"
-    ],
-    "description": "Busy schedule with no time to game?  These eight open-world RPGs fit into short sessions, one quest or shrine at a time.",
-    "contentEncoded": "<p>Raise your hand if this has ever happened to you: A friend texts you a screenshot of a map with 400 icons on it and the message “you’re going to <em>love</em> this game.” You’re excited — the map is detailed, the game looks great, and you do love it…for about 10 seconds. Until you check your calendar and remember that you’ve got a dentist appointment, three work deadlines, and a birthday dinner to prepare for, so that map is going to have to stay unexplored for a minute. (My hand is raised.)</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22138241/Immortals_Fenyx_Rising_beginners_guide.png",
-      "type": "image/jpeg",
-      "length": "2439567"
-    },
-    "decision": "keep",
-    "reason": "Game recommendations and analysis for busy players.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-15T20:18:39.574Z"
-  },
-  {
-    "guid": "https://www.polygon.com/goty-2026-game-awards-indie-big-walk-ai/",
-    "title": "The 2026 GOTY Race Could Be a Disaster for Indie Games",
-    "link": "https://www.polygon.com/goty-2026-game-awards-indie-big-walk-ai/",
-    "creator": "Oli Welsh",
-    "pubDate": "Sun, 15 Nov 2026 17:00:19 GMT",
-    "categories": [
-      "GOTY Watch"
-    ],
-    "description": "Big Walk's AI controversy might result in a step back after gains made at The Game Awards by Clair Obscur and Silksong",
-    "contentEncoded": "<p>Some quibble with the definition of <em>Clair Obscur</em>, a sizable production, as an indie game. (For what it's worth, the studio that made it is independent, and its publisher Kepler Interactive was founded by a collective of indie studios; it's definitely <em>culturally </em>indie.) But even if you excluded it, this was still the first time more than one game had crossed over between the indie and GOTY categories in the history of the awards.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/big_walk_ho2uyexilo.jpg",
-      "type": "image/jpeg",
-      "length": "905"
-    },
-    "decision": "keep",
-    "reason": "Game industry analysis about GOTY contenders.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-15T20:18:39.574Z"
   }
 ]
