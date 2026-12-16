@@ -1,5 +1,237 @@
 [
   {
+    "guid": "https://www.polygon.com/fire-emblem-fortunes-weave-aurora-smyrnos-jurah-unlock/",
+    "title": "How to unlock Aurora, Smyrnos, and Jurah in Fire Emblem Fortune's Weave",
+    "link": "https://www.polygon.com/fire-emblem-fortunes-weave-aurora-smyrnos-jurah-unlock/",
+    "creator": "Paulo Kawanishi",
+    "pubDate": "Wed, 16 Dec 2026 18:47:03 GMT",
+    "categories": [
+      "Guides",
+      "Fire Emblem: Fortune's Weave"
+    ],
+    "description": "Learn how to unlock Aurora, Smyrnos, and Jurah in Fire Emblem: Fortune's Weave, the three gods that were added in the paid DLC.",
+    "contentEncoded": "<p><strong>Aurora, Smyrnos, and Jurah</strong> are three of the gods you meet in <a href=\"https://www.polygon.com/fire-emblem-fortunes-weave/\" target=\"_blank\"><em>Fire Emblem: Fortune's Weave</em></a>. In the base game, you can receive their help in the form of buffs that you unlock as you rank up the relationship level with each deity, but you can't recruit them. However, owners of the <strong><em>Fire Emblem: Fortune's Weave</em></strong><strong> expansion pass</strong> have the option to add these three specific gods to their ranks.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fefortunesweave_guide_dlcgods_lead.jpg",
+      "type": "image/jpeg",
+      "length": "353"
+    },
+    "decision": "toss",
+    "reason": "Rule: category \"Guides\"",
+    "decidedBy": "rule",
+    "firstSeen": "2026-12-16T18:50:48.430Z"
+  },
+  {
+    "guid": "https://www.polygon.com/dimension-20-heroless-new-season-announced-trailer-release-date/",
+    "title": "Dimension 20's Next Season 'Heroless' Officially Announced",
+    "link": "https://www.polygon.com/dimension-20-heroless-new-season-announced-trailer-release-date/",
+    "creator": "Austin Manchester",
+    "pubDate": "Wed, 16 Dec 2026 18:43:31 GMT",
+    "categories": [
+      "News",
+      "Dropout",
+      "Actual Play",
+      "TV"
+    ],
+    "description": "Dropout has revealed the next season of Dimension 20. Heroless will premiere in January and feature newcomers like Gianmarco Soresi and Lisa Gilroy.",
+    "contentEncoded": "<p>After <a href=\"https://www.youtube.com/watch?v=1f2ySNu5owg\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">teasing it in November</a>, <a href=\"https://www.polygon.com/dropout/\" target=\"_blank\">Dropout</a> announced the next season of <a href=\"https://www.polygon.com/dimension-20-gladlands-interview-apocalypse/\" target=\"_blank\"><em>Dimension 20</em></a> on Wednesday. <em>Heroless</em> will be a six-episode campaign about sidekicks who have been abandoned by their superheroes and are now in group therapy.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/dimension-20-heroless-cast.png",
+      "type": "image/jpeg",
+      "length": "2766"
+    },
+    "decision": "toss",
+    "reason": "Generic TV series renewal announcement without game relevance.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-16T18:50:48.430Z"
+  },
+  {
+    "guid": "https://www.polygon.com/lego-ideas-marvel-star-wars-collab-vote/",
+    "title": "Lego Officially Reveals Marvel and Star Wars Collab",
+    "link": "https://www.polygon.com/lego-ideas-marvel-star-wars-collab-vote/",
+    "creator": "Elijah Gonzalez",
+    "pubDate": "Wed, 16 Dec 2026 18:15:29 GMT",
+    "categories": [
+      "Star Wars",
+      "Star Wars",
+      "Marvel",
+      "LEGO",
+      "Toys"
+    ],
+    "description": "Lego Ideas just announced the finalists for an official collaboration between Marvel and Star Wars.",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/star-wars/\" target=\"_blank\">Star Wars</a> and <a href=\"https://www.polygon.com/marvel/\" target=\"_blank\">Marvel Comics</a> are getting an official Lego mash-up. Just in time for <a href=\"https://www.polygon.com/avengers-doomsday/\" target=\"_blank\"><em>Avengers: Doomsday</em></a>, the <a href=\"https://ideas.lego.com/blog/a76a998d-7b32-4a58-8623-ec78e3450270\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Lego Ideas blog</a> revealed the finalists for the Hope Assembles Fan Vote, which tasked users with designing sets that combine Marvel heroes with the galaxy far, far away. For those unfamiliar with Lego Ideas, it’s a program that allows regular people to submit Lego designs based on prompts. If their concept is <a href=\"https://www.polygon.com/an-official-hollow-knight-lego-set-just-got-one-step-closer-to-reality/\" target=\"_blank\">nominated</a> and gets enough votes, it can become <a href=\"https://www.polygon.com/lego-godzilla-set-images-release-date-price/\" target=\"_blank\">an official Lego set</a>.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/lego-star-wars-marvel-1080.jpg",
+      "type": "image/jpeg",
+      "length": "398"
+    },
+    "decision": "toss",
+    "reason": "LEGO news but involves Star Wars, which is big-franchise churn.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-16T18:50:48.430Z"
+  },
+  {
+    "guid": "https://www.polygon.com/game-of-thrones-jon-snow-spinoff-gets-official-update-from-kit-harington/",
+    "title": "Game of Thrones' Jon Snow Spinoff Gets Official Update From Kit Harington",
+    "link": "https://www.polygon.com/game-of-thrones-jon-snow-spinoff-gets-official-update-from-kit-harington/",
+    "creator": "Jackie Willis",
+    "pubDate": "Wed, 16 Dec 2026 18:02:28 GMT",
+    "categories": [
+      "Game of Thrones",
+      "Game Of Thrones"
+    ],
+    "description": "Kit Harington says a Jon Snow spinoff remains possible and he believes the character has more story to tell.",
+    "contentEncoded": "<p>It's been more than seven years since <a href=\"https://www.polygon.com/game-of-thrones/\" target=\"_blank\"><em>Game of Thrones</em></a> ended, and Kit Harington still can't quite believe the series lasted as long as it did. The <a href=\"https://www.polygon.com/game-of-thrones-a-song-of-ice-and-fire-2027-tabletop-game/\" target=\"_blank\">HBO series — based on George R.R. Martin's bestselling novels</a> — ran from 2011 to 2019. It was reported in 2022 that Harington would <a href=\"https://www.polygon.com/game-of-thrones/23180732/game-of-thrones-jon-snow-sequel-series-confirmed-george-r-r-martin/\" target=\"_blank\">reprise his role as Jon Snow in a potential <em>Game of Thrones </em>spinoff</a>, though the project never came to fruition.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jon-snow-1.jpg",
+      "type": "image/jpeg",
+      "length": "304"
+    },
+    "decision": "keep",
+    "reason": "Game of Thrones spinoff news is substantial prestige project.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-16T18:50:48.430Z"
+  },
+  {
+    "guid": "https://www.polygon.com/south-park-season-30-2027-release-announce/",
+    "title": "South Park Officially Returns in 2027 for Season 30",
+    "link": "https://www.polygon.com/south-park-season-30-2027-release-announce/",
+    "creator": "Willa Rowe",
+    "pubDate": "Wed, 16 Dec 2026 18:00:41 GMT",
+    "categories": [
+      "News",
+      "South Park",
+      "Comedy",
+      "TV"
+    ],
+    "description": "South Park season 30 announced for a 2027 release as Comedy Central drops South America name change.",
+    "contentEncoded": "<p>The historic 30th season of Comedy Central's long-running animated series <a href=\"https://www.polygon.com/south-parks-season-27-28-review-trump-maga/\" target=\"_blank\"><em>South Park</em></a><span>is set to premiere in 2027</span>. <span>The show will also return under the name</span><em> South Park</em>, <span>after changing its name to<em><a href=\"https://www.polygon.com/south-park-america-season-29-episode-1-teaser/\" target=\"_blank\">South America</a></em></span> for the 29th season. The show will air on Comedy Central and stream on Paramount Plus and HBO Max, following a <a href=\"https://www.polygon.com/south-park-hbo-max-paramount-plus-streaming/\" target=\"_blank\">new deal</a> announced earlier this month.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/south-park-1.jpg",
+      "type": "image/jpeg",
+      "length": "1133"
+    },
+    "decision": "toss",
+    "reason": "Generic TV series renewal without game or horror substance.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-16T18:50:48.430Z"
+  },
+  {
+    "guid": "https://www.polygon.com/fire-emblem-fortunes-weave-wave-2-dlc-disappointment/",
+    "title": "Fire Emblem: Fortune’s Weave’s Second DLC Is Leaving Fans Disappointed",
+    "link": "https://www.polygon.com/fire-emblem-fortunes-weave-wave-2-dlc-disappointment/",
+    "creator": "Aimee Hart",
+    "pubDate": "Wed, 16 Dec 2026 17:50:57 GMT",
+    "categories": [
+      "News",
+      "Fire Emblem",
+      "Fire Emblem: Fortune's Weave",
+      "Nintendo"
+    ],
+    "description": "'Fire Emblem: Fortune's Weave' fans are left wanting with the latest update to Nintendo's strategy RPG.",
+    "contentEncoded": "<p>Fans <span>reacted enthusiastically</span> to the news that Intelligent Systems and Nintendo’s latest strategy RPG <a href=\"http://www.polygon.com/fire-emblem-fortunes-weave/\" target=\"_blank\"><em>Fire Emblem: Fortune’s Weave</em></a> would receive an <a href=\"http://www.polygon.com/fire-emblem-fortunes-weave-dlc-new-routes/\" target=\"_blank\">expansion pass</a> shortly after its September release. <span>Despite the game’s already vast scope</span>, plenty of players still had a reason to head back to Dagda.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/fire-emblem-fortunes-weave-dietrich.png",
+      "type": "image/jpeg",
+      "length": "6739"
+    },
+    "decision": "keep",
+    "reason": "Video game update and analysis about Fire Emblem.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-16T18:50:48.430Z"
+  },
+  {
+    "guid": "https://www.polygon.com/watch-dogs-legion-remaster-directors-cut-2027/",
+    "title": "Watch Dogs Reportedly Set to Return in 2027",
+    "link": "https://www.polygon.com/watch-dogs-legion-remaster-directors-cut-2027/",
+    "creator": "Elijah Gonzalez",
+    "pubDate": "Wed, 16 Dec 2026 17:47:45 GMT",
+    "categories": [
+      "Gaming",
+      "Watch Dogs",
+      "Watch Dogs Legion"
+    ],
+    "description": "According to reporter Stephen Totilo, Watch Dogs: Legion is getting a Director’s Cut.",
+    "contentEncoded": "<p>We may not have seen the last of <a href=\"https://www.polygon.com/tag/watch-dogs/\" target=\"_blank\">Watch Dogs</a>. Ubisoft is reportedly “retooling” its 2020 open-world game <em>Watch Dogs: Legion </em>for a new release. Insider Gaming <a href=\"http://www.youtube.com/watch?v=2E2PaBZzb_w\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">first reported</a> earlier this year that the game would receive a <a href=\"https://www.polygon.com/watch-dogs-legion-directors-cut-rumor-ubisoft/\" target=\"_blank\">“director’s cut” of some kind</a>, and reporter Stephen Totilo recently corroborated that rumor.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/6643305/WD2_art_marcusrooftop_e3_160613_230pm_1465823196.0.jpg",
+      "type": "image/jpeg",
+      "length": "629713"
+    },
+    "decision": "keep",
+    "reason": "Video game news about Watch Dogs remaster announcement.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-16T18:50:48.430Z"
+  },
+  {
+    "guid": "https://www.polygon.com/star-wars-kotor-remake-game-awards-trailer-leak-pull/",
+    "title": "Star Wars: Knights of the Old Republic's Reveal Was Almost Pulled From The Game Awards",
+    "link": "https://www.polygon.com/star-wars-kotor-remake-game-awards-trailer-leak-pull/",
+    "creator": "Patricia Hernandez",
+    "pubDate": "Wed, 16 Dec 2026 17:04:16 GMT",
+    "categories": [
+      "News",
+      "STAR WARS: Knights of the Old Republic Remake",
+      "Star Wars"
+    ],
+    "description": "TGA 2026 almost proceeded without a highly-anticipated Star Wars RPG remake",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/game-awards-tga/\" target=\"_blank\">The Game Awards</a> is one of the biggest occasions of the year for the industry, as the celebratory event introduces millions of viewers to a slate of new game announcements. In some cases, TGA is the first time people learn about a game or see it in action — or at least, that's usually the plan. What happens when a video game trailer that is earmarked for the spotlight leaks ahead of time, though? Thanks to Saber Interactive's <a href=\"https://www.polygon.com/game/star-wars-knights-of-the-old-republic/3247/\" target=\"_blank\"><em>Star Wars: Knights of the Old Republic</em></a> game snafu, <span>we now have a glimpse of the behind-the-scenes dynamics</span>.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/knights-of-the-old-republic-remake-walking-through-town.jpg",
+      "type": "image/jpeg",
+      "length": "625"
+    },
+    "decision": "toss",
+    "reason": "Star Wars big-franchise churn despite KOTOR remake appeal.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-16T18:50:48.430Z"
+  },
+  {
+    "guid": "https://www.polygon.com/armatus-launch-trailer-fyi/",
+    "title": "2027's Most Exciting New Action Game Mixes Gears of War With Hades and Destiny",
+    "link": "https://www.polygon.com/armatus-launch-trailer-fyi/",
+    "creator": "Giovanni Colantonio",
+    "pubDate": "Wed, 16 Dec 2026 17:01:18 GMT",
+    "categories": [
+      "FYI",
+      "Armatus"
+    ],
+    "description": "Armatus, the latest game from the developers of Godfall, looks to blow the doors off of 2027 in a few weeks.",
+    "contentEncoded": "<p>For fans of high-octane action games, 2026 was one hell of a good time. <a href=\"https://www.polygon.com/phantom-blade-zero-review/\" target=\"_blank\"><em>Phantom Blade Zero</em></a>, <a href=\"https://www.polygon.com/gears-of-war-eday-review/\" target=\"_blank\"><em>Gears of War: E-Day</em></a>, <a href=\"https://www.polygon.com/ace-combat-8-wings-of-theve-review/\" target=\"_blank\"><em>Ace Combat 8: Wings of Theve</em></a>, and plenty more offered plenty of spectacular thrills. That trend isn’t slowing down in 2027; in fact, it’s continuing straight into January.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/armatus-shooting-demon.jpg",
+      "type": "image/jpeg",
+      "length": "506"
+    },
+    "decision": "keep",
+    "reason": "New video game announcement with gameplay details.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-16T18:50:48.430Z"
+  },
+  {
+    "guid": "https://www.polygon.com/netflix-frankestein-guillermo-del-toro-directors-cut-announced-2027/",
+    "title": "Netflix’s Frankenstein Officially Gets a Director’s Cut, and It Arrives Shockingly Soon",
+    "link": "https://www.polygon.com/netflix-frankestein-guillermo-del-toro-directors-cut-announced-2027/",
+    "creator": "Willa Rowe",
+    "pubDate": "Wed, 16 Dec 2026 16:59:12 GMT",
+    "categories": [
+      "News",
+      "Frankenstein",
+      "Horror"
+    ],
+    "description": "Netflix announces Guillermo del Toro’s Frankenstein director’s cut to be released at the start of 2027 with new footage",
+    "contentEncoded": "<p>It's alive! Again. Netflix has revealed that it will release a director's cut of <a href=\"https://www.polygon.com/frankenstein-netflix-guillermo-del-toro-jacob-elordi-hot-monster/\" target=\"_blank\">Guillermo del Toro's <em>Frankenstein</em></a> on streaming. The new version of the 2025 adaptation of Mary Shelley's classic <a href=\"http://polygon.com/horror\" target=\"_blank\">horror</a> tale will be titled, aptly, <em>Frankenstein: The Reborn Cut</em>. <span>Better yet, fans won't have to wait long to see what del Toro has in store: <em>The Reborn Cut</em> will drop at the start of the new year.</span></p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/frankenstein-2025.jpg",
+      "type": "image/jpeg",
+      "length": "257"
+    },
+    "decision": "keep",
+    "reason": "Guillermo del Toro project announcement with horror substance.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-16T18:50:48.430Z"
+  },
+  {
     "guid": "https://www.polygon.com/avengers-doomsday-reviews-rotten-tomatoes-score/",
     "title": "Avengers: Doomsday Reviews Are Officially In — and They're Not Pretty",
     "link": "https://www.polygon.com/avengers-doomsday-reviews-rotten-tomatoes-score/",
@@ -12865,216 +13097,5 @@
     "reason": "Horror movie news with established horror figure.",
     "decidedBy": "claude",
     "firstSeen": "2026-11-17T01:00:31.782Z"
-  },
-  {
-    "guid": "https://www.polygon.com/video/when-your-brother-gives-away-your-special-game-cartridge/",
-    "title": "When your brother gives away your special game cartridge...",
-    "link": "https://www.polygon.com/video/when-your-brother-gives-away-your-special-game-cartridge/",
-    "creator": "Simone de Rochefort",
-    "pubDate": "Mon, 16 Nov 2026 17:09:34 GMT",
-    "categories": [
-      "No social",
-      "Shelf Quest"
-    ],
-    "description": "Some things can never be forgiven in the McElroy household. #griffinmcelroy #justinmcelroy #mbmbam #gaming #ocarinaoftime",
-    "contentEncoded": "<p>Some things can never be forgiven in the McElroy household. #griffinmcelroy #justinmcelroy #mbmbam #gaming #ocarinaoftime</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/when-your-brother-gives-away-your-special-game-cartridge.png",
-      "type": "image/jpeg",
-      "length": "3036"
-    },
-    "decision": "keep",
-    "reason": "Gaming-related video content from McElroy brothers, relevant to audience.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-16T17:21:46.412Z"
-  },
-  {
-    "guid": "https://www.polygon.com/pattinson-as-bond-means-no-the-batman-iii/",
-    "title": "Robert Pattinson's Batman Movie Franchise Is Officially Finished",
-    "link": "https://www.polygon.com/pattinson-as-bond-means-no-the-batman-iii/",
-    "creator": "Brian VanHooker",
-    "pubDate": "Mon, 16 Nov 2026 16:57:33 GMT",
-    "categories": [
-      "Opinion",
-      "The Batman",
-      "James Bond",
-      "Batman"
-    ],
-    "description": "With Pattinson being cast as Bond, DC fans are once again being robbed of a good Batman trilogy",
-    "contentEncoded": "<p>With <a href=\"https://www.polygon.com/next-james-bond-actor-cast-denis-villeneuve/\" target=\"_blank\">Robert Pattinson confirmed to be the next James Bond</a>, one of the biggest takeaways is that Matt Reeves’ <a href=\"https://www.polygon.com/tag/batman/\" target=\"_blank\"><em>The Batman</em></a> series will likely end with <em>The Batman: Part II</em>. Pattinson is signed on for three films as Bond, and while that’s one less film than the four-film deal that Amazon MGM Studios was seeking for the other Bond contenders, it’s pretty hard to imagine that Pattinson will juggle the role of 007 with an ongoing commitment to DC — much less Battinson’s integration into the wider DCU, which some DC fans had hoped for. To be clear, nothing has been confirmed about the status of a third The Batman movie, but the latest news combined with the extreme delays facing <em>The Batman</em><em>Part</em><em>II</em> feel like a pretty clear indication that the Batmobile has hit a dead end and will need yet another reboot.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/mcdbatm_wb029.jpg",
-      "type": "image/jpeg",
-      "length": "533"
-    },
-    "decision": "toss",
-    "reason": "Big-franchise churn (DC/Batman), fans being robbed of trilogy gossip.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-16T17:21:46.412Z"
-  },
-  {
-    "guid": "https://www.polygon.com/magic-the-gathering-jadzia-dax/",
-    "title": "Magic: The Gathering Turns a Fan-Favorite Star Trek Character Into a Commander Staple",
-    "link": "https://www.polygon.com/magic-the-gathering-jadzia-dax/",
-    "creator": "Sam Nelson",
-    "pubDate": "Mon, 16 Nov 2026 16:30:18 GMT",
-    "categories": [
-      "Analysis",
-      "Star Trek",
-      "Star Trek: Deep Space Nine",
-      "Magic: The Gathering",
-      "Sci-Fi"
-    ],
-    "description": "Jadzia Dax, Living Legacy is one of the Universes Beyond set’s best cards",
-    "contentEncoded": "<p>Like many <a href=\"https://www.polygon.com/mtg-magic-the-gathering/\" target=\"_blank\"><em>Magic: The Gathering</em></a> Universes Beyond sets, the <a href=\"https://www.polygon.com/tag/star-trek/\" target=\"_blank\">Star Trek</a> crossover feels built for Commander. Not only does it include four preconstructed Commander decks, but it’s packed with legendary creatures and spacecraft that can serve as your Commander or neatly slot into the deck’s other 99 cards. One of the most versatile cards in the set works in several Commander archetypes but could also easily fit in Limited and competitive constructed decks. It pays tribute to one of the best Star Trek characters, while borrowing mechanics from a very different Universes Beyond set.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jadzia-dax-terry-farrell-sits-on-the-bridge-of-deep-space-nine-in-front-of-captain-benjamin-sisko-avery-brooks.jpg",
-      "type": "image/jpeg",
-      "length": "430"
-    },
-    "decision": "keep",
-    "reason": "Rule: category \"Magic: The Gathering\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-16T17:21:46.412Z"
-  },
-  {
-    "guid": "https://www.polygon.com/black-friday-2026-amazon-gaming-deals-when-ps5-ps5-xbox-nintendo-switch/",
-    "title": "Amazon Officially Reveals Early Black Friday Gaming Deals",
-    "link": "https://www.polygon.com/black-friday-2026-amazon-gaming-deals-when-ps5-ps5-xbox-nintendo-switch/",
-    "creator": "Patricia Hernandez",
-    "pubDate": "Mon, 16 Nov 2026 16:20:16 GMT",
-    "categories": [
-      "News",
-      "PlayStation",
-      "Xbox Series X",
-      "Nintendo",
-      "PlayStation 5"
-    ],
-    "description": "Cyberpunk 2077, Split Fiction, and even some GOTY contenders on Nintendo, PlayStation, and Xbox are all discounted on Amazon for Black Friday 2026.",
-    "contentEncoded": "<p>Your calendar might mark Nov. 27 as <a href=\"https://www.polygon.com/black-friday/\" target=\"_blank\">Black Friday,</a> but the reality is that retailers treat the entire month like a discount event. Sales for major gaming products are staggered throughout the month, as evidenced by Amazon's self-described early Black Friday deals. The online retailer has earmarked a wide range of games for every taste in these deals, from recent action titles to critical darlings and everything in between.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/cyclops_cosmic.jpg",
-      "type": "image/jpeg",
-      "length": "668"
-    },
-    "decision": "keep",
-    "reason": "Gaming deals and discounts across major platforms, relevant news.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-16T17:21:46.412Z"
-  },
-  {
-    "guid": "https://www.polygon.com/star-wars-fate-of-the-old-republic-2027-announcements-director-teases/",
-    "title": "Star Wars: Fate of the Old Republic Director Teases Big Announcements",
-    "link": "https://www.polygon.com/star-wars-fate-of-the-old-republic-2027-announcements-director-teases/",
-    "creator": "Willa Rowe",
-    "pubDate": "Mon, 16 Nov 2026 16:13:46 GMT",
-    "categories": [
-      "News",
-      "Star Wars",
-      "Star Wars: Fate of the Old Republic"
-    ],
-    "description": "Mass Effect creator reveals ‘pretty exciting things coming next year’ for Star Wars: The Fate of the Old Republic",
-    "contentEncoded": "<p>When Casey Hudson, the creator of Mass Effect, announced he was working on <a href=\"https://www.polygon.com/star-wars-fate-of-the-old-republic-casey-hudson-the-game-awards/\" target=\"_blank\"><em>Star Wars: Fate of the Old Republic</em></a>, fans were ecstatic. Following the <a href=\"https://www.polygon.com/ea-bioware-closure-mass-efffect-5-canceled/\" target=\"_blank\">closure of Mass Effect developer BioWare and the cancellation of the next game</a> in the series, excitement for <em>Fate of the Old Republic</em> has somehow grown even larger. But we haven't heard much about the spiritual successor to <a href=\"https://www.polygon.com/game/star-wars-knights-of-the-old-republic/3247/\" target=\"_blank\"><em>Knights of the Old Republic</em></a>, which Hudson also directed, since it was revealed back in 2025. According to Hudson, however, the wait for news is almost over.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2025/12/star-wars-fate-of-the-old-republic-press-image-5.jpeg",
-      "type": "image/jpeg",
-      "length": "247"
-    },
-    "decision": "toss",
-    "reason": "Star Wars franchise gossip and teases, not substantive announcement yet.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-16T17:21:46.412Z"
-  },
-  {
-    "guid": "https://www.polygon.com/avengers-secret-wars-other-genre-marvel-boss-says/",
-    "title": "Avengers: Secret Wars Will Be ‘Whole Other Genre,’ Marvel Boss Says",
-    "link": "https://www.polygon.com/avengers-secret-wars-other-genre-marvel-boss-says/",
-    "creator": "Elijah Gonzalez",
-    "pubDate": "Mon, 16 Nov 2026 16:05:41 GMT",
-    "categories": [
-      "News",
-      "Avengers: Secret Wars",
-      "Avengers: Doomsday",
-      "Avengers"
-    ],
-    "description": "Marvel boss Kevin Feige says that Avengers: Secret Wars will be very different from Doomsday",
-    "contentEncoded": "<p>While <a href=\"https://www.polygon.com/avengers-secret-wars-filming-delayed-doomsday-sequel/\" target=\"_blank\"><em>Avengers: Secret </em>Wars</a> has largely been a mystery, Kevin Feige’s latest description of the 2027 film offers a bit more context. <a href=\"https://www.empireonline.com/movies/news/avengers-secret-wars-whole-other-genre-doomsday-kevin-feige-exclusive/\" target=\"_blank\">In an interview with Empire</a>, Kevin Feige said that <em>Secret Wars</em> “is a whole other genre of story” compared to the upcoming <a href=\"https://www.polygon.com/avengers-doomsday/\" target=\"_blank\"><em>Avengers:</em><em>Doomsday</em></a>. While that comment will <span style=\"box-sizing:border-box; margin:0px; padding:0px\">be more useful once <em>Doomsday</em> releases on Dec. 18, Feige seems to be hinting that the movie won’t be quite as grim as <em>Doomsday</em>, which is expected to be</span>a multiversal bloodbath.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/avengers-doomsday-thor.jpg",
-      "type": "image/jpeg",
-      "length": "62"
-    },
-    "decision": "toss",
-    "reason": "Big-franchise churn (Marvel/Avengers), generic studio commentary.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-16T17:21:46.412Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-goty-nominations/",
-    "title": "The 2026 Game Awards Nominations Will Spoil GTA 6 Reviews",
-    "link": "https://www.polygon.com/gta-6-goty-nominations/",
-    "creator": "Oli Welsh",
-    "pubDate": "Mon, 16 Nov 2026 16:02:17 GMT",
-    "categories": [
-      "GOTY Watch",
-      "Grand Theft Auto 6",
-      "The Game Awards"
-    ],
-    "description": "Grand Theft Auto 6's late entry into the GOTY race is awkwardly timed for both Rockstar Games and TGA's jury",
-    "contentEncoded": "<p><em>GTA 6 </em>will be released at midnight, local to whatever region you're in, on Thursday, Nov. 19. <a href=\"https://www.polygon.com/the-game-awards-2026-nominees-announcement-date/\" target=\"_blank\">Nominations for The Game Awards</a> will be announced at 12 p.m. EST on Tuesday, Nov. 17. The timing of the review embargo for <em>GTA 6</em> is a secret closely guarded by Rockstar's famously tight NDAs, but luckily we have plenty of clear precedent to go on.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/image-18.png",
-      "type": "image/jpeg",
-      "length": "12171"
-    },
-    "decision": "keep",
-    "reason": "GTA 6 game awards analysis and GOTY timing impact.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-16T17:21:46.412Z"
-  },
-  {
-    "guid": "https://www.polygon.com/best-quote-peanuts-charlie-brown-thanksgiving-franklin/",
-    "title": "53 Years Later, the Best ‘A Charlie Brown Thanksgiving’ Quote Is Classic ‘Peanuts’ Line",
-    "link": "https://www.polygon.com/best-quote-peanuts-charlie-brown-thanksgiving-franklin/",
-    "creator": "Brian VanHooker",
-    "pubDate": "Mon, 16 Nov 2026 16:01:19 GMT",
-    "categories": [
-      "Analysis",
-      "comic strip"
-    ],
-    "description": "A Charlie Brown Thanksgiving is a second-tier special with an important, symbolic inclusion",
-    "contentEncoded": "<p>There’s a reason why the animated TV special<em> A Charlie Brown Thanksgiving</em> isn’t mentioned nearly as often as <em>A Charlie Brown Christmas</em> and <em>It's the Great Pumpkin, Charlie Brown</em>, and that’s because, well, it stinks.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/vs-acharliebrownthanksgiving1973-rcusddigitallibrary-24-35.jpg",
-      "type": "image/jpeg",
-      "length": "265"
-    },
-    "decision": "toss",
-    "reason": "Nostalgia retrospective, 53-year-old special, not substantive news.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-16T17:21:46.412Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-nov-13-patch-102-what-is-download-size-ps5-xbox/",
-    "title": "GTA 6's Official First Updates Are Great News For Fans",
-    "link": "https://www.polygon.com/gta-6-nov-13-patch-102-what-is-download-size-ps5-xbox/",
-    "creator": "Patricia Hernandez",
-    "pubDate": "Mon, 16 Nov 2026 15:15:59 GMT",
-    "categories": [
-      "News",
-      "Grand Theft Auto 6",
-      "Grand Theft Auto"
-    ],
-    "description": "Even GTA 6 fans who already preloaded the game have two updates to download on PS5 and Xbox",
-    "contentEncoded": "<p>Hopefully you've still got room on your hard drive after <a href=\"https://www.polygon.com/gta-6-preload-when-is-ps5-xbox-times-file-size-gb-poster-map-rockstar/\" target=\"_blank\">preloading the hefty</a><a href=\"https://www.polygon.com/gta-grand-theft-auto/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> in anticipation of its impending release day. You've got at least one more thing you need to download if you want to enjoy Rockstar's open-world game the moment it goes live on Nov. 19, though. Here's what you need to know about when you can download the <em>GTA 6 </em>update — and what's reportedly inside. </p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/vice_city_24-1.jpg",
-      "type": "image/jpeg",
-      "length": "1454"
-    },
-    "decision": "keep",
-    "reason": "GTA 6 game update and patch news relevant to players.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-16T17:21:46.412Z"
   }
 ]
