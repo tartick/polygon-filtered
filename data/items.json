@@ -1,5 +1,72 @@
 [
   {
+    "guid": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-dec-18-24/",
+    "title": "Every Free Game on Steam, Epic, and Xbox Right Now (Dec. 18-24)",
+    "link": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-dec-18-24/",
+    "creator": "Ashely Claudino",
+    "pubDate": "Fri, 18 Dec 2026 21:03:02 GMT",
+    "categories": [
+      "Gaming",
+      "Steam"
+    ],
+    "description": "Check out the free games you can try out this week across all digital platforms.",
+    "contentEncoded": "<p>Every week, there are limited-time offers that allow players to enjoy games for free, whether as temporary or permanent additions to their digital libraries. Here's everything that frugal and curious gaming fans can enjoy between Dec. 4 and Dec. 10, so they can make the most of their week without spending a dime.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/palworld-boss_pw-1.jpg",
+      "type": "image/jpeg",
+      "length": "271"
+    },
+    "decision": "toss",
+    "reason": "Free game listing is filler; not substantive game news.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-18T23:33:01.371Z"
+  },
+  {
+    "guid": "https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-december-18-20/",
+    "title": "8 New TV Shows to Watch this Weekend on Netflix, Prime Video, and Paramount Plus (December 18 – 20)",
+    "link": "https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-december-18-20/",
+    "creator": "Maria Loreto",
+    "pubDate": "Fri, 18 Dec 2026 21:00:17 GMT",
+    "categories": [
+      "Polygon Lists",
+      "TV"
+    ],
+    "description": "In this week's TV streaming column, there's the release of an animated show set in a well-established world, a Taylor Sheridan spinoff, and more.",
+    "contentEncoded": "<p>Happy weekend! The entertainment world is focused on movies this week, with <a href=\"https://www.polygon.com/avengers-doomsday/\" target=\"_blank\"><em>Avengers: Doomsday</em></a> and <a href=\"https://www.polygon.com/dune-part-3/\" target=\"_blank\"><em>Dune: Part Three</em></a> out in theaters. Still, there’s plenty of <a href=\"https://www.polygon.com/tv/\" target=\"_blank\">TV</a> to watch, from the new <em>Harry Potter</em> TV show, premiering later this month, to exciting releases coming early next year, including the psychological thriller <em>The Twin</em> and awaited sci-fi hits like <em>Neuromancer </em>and <em>3 Body Problem.</em></p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/unaccustomed_earth_n_s1_e8_00_29_21_15r.jpg",
+      "type": "image/jpeg",
+      "length": "3842"
+    },
+    "decision": "toss",
+    "reason": "Generic streaming TV roundup without substance or prestige projects.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-18T23:33:01.371Z"
+  },
+  {
+    "guid": "https://www.polygon.com/dune-3-alia-anya-taylor-joy-explainer/",
+    "title": "Anya Taylor-Joy’s Bizarre 'Dune 3' Performance Makes More Sense in the Sci-Fi Book",
+    "link": "https://www.polygon.com/dune-3-alia-anya-taylor-joy-explainer/",
+    "creator": "Sam Nelson",
+    "pubDate": "Fri, 18 Dec 2026 20:00:18 GMT",
+    "categories": [
+      "Explainer",
+      "Dune: Part Three",
+      "Sci-Fi"
+    ],
+    "description": "Don’t drink the Water of Life while pregnant",
+    "contentEncoded": "<p>In Denis Villeneuve’s <a href=\"https://www.polygon.com/dune-part-3/\" target=\"_blank\"><em>Dune: Part Three</em></a>, Emperor Paul Muad’Dib Atreides (Timothée Chalamet) shares power with his sister Alia (Anya Taylor-Joy). Paul’s wife Princess Irulan Corrino (Florence Pugh) calls Alia a psychopath, and she lives up to the label, reveling in brutally killing Paul’s enemies. Taylor-Joy gives a particularly unhinged performance, gleefully walking among crucified corpses and dancing around while covered in blood. If you’re wondering why Alia is so weird, here’s how Frank Herbert's Dune books explain it.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/alia-anya-taylor-joy-sits-on-a-throne-in-dune-part-3.jpeg",
+      "type": "image/jpeg",
+      "length": "706"
+    },
+    "decision": "keep",
+    "reason": "Dune 3 is prestige sci-fi project with substantive analysis.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-18T23:33:01.371Z"
+  },
+  {
     "guid": "https://www.polygon.com/dune-3-prescience-guild-navigator-explainer/",
     "title": "Dune 3’s Guild Navigator Explained: How Prescience Works and Why It Looks So Weird",
     "link": "https://www.polygon.com/dune-3-prescience-guild-navigator-explainer/",
@@ -13076,51 +13143,6 @@
     },
     "decision": "keep",
     "reason": "Game analysis and recommendation piece featuring notable titles.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-19T00:13:36.830Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-is-psn-down-detector-account-services-busy-server-connection-error/",
-    "title": "PlayStation Network Outage Hits On GTA 6 Release Day Eve",
-    "link": "https://www.polygon.com/gta-6-is-psn-down-detector-account-services-busy-server-connection-error/",
-    "creator": "Patricia Hernandez",
-    "pubDate": "Wed, 18 Nov 2026 21:03:51 GMT",
-    "categories": [
-      "News",
-      "Grand Theft Auto 6",
-      "Grand Theft Auto"
-    ],
-    "description": "PS5 users are reporting widespread technical issues during GTA 6's window as millions try and download Rockstar's open-world shooter.",
-    "contentEncoded": "<p>What happens when a potential 250 million people try logging into a server at the same time? Problems, that's what. Thursday, Nov. 19 is the official release day for <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> on PlayStation 5 and Xbox Series X, and it appears Sony's platform, commonly known as PlayStation Network, is already buckling the day before under enormous demand for the world's most hyped game.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/ultimate_edition_grotti_cheetah_02.jpg",
-      "type": "image/jpeg",
-      "length": "1849"
-    },
-    "decision": "keep",
-    "reason": "GTA 6 release news with technical/industry relevance.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-19T00:13:36.830Z"
-  },
-  {
-    "guid": "https://www.polygon.com/you-can-see-everything-streaming-date-nov-24-2026/",
-    "title": "2026's Most Viral Movie with 97 Rotten Tomatoes Score Sets Streaming Date",
-    "link": "https://www.polygon.com/you-can-see-everything-streaming-date-nov-24-2026/",
-    "creator": "Elijah Gonzalez",
-    "pubDate": "Wed, 18 Nov 2026 20:48:03 GMT",
-    "categories": [
-      "Movies",
-      "You Can See Everything"
-    ],
-    "description": "One of 2026's most-talked-about movies is arriving on streaming next week.",
-    "contentEncoded": "<p>In recent years, Nathan Fielder has rightfully earned a place as one of the most provocative figures in modern comedy. Most recently, the actor, filmmaker, and pilot (it’s a long story) co-directed <em><a href=\"https://www.polygon.com/you-can-see-everything-trailer-reactions-nathan-fielder/\" target=\"_blank\">You Can See Everything</a></em>, a three-hour, brain-bending documentary about Theranos founder Elizabeth Holmes and her partner Billy Evans in the days before Holmes began her 11-year prison sentence for defrauding investors.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ycse_trailer_ytthubmnail_16x9-copy.jpg",
-      "type": "image/jpeg",
-      "length": "272"
-    },
-    "decision": "toss",
-    "reason": "Generic streaming availability announcement, not prestige content.",
     "decidedBy": "claude",
     "firstSeen": "2026-11-19T00:13:36.830Z"
   }
