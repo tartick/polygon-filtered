@@ -1,5 +1,110 @@
 [
   {
+    "guid": "https://www.polygon.com/avengers-doomsday-movie-streaming-release-date-vod-disney-plus/",
+    "title": "When Will 'Avengers: Doomsday' Come to Disney Plus Streaming, Blu-ray, and DVD?",
+    "link": "https://www.polygon.com/avengers-doomsday-movie-streaming-release-date-vod-disney-plus/",
+    "creator": "Sam Nelson",
+    "pubDate": "Sat, 19 Dec 2026 08:00:16 GMT",
+    "categories": [
+      "FYI",
+      "Avengers: Doomsday",
+      "Marvel"
+    ],
+    "description": "Here’s when you can watch Marvel’s worlds collides in your living room",
+    "contentEncoded": "<p>Robert Downey Jr. returns to the Marvel Cinematic Universe in <a href=\"https://www.polygon.com/avengers-doomsday/\" target=\"_blank\"><em>Avengers: Doomsday</em></a>, this time putting aside the Iron Man armor and donning the mask of Doctor Victor von Doom. The brilliant scientist and dark sorcerer faces heroes from throughout the <a href=\"https://www.polygon.com/marvel/\" target=\"_blank\">Marvel</a> multiverse in a blockbuster crossover packed with star power and huge fight scenes. If you’ve prepared by revisiting all the films on the <a href=\"https://www.polygon.com/avengers-doomsday-watchlist/\" target=\"_blank\">Disney Plus <em>Doomsday </em>watchlist</a>, you might be wondering when you’ll be able to see the Avengers assemble at home. Here’s our best guess for when <em>Avengers: Doomsday </em>will be available to purchase digitally and physically, and when it will hit streaming.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/doctor-doom-robert-downey-jr-in-avengers-doomsday.jpg",
+      "type": "image/jpeg",
+      "length": "380"
+    },
+    "decision": "toss",
+    "reason": "Big-franchise Marvel churn; streaming availability clickbait.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-19T08:29:09.093Z"
+  },
+  {
+    "guid": "https://www.polygon.com/avengers-doomsday-best-x-men-cameos-ranked/",
+    "title": "9 Returning X-Men Movie Characters in 'Avengers: Doomsday,' Ranked From Wasted to Worth the Wait",
+    "link": "https://www.polygon.com/avengers-doomsday-best-x-men-cameos-ranked/",
+    "creator": "Brian VanHooker",
+    "pubDate": "Sat, 19 Dec 2026 05:00:18 GMT",
+    "categories": [
+      "Polygon Lists",
+      "Avengers: Doomsday",
+      "Marvel",
+      "X-Men"
+    ],
+    "description": "Nine X-Men charcters from the Fox X-Men films return for Avengers: Doomsday. Here is a ranking of who got the best comeback.",
+    "contentEncoded": "<p>Marvel movie fandom didn’t begin with the <a href=\"https://www.polygon.com/marvel/\" target=\"_blank\">Marvel Cinematic Universe</a>. Eight years before <a href=\"https://www.polygon.com/2018/5/2/17311744/iron-man-anniversary-avengers-infinity-war-civil-war/\" target=\"_blank\"><em>Iron Man</em></a>, the first <em>X-Men </em>movie was a huge success in its own right, earning nearly $300 million (which was a big win at the time). This film, with the combined (and even greater) success of Sam Raimi’s <em>Spider-Man</em> in 2002, firmly established Marvel superheroes as <span>big-screen icons</span>.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/doomsday-cyclops.avif",
+      "type": "image/jpeg",
+      "length": "106"
+    },
+    "decision": "toss",
+    "reason": "Big-franchise Marvel/X-Men churn; ranking list clickbait.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-19T08:29:09.093Z"
+  },
+  {
+    "guid": "https://www.polygon.com/avengers-doomsday-doom-trophy-room-explained-secret-wars/",
+    "title": "Every Marvel Character Doctor Doom Captures in 'Avengers: Doomsday'",
+    "link": "https://www.polygon.com/avengers-doomsday-doom-trophy-room-explained-secret-wars/",
+    "creator": "Sam Nelson",
+    "pubDate": "Sat, 19 Dec 2026 04:00:17 GMT",
+    "categories": [
+      "Explainer",
+      "Avengers: Doomsday",
+      "Avengers: Secret Wars",
+      "Marvel"
+    ],
+    "description": "Doom is the flood and the ark",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/avengers-doomsday/\" target=\"_blank\"><em>Avengers: Doomsday</em></a><em></em>has an enormous cast, bringing together heroes from every corner of Earth-616 along with the Fantastic Four and the mutants from 20th Century Fox’s <a href=\"https://www.polygon.com/tag/x-men/\" target=\"_blank\">X-Men</a> series. But with the fate of the entire multiverse at stake, there needed to be some excuse for why there weren’t even <em>more </em>heroes involved in the fight against Doctor Victor von Doom (Robert Downey Jr.). The idea directors Anthony Russo and Joe Russo and writers Stephen McFeely and Michael Waldron came up with gives Doom the chance to really show off, and it will have big implications for the events of the film’s sequel, <em>Avengers: Secret Wars</em>. Here’s everything you need to know about how Doom dealt with Marvel’s greatest heroes.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/shuri-letita-wright-in-avengers-doomsday.jpg",
+      "type": "image/jpeg",
+      "length": "663"
+    },
+    "decision": "toss",
+    "reason": "Big-franchise Marvel explainer; ending/plot breakdown filler.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-19T08:29:09.093Z"
+  },
+  {
+    "guid": "https://www.polygon.com/forgotten-ps-vita-games/",
+    "title": "5 Perfect PS Vita Games That Slipped Out of Everyone’s Memory",
+    "link": "https://www.polygon.com/forgotten-ps-vita-games/",
+    "creator": "Joseph Heindl",
+    "pubDate": "Sat, 19 Dec 2026 04:00:17 GMT",
+    "categories": [
+      "Polygon Lists",
+      "Rayman",
+      "Rayman Legends",
+      "Rayman Origins",
+      "Velocity 2X",
+      "Velocity",
+      "Uncharted: Golden Abyss",
+      "Uncharted: Drake's Fortune",
+      "PlayStation",
+      "PlayStation Vita",
+      "PlayStation 3",
+      "Tearaway",
+      "LittleBigPlanet",
+      "Child of Light"
+    ],
+    "description": "These portable classics are as underrated as the system",
+    "contentEncoded": "<p>The <a href=\"https://www.polygon.com/playstation/\" target=\"_blank\">PlayStation Vita</a> is a bittersweet story in gaming. Sony's <a href=\"https://www.polygon.com/sony-playstation-portal-japan-only-internal-storage/\" target=\"_blank\">powerful little handheld</a> could achieve graphics rivaling the PS3 and Xbox 360. It also came equipped with motion sensors, a camera, a microphone, online capability, a touchscreen in front, and a touchpad in back. Unfortunately, it never quite took off the way that the <a href=\"https://www.polygon.com/nintendo-switch-2/\" target=\"_blank\">Nintendo Switch</a>, Game Boy, or other portable systems did. While the reasons vary, the result was the same. The studio largely abandoned the Vita after just a few years. This failure affected not only the system itself, but also its library.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/aurora-child-of-light.jpg",
+      "type": "image/jpeg",
+      "length": "635"
+    },
+    "decision": "keep",
+    "reason": "Retrospective about underrated games; legitimate gaming interest.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-19T08:29:09.093Z"
+  },
+  {
     "guid": "https://www.polygon.com/marvel-mcu-movies-tv-releases-2026-upcoming-releases/",
     "title": "Every Officially Confirmed Marvel Movie and TV Show Coming Through 2029",
     "link": "https://www.polygon.com/marvel-mcu-movies-tv-releases-2026-upcoming-releases/",
@@ -13091,93 +13196,5 @@
     "reason": "Prestige TV analysis but non-game adaptation without horror elements.",
     "decidedBy": "claude",
     "firstSeen": "2026-11-19T17:17:03.948Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
-    "title": "All Cheat Codes in GTA 6",
-    "link": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
-    "creator": "Giovanni Colantonio",
-    "pubDate": "Thu, 19 Nov 2026 05:01:18 GMT",
-    "categories": [
-      "Guides",
-      "Grand Theft Auto 6"
-    ],
-    "description": "Grand Theft Auto 6 features a huge list of cheats. Here's how to unlock them all, and what each one does.",
-    "contentEncoded": "<p>The best part about any Grand Theft Auto game is the <strong>cheats</strong>, and <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> delivers on that front. Rockstar's latest includes a whole mess of password-protected secrets that will really let you have some fun in Vice City. You'll have to work for them, though. <em>GTA 6</em>'s cheats are deeply hidden, and will require you to jump through a few hoops to start using them.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-jasopn-lucia-bank-robbery.jpg",
-      "type": "image/jpeg",
-      "length": "1003"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-19T07:50:10.076Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-cast-list-actors-cameos-grand-theft-auto/",
-    "title": "GTA 6 Cast List: Who plays Jason, Lucia and More",
-    "link": "https://www.polygon.com/gta-6-cast-list-actors-cameos-grand-theft-auto/",
-    "creator": "Giovanni Colantonio",
-    "pubDate": "Thu, 19 Nov 2026 05:01:18 GMT",
-    "categories": [
-      "Guides",
-      "Grand Theft Auto 6"
-    ],
-    "description": "Grand Theft Auto 6 features an enormous cast of characters. Here's who plays Jason, Lucia, and the rest of the major players.",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> has the longest story ever seen in a GTA game, which also means that it has an enormous cast of characters. Between rival faction leaders, radio station DJs, and fictional rappers, you're going to meet a whole lot of people in Leonida. And some of their voices might sound very familiar.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/vintage_vice_city_pack_exclusive_looks_01-1.jpg",
-      "type": "image/jpeg",
-      "length": "1767"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-19T07:50:10.076Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-how-long-to-beat-grand-theft-auto/",
-    "title": "How Long Does It Take To Beat GTA 6?",
-    "link": "https://www.polygon.com/gta-6-how-long-to-beat-grand-theft-auto/",
-    "creator": "Giovanni Colantonio",
-    "pubDate": "Thu, 19 Nov 2026 05:01:18 GMT",
-    "categories": [
-      "Guides",
-      "Grand Theft Auto 6"
-    ],
-    "description": "GTA 6 has the biggest story in the series' history. Here's how long it will take you to beat it.",
-    "contentEncoded": "<p>If you couldn't guess by its 210 GB file size, <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> is gigantic. Rockstar's latest open-world game is stuffed to the brim with things to do and steal. It also sports the beefiest story of any GTA game to date. Jason and Lucia star in a sprawling crime epic that takes the couple all around the state of Leonida. While it's difficult to put a consistent hour count on a true 100% playthrough of <em>GTA 6</em>, we do know that you won't be able to binge it all in one long weekend.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/jason_and_lucia_11.jpg",
-      "type": "image/jpeg",
-      "length": "937"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-19T07:50:10.076Z"
-  },
-  {
-    "guid": "https://www.polygon.com/miss-wormwood-calvin-hobbes/",
-    "title": "'Calvin and Hobbes' Best Miss Wormwood Quote Is Still Among the Smartest in Comic Strip History",
-    "link": "https://www.polygon.com/miss-wormwood-calvin-hobbes/",
-    "creator": "Thomas Hindmarch",
-    "pubDate": "Thu, 19 Nov 2026 05:00:17 GMT",
-    "categories": [
-      "Analysis",
-      "comic strip"
-    ],
-    "description": "Looking back at Miss Wormwood's best moments in Calvin and Hobbes",
-    "contentEncoded": "<p>Bill Watterson walked a few different tightropes when he created <em>Calvin and Hobbes</em>, one of which involved Calvin's <a href=\"https://www.polygon.com/calvin-hobbes-vs-school-best-comic-stripes/\" target=\"_blank\">relationship with school</a>. It would've been easy to make it simply antagonistic, with Calvin as the hero fighting back against the dark forces of educational conformity, a bit like a comic adaptation of Pink Floyd's \"Another Brick in the Wall.\" Any number of later webcomics that were unsubtly inspired by Calvin and Hobbes went this way, at least at first.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/calvin-and-hobbes-revenge-of-the-babysat-textless-back-cover-art.jpg",
-      "type": "image/jpeg",
-      "length": "365"
-    },
-    "decision": "toss",
-    "reason": "Nostalgia retrospective about old comic strip, not a game.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-19T07:50:10.076Z"
   }
 ]
