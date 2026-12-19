@@ -1,5 +1,94 @@
 [
   {
+    "guid": "https://www.polygon.com/marvel-mcu-movies-tv-releases-2026-upcoming-releases/",
+    "title": "Every Officially Confirmed Marvel Movie and TV Show Coming Through 2029",
+    "link": "https://www.polygon.com/marvel-mcu-movies-tv-releases-2026-upcoming-releases/",
+    "creator": "Michael McWhertor",
+    "pubDate": "Sat, 19 Dec 2026 01:01:28 GMT",
+    "categories": [
+      "News",
+      "Marvel"
+    ],
+    "description": "Marvel Studios full lineup of movies and TV shows coming in 2026 through 2029, as officially confirmed by Marvel.",
+    "contentEncoded": "<p>The <a href=\"https://www.polygon.com/2019/5/5/18526278/marvel-cinematic-universe-mcu-movies-avengers-infinity-saga-ranked-list\" target=\"_blank\">Marvel Cinematic Universe</a> has never been more unpredictable. After a handful of duds, including <a href=\"https://www.polygon.com/reviews/23952209/the-marvels-review-kamala-khan-captain-marvel/\" target=\"_blank\"><em>The Marvels</em></a>, <a href=\"https://www.polygon.com/reviews/23597532/ant-man-wasp-quantumania-review-mcu/\" target=\"_blank\"><em>Ant-Man and the Wasp: Quantumania</em></a>, and <a href=\"https://www.polygon.com/review/522443/captain-america-brave-new-world-review-harrison-ford/\" target=\"_blank\"><em>Captain America: Brave New World</em></a>, Marvel Studios is rethinking how it rolls out new movies and TV shows. While Marvel is riding high on the success of billion-dollar movies like <a href=\"https://www.polygon.com/review/24204724/deadpool-and-wolverine-review-mcu-x-men/\" target=\"_blank\"><em>Deadpool & Wolverine</em></a> and <a href=\"https://www.polygon.com/spider-man-brand-new-day/\" target=\"_blank\"><em>Spider-Man: Brand New Day</em></a>, it's slowed its release pace considerably in recent years.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22688595/LuciaPham_210623_ecl1087_Marvel.png",
+      "type": "image/jpeg",
+      "length": "176035"
+    },
+    "decision": "toss",
+    "reason": "Big-franchise churn: Marvel casting and production news.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-19T02:33:35.585Z"
+  },
+  {
+    "guid": "https://www.polygon.com/steam-holiday-express-train-simulator-free-december-2026/",
+    "title": "Steam Players Can Officially Claim a Cozy Sim for Free Before 2027",
+    "link": "https://www.polygon.com/steam-holiday-express-train-simulator-free-december-2026/",
+    "creator": "Ashley Potter",
+    "pubDate": "Sat, 19 Dec 2026 01:00:17 GMT",
+    "categories": [
+      "FYI",
+      "Steam",
+      "Cozy Gaming"
+    ],
+    "description": "A cozy Christmas train simulator by Dovetail Games is free to claim before Jan. 4, 2027, the same day the Steam Winter Sale ends.",
+    "contentEncoded": "<p>As December comes to a close, <span>many are spending more time than usual at home with family and friends to celebrate the holidays — and with that comes more <a href=\"https://www.polygon.com/gaming/\" target=\"_blank\">opportunities to game</a>.</span> As the season winds down, <a href=\"https://www.polygon.com/tag/steam/\" target=\"_blank\">Steam</a> is offering its PC and Steam Deck users a <span>chance to claim a cozy 2013 holiday sim for free</span> — but you need to act fast, because the limited-time offer is only available until Jan. 4, 2027.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/polygon-steam-stock-art-space.jpg",
+      "type": "image/jpeg",
+      "length": "9688"
+    },
+    "decision": "keep",
+    "reason": "Free game claim on Steam; cozy sim fits gaming interest.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-19T02:33:35.585Z"
+  },
+  {
+    "guid": "https://www.polygon.com/avengers-doomsday-missing-marvel-characters/",
+    "title": "26 Marvel Heroes ‘Avengers: Doomsday’ Left on the Sidelines",
+    "link": "https://www.polygon.com/avengers-doomsday-missing-marvel-characters/",
+    "creator": "Ryan Epps",
+    "pubDate": "Sat, 19 Dec 2026 01:00:17 GMT",
+    "categories": [
+      "Feature",
+      "Avengers: Doomsday"
+    ],
+    "description": "From Hawkeye and Moon Knight to Vision and the Eternals, here is every major Marvel hero missing from Avengers: Doomsday and why they sat it out.",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/avengers-doomsday/\" target=\"_blank\"><em>Avengers: Doomsday</em></a> manages to cram an absurd number of heroes, variants, and Fox-era ringers into a single multiversal meat grinder, with Robert Downey Jr.’s Doctor Doom at the center of it all. <span>Yet despite the extended cast, which includes everyone from James Marsden’s Cyclops to Paul Rudd’s Ant-Man, it’s not hard to see a number of cracks in the call sheet.</span></p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/19820794/avengers_endgame_battle_heroes_shot.jpg",
+      "type": "image/jpeg",
+      "length": "311891"
+    },
+    "decision": "toss",
+    "reason": "Big-franchise churn: Marvel/Avengers speculation and gossip.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-19T02:33:35.585Z"
+  },
+  {
+    "guid": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-18-20/",
+    "title": "10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (December 18 – 20)",
+    "link": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-18-20/",
+    "creator": "Maria Loreto",
+    "pubDate": "Fri, 18 Dec 2026 22:00:18 GMT",
+    "categories": [
+      "Polygon Lists",
+      "Movies"
+    ],
+    "description": "In this weekend's movie column, there's Brad Bird's new animated film, one of the year's best action films, and more.",
+    "contentEncoded": "<p>Happy weekend! <a href=\"https://www.polygon.com/avengers-doomsday/\" target=\"_blank\">Dunesday</a> (<a href=\"https://www.polygon.com/dune-part-3/\" target=\"_blank\">Pughsday?</a>) is here. We’re sending our strength and our best wishes to all theater workers this weekend<span>; it’s going to be crazy.</span> Be sure to <span>follow up on our coverage</span>of both films. We’ve already published reviews, <span>post-credits guides</span>, and opinion pieces, and will continue to do so in the coming weeks as we decompress from over five hours of blockbuster filmmaking.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/without-blood.jpg",
+      "type": "image/jpeg",
+      "length": "303"
+    },
+    "decision": "toss",
+    "reason": "Streaming clickbait: generic weekend viewing lists.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-19T02:33:35.585Z"
+  },
+  {
     "guid": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-dec-18-24/",
     "title": "Every Free Game on Steam, Epic, and Xbox Right Now (Dec. 18-24)",
     "link": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-dec-18-24/",
@@ -13090,60 +13179,5 @@
     "reason": "Nostalgia retrospective about old comic strip, not a game.",
     "decidedBy": "claude",
     "firstSeen": "2026-11-19T07:50:10.076Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-prostitutes-hookers-strippers-where-are-npcs-rockstar/",
-    "title": "GTA 6 Officially Cuts A Controversial Franchise Feature After 25 Years",
-    "link": "https://www.polygon.com/gta-6-prostitutes-hookers-strippers-where-are-npcs-rockstar/",
-    "creator": "Patricia Hernandez",
-    "pubDate": "Thu, 19 Nov 2026 00:21:46 GMT",
-    "categories": [
-      "News",
-      "Grand Theft Auto",
-      "Grand Theft Auto 6"
-    ],
-    "description": "The suggestive mechanic absent in GTA 6 has appeared in many GTA games, across multiple hardware generations",
-    "contentEncoded": "<p>You can do anything you want in a <a href=\"https://www.polygon.com/gta-grand-theft-auto/\" target=\"_blank\">Grand Theft Auto</a> game, but the franchise has historically been defined by a handful of specific mechanics. Steal a car. Shoot pedestrians. And for better or worse, soliciting a prostitute. <span><em><a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\">Grand Theft Auto 6</a>, </em>however, is an unusually realistic game that tells a humane story about a couple, and</span> those shifts in approach are reflected in the game's actions.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/vice_city_06.jpg",
-      "type": "image/jpeg",
-      "length": "633"
-    },
-    "decision": "keep",
-    "reason": "GTA 6 news about game features and design changes.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-19T07:50:10.076Z"
-  },
-  {
-    "guid": "https://www.polygon.com/greatest-games-no-goty-nominations/",
-    "title": "The 10 greatest games to never get a GOTY nomination",
-    "link": "https://www.polygon.com/greatest-games-no-goty-nominations/",
-    "creator": "Lillian Ali",
-    "pubDate": "Thu, 19 Nov 2026 00:00:18 GMT",
-    "categories": [
-      "Polygon Lists",
-      "Mina the Hollower",
-      "Yakuza 0",
-      "Hollow Knight",
-      "Donkey Kong Country: Tropical Freeze",
-      "Silent Hill 2",
-      "Dark Souls 3",
-      "Ghost of Yotei",
-      "NieR:Automata",
-      "Fire Emblem: Three Houses",
-      "Outer Wilds",
-      "The Game Awards"
-    ],
-    "description": "If your favorite game wasn’t nominated, you’re not alone.",
-    "contentEncoded": "<p><span><a href=\"https://www.polygon.com/game-awards-tga/\" target=\"_blank\">The Game Awards announced its 2026 nominations</a></span> yesterday, though not without controversy. <em>Grand Theft Auto 6 </em>— a game that isn't even out yet — leads the pack with eight nominations, including Game of the Year. No indies managed to get a GOTY nomination this year, despite the release of acclaimed games like <em>Mina the Hollower </em>and <em>Big Walk. </em>Several blockbusters — including Polygon favorites like <em>Fire Emblem: Fortune's Weave </em>and <em>Pokémon Pokopia — </em>were also snubbed for the night's biggest award.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/mina-the-hollower-best-area-order-3.jpg",
-      "type": "image/jpeg",
-      "length": "495"
-    },
-    "decision": "keep",
-    "reason": "Game analysis and recommendation piece featuring notable titles.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-19T00:13:36.830Z"
   }
 ]
