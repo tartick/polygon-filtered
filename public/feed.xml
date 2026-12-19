@@ -6,7 +6,19 @@
     <description>Polygon.com minus the shovelware.</description>
     <atom:link href="https://tartick.github.io/polygon-filtered/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-US</language>
-    <lastBuildDate>Sat, 19 Dec 2026 08:29:09 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:00:17 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[Nintendo Finally Cracks Down on Slop as Professor Layton Embraces It]]></title>
+      <link>https://www.polygon.com/switchboard-nintendo-eshop-ai-slop-professor-layton/</link>
+      <guid isPermaLink="true">https://www.polygon.com/switchboard-nintendo-eshop-ai-slop-professor-layton/</guid>
+      <dc:creator><![CDATA[Oli Welsh]]></dc:creator>
+      <pubDate>Sat, 19 Dec 2026 12:00:17 GMT</pubDate>
+      <category><![CDATA[Switchboard]]></category>
+      <category><![CDATA[Professor Layton And The New World Of Steam]]></category>
+      <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/nintendoswitch2_professor_layton_and_the_new_world_of_steam_screenshot-4.png" length="2486" type="image/jpeg"/>
+      <description><![CDATA[Level-5's Professor Layton and the New World of Steam embraces AI as Nintendo issues strict new eShop guidelines]]></description>
+      <content:encoded><![CDATA[<p><em><strong>Switchboard </strong>is Polygon's weekly newsletter for all things Nintendo, sent on Thursdays and published on the site on Saturdays. You can <a href="https://www.polygon.com/page/newsletter/" target="_blank">subscribe here</a>.</em></p>]]></content:encoded>
+    </item>
     <item>
       <title><![CDATA[Polygon Slop, Friday 12/18]]></title>
       <link>https://tartick.github.io/polygon-filtered/</link>
@@ -621,17 +633,6 @@
       <category><![CDATA[Digest]]></category>
       <description><![CDATA[<p>4 articles hidden since the last digest:</p><ul><li><a href="https://www.polygon.com/dropout-very-important-people-season-4-vic-michaeli-interview/">‘Dead in a Ditch’: Vic Michaelis Already Knows How Very Important People Will End</a> — Generic TV interview, not prestige/anticipated project or horror.</li><li><a href="https://www.polygon.com/looper-sci-fi-thriller-bruce-willis-netflix/">Bruce Willis’ 118-Minute Time-Travel Thriller Is One of the Best Sci-Fi Movies on Netflix</a> — streaming clickbait headline</li><li><a href="https://www.polygon.com/charlie-brown-pencil-pal-history-peanuts-snoopy-unleashed/">68 Years Later, Peanuts’ Most Mysterious Character Is Finally Making Her Official Debut — But There&#39;s a Catch</a> — Nostalgia retrospective; &#39;68 years later&#39; format matches toss criteria.</li><li><a href="https://www.polygon.com/calvin-hobbes-hamster-huey/">38 Years Later, Calvin and Hobbes’ Funniest Running Joke About Bedtime Still Holds Up</a> — Nostalgia retrospective; &#39;38 years later&#39; format matches toss criteria.</li></ul>]]></description>
       <content:encoded><![CDATA[<p>4 articles hidden since the last digest:</p><ul><li><a href="https://www.polygon.com/dropout-very-important-people-season-4-vic-michaeli-interview/">‘Dead in a Ditch’: Vic Michaelis Already Knows How Very Important People Will End</a> — Generic TV interview, not prestige/anticipated project or horror.</li><li><a href="https://www.polygon.com/looper-sci-fi-thriller-bruce-willis-netflix/">Bruce Willis’ 118-Minute Time-Travel Thriller Is One of the Best Sci-Fi Movies on Netflix</a> — streaming clickbait headline</li><li><a href="https://www.polygon.com/charlie-brown-pencil-pal-history-peanuts-snoopy-unleashed/">68 Years Later, Peanuts’ Most Mysterious Character Is Finally Making Her Official Debut — But There&#39;s a Catch</a> — Nostalgia retrospective; &#39;68 years later&#39; format matches toss criteria.</li><li><a href="https://www.polygon.com/calvin-hobbes-hamster-huey/">38 Years Later, Calvin and Hobbes’ Funniest Running Joke About Bedtime Still Holds Up</a> — Nostalgia retrospective; &#39;38 years later&#39; format matches toss criteria.</li></ul>]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[Ubisoft Is Officially Shutting Down Its New Rainbow Six Game in 2027]]></title>
-      <link>https://www.polygon.com/ubisoft-shutting-down-rainbox-six-mobile-2027/</link>
-      <guid isPermaLink="true">https://www.polygon.com/ubisoft-shutting-down-rainbox-six-mobile-2027/</guid>
-      <dc:creator><![CDATA[Michael McWhertor]]></dc:creator>
-      <pubDate>Mon, 14 Dec 2026 03:23:16 GMT</pubDate>
-      <category><![CDATA[Gaming]]></category>
-      <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/r6-mobile.jpg" length="432" type="image/jpeg"/>
-      <description><![CDATA[Rainbow Six Mobile is shutting down in 2027, Ubisoft announced just months after the Android and iOS R6 game officially launched.]]></description>
-      <content:encoded><![CDATA[<p>Ubisoft is shutting down its latest Rainbow Six game, which it first launched four years ago, the publisher announced Thursday. A spinoff of the popular tactical shooter <a href="https://www.polygon.com/game/tom-clancys-rainbow-six-siege/37447/" target="_blank"><em>Rainbow Six Siege</em></a> developed for <a href="https://www.polygon.com/mobile/" target="_blank">Android and iOS devices</a>, Ubisoft's <em>Rainbow Six Mobile</em> is being "sunset" in January 2027.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,186 @@
 [
   {
+    "guid": "https://www.polygon.com/5-best-team-ups-in-avengers-doomsday/",
+    "title": "5 Best Team-Ups in 'Avengers: Doomsday,' Ranked",
+    "link": "https://www.polygon.com/5-best-team-ups-in-avengers-doomsday/",
+    "creator": "Brian VanHooker",
+    "pubDate": "Sat, 19 Dec 2026 14:00:17 GMT",
+    "categories": [
+      "Analysis",
+      "Avengers: Doomsday"
+    ],
+    "description": "Avengers: Doomsday features a variety of interesting team-ups of Marvel heroes. These are the five best",
+    "contentEncoded": "<p>One of the big thrills of <a href=\"https://www.polygon.com/marvel/\" target=\"_blank\">Avengers movies</a> — particularly Avengers <a href=\"https://www.polygon.com/movies/\" target=\"_blank\">movies</a> with additional teams beyond just the Avengers — is the interesting team-ups of disparate Marvel characters. In <em>Avengers: Infinity War</em>, Thor (Chris Hemsworth) teaming up with the Guardians of the Galaxy created a really fun dynamic that both advanced the plot and led to truly hilarious moments. In <em>Avengers: Endgame</em>, Bruce Banner (Mark Ruffalo) having a conversation with the Ancient One (Tilda Swinton) about the nature of the Infinity Stones and their importance to the universe was a really fascinating way to drop some much-needed exposition. And for <a href=\"https://www.polygon.com/avengers-doomsday-review/\" target=\"_blank\"><em>Avengers: Doomsday</em></a>, directors Joe and Anthony Russo use the convergence of three different Marvel universes <span>to create some fantastic interactions</span>.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-18-at-2-43-02-pm.jpg",
+      "type": "image/jpeg",
+      "length": "228"
+    },
+    "decision": "toss",
+    "reason": "Big-franchise Marvel churn; ranking content lacks substance.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-19T14:32:48.507Z"
+  },
+  {
+    "guid": "https://www.polygon.com/pulp-fiction-leaving-paramount-plus-december-2026/",
+    "title": "Quentin Tarantino’s Most Iconic Movie Is About to Disappear From Streaming",
+    "link": "https://www.polygon.com/pulp-fiction-leaving-paramount-plus-december-2026/",
+    "creator": "Sam Hill",
+    "pubDate": "Sat, 19 Dec 2026 13:45:16 GMT",
+    "categories": [
+      "News",
+      "Pulp Fiction"
+    ],
+    "description": "Pulp Fiction is leaving Paramount Plus in December, a week after Tarantino’s Cliff Booth movie hits Netflix.",
+    "contentEncoded": "<p>If you've been meaning to revisit the <a href=\"http://polygon.com/movies\" target=\"_blank\">movie</a> that made Quentin Tarantino a household name, the clock is ticking. <em>Pulp Fiction</em> is scheduled to leave Paramount Plus on Dec. 31, giving subscribers a little over a week to watch it before it exits the service.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/msdpufi_ec066.jpg",
+      "type": "image/jpeg",
+      "length": "602"
+    },
+    "decision": "toss",
+    "reason": "Streaming clickbait about content leaving platform.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-19T14:32:48.507Z"
+  },
+  {
+    "guid": "https://www.polygon.com/star-wars-sequel-trilogy-returns-2027-the-legacy-of-skywalker/",
+    "title": "The Star Wars Sequel Trilogy Officially Returns in 2027, but There’s a Catch",
+    "link": "https://www.polygon.com/star-wars-sequel-trilogy-returns-2027-the-legacy-of-skywalker/",
+    "creator": "Aimee Hart",
+    "pubDate": "Sat, 19 Dec 2026 13:00:17 GMT",
+    "categories": [
+      "FYI",
+      "Star Wars",
+      "Tabletop Games"
+    ],
+    "description": "If you miss characters from the Star Wars sequel trilogy, like Rey, Kylo, and others, 'Legacy of Skywalker' is just the treat you’re looking for.",
+    "contentEncoded": "<p>When Disney’s <a href=\"http://polygon.com/star-wars\" target=\"_blank\">Star Wars</a> sequel trilogy kicked off in 2015 with <a href=\"https://www.polygon.com/2015/12/16/10313164/star-wars-the-force-awakens-review/\" target=\"_blank\"><em>The Force Awakens</em></a>, there was renewed hope that the House of Mouse knew exactly what it was doing with the franchise's next era. The result, however, quickly proved otherwise, as the next two movies, <a href=\"https://www.polygon.com/2017/12/12/16749732/star-wars-review-the-last-jedi-rian-johnson-luke-rey/\" target=\"_blank\"><em>The Last Jedi</em></a> and <a href=\"https://www.polygon.com/star-wars/2020/3/17/21182725/star-wars-the-rise-of-skywalker-best-parts-scenes/\" target=\"_blank\"><em>The Rise of Skywalker</em></a>, underwent feverish changes in direction and directors.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/16026025/ep8_ff_006225_8c6a1dd3.jpeg",
+      "type": "image/jpeg",
+      "length": "155988"
+    },
+    "decision": "toss",
+    "reason": "Star Wars big-franchise gossip; tabletop spinoff lacks game substance.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-19T14:32:48.507Z"
+  },
+  {
+    "guid": "https://www.polygon.com/pluribus-season-2-update-vince-gilligan-apple-tv/",
+    "title": "'Pluribus' Season 2 Will 'Reward Everybody's Patience,' Creator Says",
+    "link": "https://www.polygon.com/pluribus-season-2-update-vince-gilligan-apple-tv/",
+    "creator": "Brian VanHooker",
+    "pubDate": "Sat, 19 Dec 2026 12:30:16 GMT",
+    "categories": [
+      "News",
+      "Pluribus"
+    ],
+    "description": "Vince Gilligan offers an update on his sci-fi Apple TV series Pluribus.",
+    "contentEncoded": "<p>Recently, <a href=\"https://www.polygon.com/vince-gilligan-x-files-spinoff-the-lone-gunmen-interview/\" target=\"_blank\">Vince Gilligan</a> joined Polygon for a conversation about <a href=\"https://www.polygon.com/x-files-paper-hearts-interview-vince-gilligan-30th-anniversary/\" target=\"_blank\">“Paper Hearts,”</a> a 1996 episode of <a href=\"https://www.polygon.com/x-files-paper-hearts-interview-vince-gilligan-30th-anniversary/\" target=\"_blank\"><em>The X-Files</em></a> he wrote well before he became a household name as the creator of <em>Breaking Bad</em> and <em>Better Call Saul</em>. While talking with him, we couldn’t help but ask for an update on <a href=\"https://www.polygon.com/how-will-pluribus-end-vince-gilligan-interview/\" target=\"_blank\"><em>Pluribus</em></a>, his Apple TV show which is currently filming season 2.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/pluribus.jpg",
+      "type": "image/jpeg",
+      "length": "2666"
+    },
+    "decision": "toss",
+    "reason": "Generic TV series renewal update; not substantial enough.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-19T14:32:48.507Z"
+  },
+  {
+    "guid": "https://www.polygon.com/switchboard-nintendo-eshop-ai-slop-professor-layton/",
+    "title": "Nintendo Finally Cracks Down on Slop as Professor Layton Embraces It",
+    "link": "https://www.polygon.com/switchboard-nintendo-eshop-ai-slop-professor-layton/",
+    "creator": "Oli Welsh",
+    "pubDate": "Sat, 19 Dec 2026 12:00:17 GMT",
+    "categories": [
+      "Switchboard",
+      "Professor Layton And The New World Of Steam"
+    ],
+    "description": "Level-5's Professor Layton and the New World of Steam embraces AI as Nintendo issues strict new eShop guidelines",
+    "contentEncoded": "<p><em><strong>Switchboard </strong>is Polygon's weekly newsletter for all things Nintendo, sent on Thursdays and published on the site on Saturdays. You can <a href=\"https://www.polygon.com/page/newsletter/\" target=\"_blank\">subscribe here</a>.</em></p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/nintendoswitch2_professor_layton_and_the_new_world_of_steam_screenshot-4.png",
+      "type": "image/jpeg",
+      "length": "2486"
+    },
+    "decision": "keep",
+    "reason": "Nintendo eShop news and game development industry impact.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-19T14:32:48.507Z"
+  },
+  {
+    "guid": "https://www.polygon.com/charlie-brown-final-peanuts-line-explained/",
+    "title": "26 Years Later, Charlie Brown's Final Quote Is Still a Comic Strip Classic",
+    "link": "https://www.polygon.com/charlie-brown-final-peanuts-line-explained/",
+    "creator": "Thomas Hindmarch",
+    "pubDate": "Sat, 19 Dec 2026 11:07:16 GMT",
+    "categories": [
+      "Analysis",
+      "comic strip"
+    ],
+    "description": "Charlie Brown, the longest-suffering kid in comics history, went out as he lived",
+    "contentEncoded": "<p>Charles Schulz's retirement took the world by surprise. After a period of failing health, Schulz <a href=\"https://www.npr.org/1999/12/14/1067862/charles-schulz-retires\" target=\"_blank\">announced</a> on Dec. 14, 1999, that he would end <em>Peanuts</em>. He could no longer see clearly and had been diagnosed with colon cancer. He needed to focus on his health. As a result, <em>Peanuts</em> came to a relatively sudden end nine weeks, after newspapers had worked through Schulz's existing backlog.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/charlie-brown-emotional-gut-punch-in-peanuts-comic.avif",
+      "type": "image/jpeg",
+      "length": "59"
+    },
+    "decision": "toss",
+    "reason": "Nostalgia retrospective about decades-old comic strip.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-19T14:32:48.507Z"
+  },
+  {
+    "guid": "https://www.polygon.com/avengers-doomsday-stark-solutions-ending-explained-marvel-comics-history/",
+    "title": "'Avengers: Doomsday’s Stark Solutions Easter Egg Goes Back to ’90s Marvel Comics",
+    "link": "https://www.polygon.com/avengers-doomsday-stark-solutions-ending-explained-marvel-comics-history/",
+    "creator": "Thomas Hindmarch",
+    "pubDate": "Sat, 19 Dec 2026 10:00:17 GMT",
+    "categories": [
+      "Explainer",
+      "Avengers",
+      "Iron Man",
+      "Marvel"
+    ],
+    "description": "What is Stark Solutions? Here’s what the name on the pod in Avengers: Doomsday’s final scene meant for Tony Stark in Marvel Comics.",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/avengers-doomsday/\" target=\"_blank\"><em>Avengers: Doomsday</em></a> is finally out in theaters. The age of frenzied speculation has ended. Now we get to pick apart every stray detail for clues about what happened, what's next, and what it could mean for the future of the Marvel Cinematic Universe. <em>Doomsday</em> in particular ends as <em>Infinity War</em> did, at a halfway point that leads into next year's <a href=\"https://www.polygon.com/avengers-doomsday-ending-explained-secret-wars/\" target=\"_blank\"><em>Avengers: Secret Wars</em></a>. That will be the end of what's been called the MCU's \"<a href=\"https://www.polygon.com/23281477/mcu-multiverse-saga-phase-5-and-6/\" target=\"_blank\">Multiverse Saga</a>,\" and at least a partial reboot has effectively been teased for 2028. The ending of <em>Doomsday</em> includes a particular scene that's gotten people talking, with a new multiversal variant of a popular character. That, in turn, draws upon a long-running facet of Marvel Comics continuity.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/jg2_0709_43wz6qwi.jpeg",
+      "type": "image/jpeg",
+      "length": "795"
+    },
+    "decision": "toss",
+    "reason": "Big-franchise Marvel explainer; ending explainer is filler.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-19T14:32:48.507Z"
+  },
+  {
+    "guid": "https://www.polygon.com/deep-impact-free-streaming-tubi/",
+    "title": "Deep Impact is better than Armageddon, and it's streaming for free on Tubi",
+    "link": "https://www.polygon.com/deep-impact-free-streaming-tubi/",
+    "creator": "Brian VanHooker",
+    "pubDate": "Sat, 19 Dec 2026 09:04:17 GMT",
+    "categories": [
+      "What to Watch",
+      "Deep Impact",
+      "Armageddon",
+      "Sci-Fi"
+    ],
+    "description": "The 1998 disaster movie Deep Impact is a better movie than Armageddon, check it our for free on Tubi",
+    "contentEncoded": "<p>The release of both <em><a href=\"https://www.polygon.com/avengers-doomsday/\" target=\"_blank\">Avengers: Doomsday</a></em>and <em><a href=\"https://www.polygon.com/dune-part-3/\" target=\"_blank\">Dune: Part Three</a></em>on Dec. 18 promises to make this the <a href=\"https://www.polygon.com/avengers-doomsday-dune-3-box-office-record/\" target=\"_blank\">biggest weekend in box office history</a>. The potential for a double feature has been dubbed \"Dunesday,\" a riff on the surprise success of the combination of <em>Barbie </em>and <em>Oppenheimer </em>as \"Barbenheimer\" in 2023. But the dueling sci-fi blockbusters have more in common with the summer of 1998, when two movies with nearly identical plots battled it out for apocalyptic dominance.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/msddeim_ec005.jpg",
+      "type": "image/jpeg",
+      "length": "3106"
+    },
+    "decision": "toss",
+    "reason": "Rule: streaming clickbait headline",
+    "decidedBy": "rule",
+    "firstSeen": "2026-12-19T14:32:48.507Z"
+  },
+  {
     "guid": "https://www.polygon.com/avengers-doomsday-movie-streaming-release-date-vod-disney-plus/",
     "title": "When Will 'Avengers: Doomsday' Come to Disney Plus Streaming, Blu-ray, and DVD?",
     "link": "https://www.polygon.com/avengers-doomsday-movie-streaming-release-date-vod-disney-plus/",
