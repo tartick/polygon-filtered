@@ -1,5 +1,79 @@
 [
   {
+    "guid": "https://www.polygon.com/fantasy-miniseries-that-hook-you-in-the-first-episode/",
+    "title": "8 Near-Perfect Fantasy Miniseries That Hook You in the First Episode",
+    "link": "https://www.polygon.com/fantasy-miniseries-that-hook-you-in-the-first-episode/",
+    "creator": "Ryan Epps",
+    "pubDate": "Sun, 20 Dec 2026 03:15:16 GMT",
+    "categories": [
+      "Polygon Lists",
+      "Hogfather",
+      "The 10th Kingdom",
+      "Watchmen",
+      "Neverwhere",
+      "Gormenghast",
+      "Jonathan Strange & Mr. Norrell",
+      "Over the Garden Wall",
+      "Fantasy",
+      "TV"
+    ],
+    "description": "From gothic castles to hidden London underworlds, these essential fantasy miniseries cast an instant spell on viewers from episode one.",
+    "contentEncoded": "<p>Fantasy <a href=\"https://www.polygon.com/tv/\" target=\"_blank\">television</a> has given us some of the most imaginative stories ever told, transporting viewers to magical kingdoms, mysterious alternate realities, and worlds filled with creatures that shouldn't exist. Shows like <a href=\"https://www.polygon.com/game-of-thrones/\" target=\"_blank\"><em>Game of Thrones</em></a> and <a href=\"https://www.polygon.com/lotr-rings-of-power/\" target=\"_blank\"><em>The Lord of the Rings: Rings of Power</em></a> dominate the conversation, pushing some of the genre's best storytelling to the forefront, but there’s <span>something to be said for</span> the smaller productions and shorter stories.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jonathan-strange-mr-norrell-2015.jpg",
+      "type": "image/jpeg",
+      "length": "239"
+    },
+    "decision": "keep",
+    "reason": "Fantasy TV with substance; includes prestige adaptations like Jonathan Strange.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-20T06:05:17.107Z"
+  },
+  {
+    "guid": "https://www.polygon.com/best-biographies-page-turners/",
+    "title": "10 Greatest Biographies That Read Like Page-Turning Novels",
+    "link": "https://www.polygon.com/best-biographies-page-turners/",
+    "creator": "S.W. Sondheimer",
+    "pubDate": "Sun, 20 Dec 2026 03:01:17 GMT",
+    "categories": [
+      "Polygon Lists",
+      "Books"
+    ],
+    "description": "Iconic historical figures like Marilyn Monroe, Frida Kahlo, and Vincent van Gogh had life stories so interesting they read like fiction.",
+    "contentEncoded": "<p>What makes someone worthy of a <a href=\"https://www.polygon.com/search/books\" target=\"_blank\">biography</a>? Is a remarkable achievement enough? What about a fascinating life during which nothing of particular note was achieved? Though the later can certainly be entertaining, the best biographies are a balance of both excitement and accomplishment, likely anecdote and verifiable legacy. Well-researched fact that reads like both the most well-plotted and exciting fiction.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22320568/So3SBiRPxuzCD6w50YFeO3hYmLqbs5.png",
+      "type": "image/jpeg",
+      "length": "2760788"
+    },
+    "decision": "toss",
+    "reason": "Book promotion and graphic-novel excerpts fall outside gaming/horror interests.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-20T06:05:17.107Z"
+  },
+  {
+    "guid": "https://www.polygon.com/pokemon-unite-shutting-down-2027/",
+    "title": "Pokémon Free-To-Play Game Officially Shutting Down in 2027",
+    "link": "https://www.polygon.com/pokemon-unite-shutting-down-2027/",
+    "creator": "Ashely Claudino",
+    "pubDate": "Sun, 20 Dec 2026 02:15:16 GMT",
+    "categories": [
+      "News",
+      "Pokemon Unite"
+    ],
+    "description": "Pokémon Unite, a free MOBA, will shut down on Android, iOS, and Nintendo Switch in March 2027, The Pokémon Company has confirmed.",
+    "contentEncoded": "<p><a href=\"http://polygon.com/pokemon\" target=\"_blank\">Pokémon</a> games come in all shapes and forms. There are the mainline Pokémon games, where players must collect 'em all and engage in battle with other trainers. But these pocket monsters have appeared in other video game genres as part of several series spin-offs. For example, <a href=\"https://www.polygon.com/game/pokemon-unite/40681/\" target=\"_blank\"><em>Pokémon Unite</em></a> is a <a href=\"https://www.polygon.com/spellcasters-chronicles-preview-quantic-dream-moba/\" target=\"_blank\">MOBA similar to <em>League of Legends</em></a> but with Pokémon. The concept is fun, and the fact that it's free-to-play caught the attention of many. Unfortunately, its servers will soon shut down permanently.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pokemon_unite_-_team_up-_take_down-_-_screenshot_1.jpg",
+      "type": "image/jpeg",
+      "length": "1116"
+    },
+    "decision": "keep",
+    "reason": "Pokémon video game news; game-related announcements are keepers.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-20T06:05:17.107Z"
+  },
+  {
     "guid": "https://www.polygon.com/phantom-blade-zero-physical-release-ps5-2027/",
     "title": "Phantom Blade Zero Officially Getting Physical Release on PS5 in 2027",
     "link": "https://www.polygon.com/phantom-blade-zero-physical-release-ps5-2027/",
@@ -13116,74 +13190,5 @@
     "reason": "Game analysis comparing GTA 6 design to Zelda: Breath of the Wild.",
     "decidedBy": "claude",
     "firstSeen": "2026-11-20T16:02:01.089Z"
-  },
-  {
-    "guid": "https://www.polygon.com/best-scifi-book-closing-line-roadside-picnic/",
-    "title": "53 Years Later, The Greatest Closing Line In Sci-Fi History Is Still The Best Book Quote Of The 1970s",
-    "link": "https://www.polygon.com/best-scifi-book-closing-line-roadside-picnic/",
-    "creator": "Ryan Epps",
-    "pubDate": "Fri, 20 Nov 2026 06:04:17 GMT",
-    "categories": [
-      "Opinion",
-      "Books",
-      "Sci-Fi"
-    ],
-    "description": "Roadside Picnic ends with one of science fiction’s most beautiful lines, a simple wish for happiness that still resonates more than 50 years later.",
-    "contentEncoded": "<p>The canon of science-fiction literature is home to countless unforgettable endings, from <em>1984</em>’s short but devastating retrospective (\"He loved Big Brother\") to <a href=\"https://www.polygon.com/24093811/the-three-body-problem-explained-netflix/\" target=\"_blank\"><em>The Three-Body Problem</em></a>’s defiant reminder that humanity cannot be so easily wiped out. The best sci-fi endings don't offer comfortable closure. Instead, they reframe everything that came before. In their closing lines, great sci-fi novelists leave readers suspended in the aftermath, forced to stew in the terrifying logic of cold technology, the fragility of human nature, and the vast expanse of space.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/resident-evil-1.jpg",
-      "type": "image/jpeg",
-      "length": "1364"
-    },
-    "decision": "toss",
-    "reason": "Nostalgia retrospective about old book; not game/horror/prestige film.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-20T06:59:26.957Z"
-  },
-  {
-    "guid": "https://www.polygon.com/10-funniest-far-side-comics-starring-cavemen-and-early-inventions/",
-    "title": "10 Funniest 'Far Side' Comics About Cavemen and Their Early Innovations",
-    "link": "https://www.polygon.com/10-funniest-far-side-comics-starring-cavemen-and-early-inventions/",
-    "creator": "Brian VanHooker",
-    "pubDate": "Fri, 20 Nov 2026 05:00:18 GMT",
-    "categories": [
-      "Analysis"
-    ],
-    "description": "Gary Larson’s Far Side comics often starred Cavemen and their early inventions. Here are the 10 best",
-    "contentEncoded": "<p>Gary Larson’s comic strip <a href=\"https://www.polygon.com/8-far-side-comics-about-cowboys/\" target=\"_blank\"><em>The Far Side</em></a> broke the mold of traditional <a href=\"https://www.polygon.com/comics/\" target=\"_blank\">newspaper comics</a> by not having a recurring cast of characters. <em>Peanuts</em> had Charlie Brown, Snoopy, Linus and the rest of the gang. <em>Garfield</em> had Garfield, Odie, Jon, and some others. <em>Calvin and Hobbes</em> had Calvin, Hobbes, and Calvin’s parents. But <em>The Far Side</em> introduced new characters and scenarios every single day.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/screen-shot-2026-11-18-at-4-47-19-pm.jpg",
-      "type": "image/jpeg",
-      "length": "64"
-    },
-    "decision": "toss",
-    "reason": "Generic graphic-novel/comic retrospective; outside core interests.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-20T06:59:26.957Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-physical-disc-spoof-game/",
-    "title": "Controversial GTA 6 Easter Egg Will Annoy Millions of Gamers",
-    "link": "https://www.polygon.com/gta-6-physical-disc-spoof-game/",
-    "creator": "Austin Manchester",
-    "pubDate": "Fri, 20 Nov 2026 01:00:17 GMT",
-    "categories": [
-      "Analysis",
-      "Grand Theft Auto 6",
-      "Grand Theft Auto",
-      "xbox",
-      "PlayStation"
-    ],
-    "description": "GTA 6 has an early moment when Jason and his friend play a physical video game. Ironically enough, that's impossible to do with GTA 6 itself.",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> is now out everywhere, and players are discovering just how much this game is filled to the brim with an overwhelming amount of things to do. In the game’s opening hours, you’ll land a place on the water, steal a car from a police impound, get into a car chase, and more. There are a million little things to do, like playing video games inside <em>GTA 6</em> itself.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-gt-6-cal-and-jaosn-playing-games-2.jpeg",
-      "type": "image/jpeg",
-      "length": "520"
-    },
-    "decision": "keep",
-    "reason": "GTA 6 game news and analysis about interesting design element.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-20T06:59:26.957Z"
   }
 ]
