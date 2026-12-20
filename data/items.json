@@ -1,5 +1,50 @@
 [
   {
+    "guid": "https://www.polygon.com/phantom-blade-zero-physical-release-ps5-2027/",
+    "title": "Phantom Blade Zero Officially Getting Physical Release on PS5 in 2027",
+    "link": "https://www.polygon.com/phantom-blade-zero-physical-release-ps5-2027/",
+    "creator": "Ashely Claudino",
+    "pubDate": "Sat, 19 Dec 2026 23:10:16 GMT",
+    "categories": [
+      "News",
+      "Phantom Blade Zero"
+    ],
+    "description": "S-Game's Phantom Blade 0 will get a 2027 physical release, including a disc-based version for PlayStation 5.",
+    "contentEncoded": "<p>With an increasing number of video game publishers moving away from physical releases, fans were worried that this would be the case with <a href=\"https://www.polygon.com/phantom-blade-zero/\" target=\"_blank\"><em>Phantom Blade Zero</em></a>. Well, there's good news and bad news. The good news is that <em>Phantom Blade Zero</em> will, in fact, get a physical release. However, it will only be available a few months after launch.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/phantom-blade-0.jpg",
+      "type": "image/jpeg",
+      "length": "556"
+    },
+    "decision": "keep",
+    "reason": "Video game news: physical release announcement with specific date.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-20T00:45:27.020Z"
+  },
+  {
+    "guid": "https://www.polygon.com/avengers-doomsday-best-worst-fights/",
+    "title": "'Avengers: Doomsday's 3 Best Fights Are Masterpieces, but the 3 Worst Are a Letdown",
+    "link": "https://www.polygon.com/avengers-doomsday-best-worst-fights/",
+    "creator": "Maria Loreto",
+    "pubDate": "Sat, 19 Dec 2026 23:00:17 GMT",
+    "categories": [
+      "Analysis",
+      "Movies",
+      "Avengers: Doomsday"
+    ],
+    "description": "Avengers: Doomsday’s best fights run on decades of character history. Its worst, including the climax, feels like spectacle with nothing at stake.",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/avengers-doomsday/\" target=\"_blank\"><em>Avengers: Doomsday</em></a> begins at full speed, throwing us onto a crumbling planet. Within minutes, the cameos start pouring in, as an iconic mix of characters we’ve known for decades suddenly start fighting. This is what epic crossovers are all about.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mystique-edited.jpg",
+      "type": "image/jpeg",
+      "length": "179"
+    },
+    "decision": "toss",
+    "reason": "Big-franchise churn: Marvel/Avengers analysis piece about fights.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-20T00:45:27.020Z"
+  },
+  {
     "guid": "https://www.polygon.com/cd-projekt-red-cyberpunk-2077-sequel-chappell-roan/",
     "title": "Dear CD Projekt Red: Put Chappell Roan in the Cyberpunk 2077 Sequel",
     "link": "https://www.polygon.com/cd-projekt-red-cyberpunk-2077-sequel-chappell-roan/",
@@ -13140,28 +13185,5 @@
     "reason": "GTA 6 game news and analysis about interesting design element.",
     "decidedBy": "claude",
     "firstSeen": "2026-11-20T06:59:26.957Z"
-  },
-  {
-    "guid": "https://www.polygon.com/steam-machine-possible-price-hike/",
-    "title": "Valve Warns of a Possible Steam Machine Price Hike",
-    "link": "https://www.polygon.com/steam-machine-possible-price-hike/",
-    "creator": "Austin Manchester",
-    "pubDate": "Thu, 19 Nov 2026 23:07:46 GMT",
-    "categories": [
-      "News",
-      "PC",
-      "Steam"
-    ],
-    "description": "As computer components get more expensive, Valve warns its Steam Machine might get more expensive as it struggles to meet demand for the 2TB model.",
-    "contentEncoded": "<p>Video game hardware manufacturers have been impacted by the <a href=\"https://finance.yahoo.com/technology/ai/articles/ai-memory-shortage-puts-pressure-222745926.html\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">computer component crisis</a>, with <a href=\"https://www.polygon.com/nintendo-switch-2-price-increase-november-2026/\" target=\"_blank\">Nintendo</a>, <a href=\"https://www.polygon.com/ps5-price-increase-sony-playstation-portal/\" target=\"_blank\">PlayStation</a>, and <a href=\"https://www.polygon.com/xbox-price-hike-june-2026-what-is-new-cost-microsoft/\" target=\"_blank\">Xbox</a> all raising the prices of their consoles this year. <a href=\"https://www.polygon.com/pc/\" target=\"_blank\">PC</a> gaming giant Valve has <a href=\"https://www.polygon.com/steam-deck-new-price-hike-oled-1tb-storage-valve/\" target=\"_blank\">increased the cost of its Steam Deck</a>, and its PC-but-looks-like-a-console Steam Machine ended up being <a href=\"https://www.ign.com/articles/the-steam-machine-was-originally-meant-to-cost-about-750\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">more expensive than Valve originally intended</a>. Now, Valve has warned that its Steam Machine might get a price hike while opening up purchases for the cheapest model.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/steam-machine-pre-order.jpg",
-      "type": "image/jpeg",
-      "length": "329"
-    },
-    "decision": "keep",
-    "reason": "Valve hardware news and pricing updates interest gaming readers.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-19T23:45:15.062Z"
   }
 ]

@@ -6,7 +6,20 @@
     <description>Articles the Polygon filter tossed, with reasons.</description>
     <atom:link href="https://tartick.github.io/polygon-filtered/rejected.xml" rel="self" type="application/rss+xml"/>
     <language>en-US</language>
-    <lastBuildDate>Sat, 19 Dec 2026 16:23:24 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 23:00:17 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA['Avengers: Doomsday's 3 Best Fights Are Masterpieces, but the 3 Worst Are a Letdown]]></title>
+      <link>https://www.polygon.com/avengers-doomsday-best-worst-fights/</link>
+      <guid isPermaLink="true">https://www.polygon.com/avengers-doomsday-best-worst-fights/</guid>
+      <dc:creator><![CDATA[Maria Loreto]]></dc:creator>
+      <pubDate>Sat, 19 Dec 2026 23:00:17 GMT</pubDate>
+      <category><![CDATA[Analysis]]></category>
+      <category><![CDATA[Movies]]></category>
+      <category><![CDATA[Avengers: Doomsday]]></category>
+      <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mystique-edited.jpg" length="179" type="image/jpeg"/>
+      <description><![CDATA[[Filtered: Big-franchise churn: Marvel/Avengers analysis piece about fights.] Avengers: Doomsday’s best fights run on decades of character history. Its worst, including the climax, feels like spectacle with nothing at stake.]]></description>
+      <content:encoded><![CDATA[<p><a href="https://www.polygon.com/avengers-doomsday/" target="_blank"><em>Avengers: Doomsday</em></a> begins at full speed, throwing us onto a crumbling planet. Within minutes, the cameos start pouring in, as an iconic mix of characters we’ve known for decades suddenly start fighting. This is what epic crossovers are all about.</p>]]></content:encoded>
+    </item>
     <item>
       <title><![CDATA[My Hero Academia's Next Movie Is Doing Something Very Unexpected]]></title>
       <link>https://www.polygon.com/my-hero-academia-new-movie-original-story/</link>
@@ -631,18 +644,6 @@
       <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/poe2_guide_goldenemblem_lead2.jpg" length="399" type="image/jpeg"/>
       <description><![CDATA[[Filtered: Rule: category &quot;Guides&quot;] Here's how to use the Golden Emblem in Path of Exile 2, a green key item you find in Act 3, and where to find the boss who drops it.]]></description>
       <content:encoded><![CDATA[<p>The <strong>Golden Emblem</strong> is one of the Vaal treasures you may come across in <a href="https://www.polygon.com/game/path-of-exile-2/445409/" target="_blank"><em>Path of Exile 2</em></a>. As you progress through Act 3, you will eventually enter Jiquani's Machinarium and then find Jiquani's Sanctum. In this long-forgotten dungeon, you will need to reenergize the old structures by powering them with large red crystals. By doing so, you have the chance to claim all the treasures left inside the Sanctum, like the emblem.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[How to unlock Aurora, Smyrnos, and Jurah in Fire Emblem Fortune's Weave]]></title>
-      <link>https://www.polygon.com/fire-emblem-fortunes-weave-aurora-smyrnos-jurah-unlock/</link>
-      <guid isPermaLink="true">https://www.polygon.com/fire-emblem-fortunes-weave-aurora-smyrnos-jurah-unlock/</guid>
-      <dc:creator><![CDATA[Paulo Kawanishi]]></dc:creator>
-      <pubDate>Wed, 16 Dec 2026 18:47:03 GMT</pubDate>
-      <category><![CDATA[Guides]]></category>
-      <category><![CDATA[Fire Emblem: Fortune's Weave]]></category>
-      <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fefortunesweave_guide_dlcgods_lead.jpg" length="353" type="image/jpeg"/>
-      <description><![CDATA[[Filtered: Rule: category &quot;Guides&quot;] Learn how to unlock Aurora, Smyrnos, and Jurah in Fire Emblem: Fortune's Weave, the three gods that were added in the paid DLC.]]></description>
-      <content:encoded><![CDATA[<p><strong>Aurora, Smyrnos, and Jurah</strong> are three of the gods you meet in <a href="https://www.polygon.com/fire-emblem-fortunes-weave/" target="_blank"><em>Fire Emblem: Fortune's Weave</em></a>. In the base game, you can receive their help in the form of buffs that you unlock as you rank up the relationship level with each deity, but you can't recruit them. However, owners of the <strong><em>Fire Emblem: Fortune's Weave</em></strong><strong> expansion pass</strong> have the option to add these three specific gods to their ranks.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
