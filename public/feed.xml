@@ -6,7 +6,21 @@
     <description>Polygon.com minus the shovelware.</description>
     <atom:link href="https://tartick.github.io/polygon-filtered/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-US</language>
-    <lastBuildDate>Sun, 20 Dec 2026 17:00:17 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:00:17 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[Xbox Game Pass Officially Gets the Most Terrifying Dating Sim Ever Made]]></title>
+      <link>https://www.polygon.com/xbox-game-pass-doki-doki-literature-club/</link>
+      <guid isPermaLink="true">https://www.polygon.com/xbox-game-pass-doki-doki-literature-club/</guid>
+      <dc:creator><![CDATA[Jen Glennon]]></dc:creator>
+      <pubDate>Sun, 20 Dec 2026 19:00:17 GMT</pubDate>
+      <category><![CDATA[What to Play]]></category>
+      <category><![CDATA[Doki Doki Literature Club!]]></category>
+      <category><![CDATA[Doki Doki Literature Club Plus!]]></category>
+      <category><![CDATA[xbox]]></category>
+      <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/assets_2024_08_1724246842_xbox-series-x_1tb-digital-edition_16x9_02_notext-2.jpg" length="3223" type="image/jpeg"/>
+      <description><![CDATA[If you're a fan of video games about video games and have a strong tolerance for horror, this cult classic is well worth checking out.]]></description>
+      <content:encoded><![CDATA[<p>More often than not, video games with a <a href="https://www.polygon.com/video-game-romances-need-to-grow-up/" target="_blank">dating mechanic</a> are an all-you-can-eat buffet. Picture it: you're the aloof transfer student <span>who's somehow managed</span> to mesmerize everyone from the class president to the captain of the basketball team in a matter of days. Or the hero who's out to save the world from mortal peril with the power of stunning good looks and friendship.</p>]]></content:encoded>
+    </item>
     <item>
       <title><![CDATA[We Used to Be a Proper Country With Glorious Arcades — Here’s Proof]]></title>
       <link>https://www.polygon.com/atlas-arcadia-database-interview-1980s-arcades/</link>
@@ -630,20 +644,6 @@
       <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jon-snow-1.jpg" length="304" type="image/jpeg"/>
       <description><![CDATA[Kit Harington says a Jon Snow spinoff remains possible and he believes the character has more story to tell.]]></description>
       <content:encoded><![CDATA[<p>It's been more than seven years since <a href="https://www.polygon.com/game-of-thrones/" target="_blank"><em>Game of Thrones</em></a> ended, and Kit Harington still can't quite believe the series lasted as long as it did. The <a href="https://www.polygon.com/game-of-thrones-a-song-of-ice-and-fire-2027-tabletop-game/" target="_blank">HBO series — based on George R.R. Martin's bestselling novels</a> — ran from 2011 to 2019. It was reported in 2022 that Harington would <a href="https://www.polygon.com/game-of-thrones/23180732/game-of-thrones-jon-snow-sequel-series-confirmed-george-r-r-martin/" target="_blank">reprise his role as Jon Snow in a potential <em>Game of Thrones </em>spinoff</a>, though the project never came to fruition.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[Fire Emblem: Fortune’s Weave’s Second DLC Is Leaving Fans Disappointed]]></title>
-      <link>https://www.polygon.com/fire-emblem-fortunes-weave-wave-2-dlc-disappointment/</link>
-      <guid isPermaLink="true">https://www.polygon.com/fire-emblem-fortunes-weave-wave-2-dlc-disappointment/</guid>
-      <dc:creator><![CDATA[Aimee Hart]]></dc:creator>
-      <pubDate>Wed, 16 Dec 2026 17:50:57 GMT</pubDate>
-      <category><![CDATA[News]]></category>
-      <category><![CDATA[Fire Emblem]]></category>
-      <category><![CDATA[Fire Emblem: Fortune's Weave]]></category>
-      <category><![CDATA[Nintendo]]></category>
-      <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/fire-emblem-fortunes-weave-dietrich.png" length="6739" type="image/jpeg"/>
-      <description><![CDATA['Fire Emblem: Fortune's Weave' fans are left wanting with the latest update to Nintendo's strategy RPG.]]></description>
-      <content:encoded><![CDATA[<p>Fans <span>reacted enthusiastically</span> to the news that Intelligent Systems and Nintendo’s latest strategy RPG <a href="http://www.polygon.com/fire-emblem-fortunes-weave/" target="_blank"><em>Fire Emblem: Fortune’s Weave</em></a> would receive an <a href="http://www.polygon.com/fire-emblem-fortunes-weave-dlc-new-routes/" target="_blank">expansion pass</a> shortly after its September release. <span>Despite the game’s already vast scope</span>, plenty of players still had a reason to head back to Dagda.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>

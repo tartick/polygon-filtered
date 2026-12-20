@@ -1,5 +1,29 @@
 [
   {
+    "guid": "https://www.polygon.com/xbox-game-pass-doki-doki-literature-club/",
+    "title": "Xbox Game Pass Officially Gets the Most Terrifying Dating Sim Ever Made",
+    "link": "https://www.polygon.com/xbox-game-pass-doki-doki-literature-club/",
+    "creator": "Jen Glennon",
+    "pubDate": "Sun, 20 Dec 2026 19:00:17 GMT",
+    "categories": [
+      "What to Play",
+      "Doki Doki Literature Club!",
+      "Doki Doki Literature Club Plus!",
+      "xbox"
+    ],
+    "description": "If you're a fan of video games about video games and have a strong tolerance for horror, this cult classic is well worth checking out.",
+    "contentEncoded": "<p>More often than not, video games with a <a href=\"https://www.polygon.com/video-game-romances-need-to-grow-up/\" target=\"_blank\">dating mechanic</a> are an all-you-can-eat buffet. Picture it: you're the aloof transfer student <span>who's somehow managed</span> to mesmerize everyone from the class president to the captain of the basketball team in a matter of days. Or the hero who's out to save the world from mortal peril with the power of stunning good looks and friendship.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/assets_2024_08_1724246842_xbox-series-x_1tb-digital-edition_16x9_02_notext-2.jpg",
+      "type": "image/jpeg",
+      "length": "3223"
+    },
+    "decision": "keep",
+    "reason": "Horror game news plus Game Pass availability update.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-20T20:41:15.212Z"
+  },
+  {
     "guid": "https://www.polygon.com/avengers-doomsday-opening-weekend-box-office/",
     "title": "Avengers: Doomsday Officially Has The Highest-Grossing Domestic Box Office Opening Weekend Of All Time",
     "link": "https://www.polygon.com/avengers-doomsday-opening-weekend-box-office/",
@@ -13268,75 +13292,6 @@
     },
     "decision": "toss",
     "reason": "Generic streaming TV roundup without substantive content.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-20T22:36:51.282Z"
-  },
-  {
-    "guid": "https://www.polygon.com/macaulay-culkin-home-alone-sequel-rumor-disney/",
-    "title": "Macaulay Culkin's Official Return to Home Alone Is Finally Happening",
-    "link": "https://www.polygon.com/macaulay-culkin-home-alone-sequel-rumor-disney/",
-    "creator": "Sam Hill",
-    "pubDate": "Fri, 20 Nov 2026 20:36:40 GMT",
-    "categories": [
-      "Movies",
-      "Disney",
-      "Home Alone",
-      "Home Alone 2: Lost in New York",
-      "Home Sweet Home Alone"
-    ],
-    "description": "A new Home Alone movie starring Macaulay Culkin is reportedly in development at Disney with Seth Rogen and Evan Goldberg producing.",
-    "contentEncoded": "<p>Kevin McCallister could be setting another round of traps, as actor Macaulay Culkin is reportedly preparing to return to the Home Alone franchise more than three decades after the original movies — and not just for <a href=\"https://www.polygon.com/home-alone-macaulay-culkin-mcdonalds-ad/\" target=\"_blank\">a McDonald's commercial</a> this time.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/home-alone-again.jpg",
-      "type": "image/jpeg",
-      "length": "362"
-    },
-    "decision": "toss",
-    "reason": "Generic film sequel casting/production news; not prestige project.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-20T22:36:51.282Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-crash-ps5-error-code-ce-108255-1/",
-    "title": "GTA 6 Players Are Encountering a Mysterious Game Breaking Crash",
-    "link": "https://www.polygon.com/gta-6-crash-ps5-error-code-ce-108255-1/",
-    "creator": "Elijah Gonzalez",
-    "pubDate": "Fri, 20 Nov 2026 20:09:34 GMT",
-    "categories": [
-      "Grand Theft Auto",
-      "Grand Theft Auto 6"
-    ],
-    "description": "Some Grand Theft Auto 6 players are stuck due to a PlayStation 5 crash with error code CE-108255-1.",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> is somehow off to an even hotter start than many expected. The game sold <a href=\"https://www.polygon.com/gta-6-sales-2-billion-dollars-ps5-xbox-series-x/\" target=\"_blank\">32.5 million copies pre-release</a>, bringing in a whopping $3.79 billion on day one. That makes it the biggest entertainment launch in history, according to publisher Take-Two. Unfortunately, though, not everyone has been able to enjoy the fun. Numerous players have reported <span style=\"box-sizing:border-box; margin:0px; padding:0px\"><span style=\"box-sizing:border-box; margin:0px; padding:0px\">that they can't progress in the game <a href=\"https://www.reddit.com/r/PS5HelpSupport/comments/1xztyzg/ps5_error_ce1082551_in_gta_vi_tried_almost/\" target=\"_blank\">due to a persistent</a> PlayStation 5 crash</span>that sends them</span> back to the dashboard.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-lucia-with-guns.jpg",
-      "type": "image/jpeg",
-      "length": "927"
-    },
-    "decision": "keep",
-    "reason": "GTA 6 technical issue coverage; relevant game news.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-20T22:36:51.282Z"
-  },
-  {
-    "guid": "https://www.polygon.com/video/when-did-he-know-he-was-gandalf/",
-    "title": "When did he KNOW he was Gandalf?",
-    "link": "https://www.polygon.com/video/when-did-he-know-he-was-gandalf/",
-    "creator": "Corey Plante",
-    "pubDate": "Fri, 20 Nov 2026 20:02:19 GMT",
-    "categories": [
-      "No social",
-      "The Lord of the Rings: The Rings of Power"
-    ],
-    "description": "The Rings of Power star Daniel Weyman recounts the season 2 moment that he finally learned that he was Gandalf. #gandalf #danielweyman #lordoftherings #theringsofpower #tv",
-    "contentEncoded": "<p>The Rings of Power star Daniel Weyman recounts the season 2 moment that he finally learned that he was Gandalf. #gandalf #danielweyman #lordoftherings #theringsofpower #tv</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/when-did-he-know-he-was-gandalf.png",
-      "type": "image/jpeg",
-      "length": "1570"
-    },
-    "decision": "toss",
-    "reason": "Generic TV series behind-the-scenes interview fluff.",
     "decidedBy": "claude",
     "firstSeen": "2026-11-20T22:36:51.282Z"
   }
