@@ -1,5 +1,233 @@
 [
   {
+    "guid": "https://www.polygon.com/mass-effect-universe-early-gameplay-footage-leaks/",
+    "title": "Mass Effect: Universe Gameplay Footage Leaks Online",
+    "link": "https://www.polygon.com/mass-effect-universe-early-gameplay-footage-leaks/",
+    "creator": "Elijah Gonzalez",
+    "pubDate": "Mon, 21 Dec 2026 15:46:02 GMT",
+    "categories": [
+      "Gaming",
+      "Mass Effect: Universe",
+      "Mass Effect Trilogy",
+      "Mass Effect"
+    ],
+    "description": "A developer who worked on Mass Effect: Universe posted early footage of the game’s combat.",
+    "contentEncoded": "<p>EA closed BioWare exactly two months ago, and fans remain justifiably incensed. The studio was working on <a href=\"https://www.polygon.com/mass-effect-universe-parallel-universe-timeline-system/\" target=\"_blank\"><em>Mass Effect: Universe</em></a>, the next entry in this beloved sci-fi series. Shortly after the cancellation, <a href=\"https://www.polygon.com/mass-effect-5-trailer-universe-what-is-bioware-leak-development/\" target=\"_blank\">an internal trailer leaked online</a>, offering the first real look at what the game was going for while making series fans even more bitter about what could have been. It seems that yet another bit of insider footage has found its way online.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/me-universe-liara-16-9.jpg",
+      "type": "image/jpeg",
+      "length": "345"
+    },
+    "decision": "keep",
+    "reason": "Game news and early gameplay footage for major franchise.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-21T16:03:02.789Z"
+  },
+  {
+    "guid": "https://www.polygon.com/honkai-star-rail-version-4-8-release-times-maintenance-end/",
+    "title": "Honkai Star Rail version 4.8 release time in your time zone",
+    "link": "https://www.polygon.com/honkai-star-rail-version-4-8-release-times-maintenance-end/",
+    "creator": "Julia Lee",
+    "pubDate": "Mon, 21 Dec 2026 15:37:56 GMT",
+    "categories": [
+      "Guides",
+      "Honkai: Star Rail"
+    ],
+    "description": "Here's when Honkai: Star Rail version 4.8 releases, and you'll be able to dive into the Zenless Zone Zero collab.",
+    "contentEncoded": "<p><em><a href=\"https://www.polygon.com/game/honkai-star-rail/40897/\" target=\"_blank\">Honkai: Star Rail</a></em>version 4.8 is coming soon, bringing the <em>Zenless Zone Zero</em> crossover collaboration with it. This collaboration brings a special Trailblaze Continuance story, as well as playable characters in <strong>Astra Yao</strong> and<strong> Ellen Joe</strong>.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/en.jpg",
+      "type": "image/jpeg",
+      "length": "3551"
+    },
+    "decision": "toss",
+    "reason": "Rule: category \"Guides\"",
+    "decidedBy": "rule",
+    "firstSeen": "2026-12-21T16:03:02.789Z"
+  },
+  {
+    "guid": "https://www.polygon.com/video/neil-newbon-thinks-craig-mazin-is-perfect-for-baldur-s-gate/",
+    "title": "Neil Newbon thinks Craig Mazin is perfect for Baldur's Gate",
+    "link": "https://www.polygon.com/video/neil-newbon-thinks-craig-mazin-is-perfect-for-baldur-s-gate/",
+    "creator": "Simone de Rochefort",
+    "pubDate": "Mon, 21 Dec 2026 15:36:45 GMT",
+    "categories": [
+      "No social",
+      "Baldur's Gate"
+    ],
+    "description": "The voice for Astarion in Baldur's Gate 3 talks about the upcoming HBO release and the showrunner, Craig Mazin.",
+    "contentEncoded": "<p>The voice for Astarion in Baldur's Gate 3 talks about the upcoming HBO release and the showrunner, Craig Mazin.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/neil-newbon-thinks-craig-mazin-is-perfect-for-baldur-s-gate.png",
+      "type": "image/jpeg",
+      "length": "1835"
+    },
+    "decision": "keep",
+    "reason": "Game-to-film adaptation news about Baldur's Gate HBO series.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-21T16:03:02.789Z"
+  },
+  {
+    "guid": "https://www.polygon.com/gta-6-deputy-fitzroy-save-should-you-protective-custody/",
+    "title": "Should you save Deputy Fitzroy in GTA 6?",
+    "link": "https://www.polygon.com/gta-6-deputy-fitzroy-save-should-you-protective-custody/",
+    "creator": "Marloes Valentina Stella",
+    "pubDate": "Mon, 21 Dec 2026 15:05:45 GMT",
+    "categories": [
+      "Guides",
+      "Grand Theft Auto 6"
+    ],
+    "description": "Here's what happens to Deputy Fitzroy during the \"Protective Custody\" mission in GTA 6, depending on whether Jason saves her life.",
+    "contentEncoded": "<p>To<strong> save Deputy Fitzroy</strong> in <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a>, you must shoot her attackers before they can finish her off in the \"Protective Custody\" mission. If you don't intervene, Fitzroy will die, and you'll get a different cutscene near the end of the mission. However, you'll need to quickly make a decision as the attackers are looming in.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-save-fitzroy-or-not-1.jpg",
+      "type": "image/jpeg",
+      "length": "1722"
+    },
+    "decision": "toss",
+    "reason": "Rule: category \"Guides\"",
+    "decidedBy": "rule",
+    "firstSeen": "2026-12-21T16:03:02.789Z"
+  },
+  {
+    "guid": "https://www.polygon.com/dc-superman-man-of-tomorrow-horror-brainiac/",
+    "title": "Superman Star Teases Surprising Genre Twist for DC Studios’ Man of Tomorrow",
+    "link": "https://www.polygon.com/dc-superman-man-of-tomorrow-horror-brainiac/",
+    "creator": "Willa Rowe",
+    "pubDate": "Mon, 21 Dec 2026 15:01:19 GMT",
+    "categories": [
+      "News",
+      "DC Universe",
+      "Superman",
+      "Man of Tomorrow"
+    ],
+    "description": "Superman sequel Man of Tomorrow will lean into horror as David Corenswet’s hero takes on Brainiac",
+    "contentEncoded": "<p>Despite only being a few months away, <span>we still know very little about</span> what DC and James Gunn have in store for audiences when <a href=\"https://www.polygon.com/man-of-tomorrow-assembly-cut/\" target=\"_blank\"><em>Man of Tomorrow</em></a> is released on July 9, 2027. The sequel to 2025's <em><a href=\"https://www.polygon.com/tag/superman/\" target=\"_blank\">Superman</a></em>will see David Corenswet don the cape once more as he teams up with other heroes from the DC universe to face off against a new threat: Brainiac. According to Corenswet, the new antagonist takes things to another level, teasing, \"There's the stuff of nightmares in there.\"</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/7822177/Injustice_2_screenshot_1.jpg",
+      "type": "image/jpeg",
+      "length": "17750495"
+    },
+    "decision": "keep",
+    "reason": "Horror twist on prestige DC film with substantial news value.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-21T16:03:02.789Z"
+  },
+  {
+    "guid": "https://www.polygon.com/destiny-rising-mobile-game-shutting-down-february-2027/",
+    "title": "Destiny Spinoff Is Officially Shutting Down",
+    "link": "https://www.polygon.com/destiny-rising-mobile-game-shutting-down-february-2027/",
+    "creator": "Elijah Gonzalez",
+    "pubDate": "Mon, 21 Dec 2026 14:58:33 GMT",
+    "categories": [
+      "Gaming",
+      "Destiny 2",
+      "Destiny: Rising",
+      "Destiny"
+    ],
+    "description": "NetEase announced that the mobile spin-off Destiny: Rising is shutting down in February 2027.",
+    "contentEncoded": "<p><span style=\"box-sizing:border-box; margin:0px; padding:0px\">NetEase Games announced on Monday that the mobile game <em>Destiny: Rising</em> will end service in February 2027</span>. “Today, we regret to announce that <em>Destiny: Rising</em> will officially cease operations on February 21, 2027,” NetEase wrote in an <a href=\"https://www.reddit.com/r/destinyrisingmobile/comments/1yq02f4/i_see_the_destiny_rising_team_is_doing_a_great/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">in-game announcement</a>.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/destiny-2-prismatic.jpg",
+      "type": "image/jpeg",
+      "length": "615"
+    },
+    "decision": "keep",
+    "reason": "Game industry news about major franchise spin-off shutdown.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-21T16:03:02.789Z"
+  },
+  {
+    "guid": "https://www.polygon.com/video/the-anime-to-magic-pipeline-is-real-for-amber-glenn/",
+    "title": "The anime to Magic pipeline is REAL for Amber Glenn",
+    "link": "https://www.polygon.com/video/the-anime-to-magic-pipeline-is-real-for-amber-glenn/",
+    "creator": "Simone de Rochefort",
+    "pubDate": "Mon, 21 Dec 2026 12:45:17 GMT",
+    "categories": [
+      "No social",
+      "Shelf Quest"
+    ],
+    "description": "The anime to Magic pipeline is REAL for Amber Glenn",
+    "contentEncoded": "<p>The anime to Magic pipeline is REAL for Amber Glenn</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-anime-to-magic-pipeline-is-real-for-amber-glenn.png",
+      "type": "image/jpeg",
+      "length": "1865"
+    },
+    "decision": "keep",
+    "reason": "Magic: The Gathering content about player/anime connection.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-21T16:03:02.789Z"
+  },
+  {
+    "guid": "https://www.polygon.com/best-games-2026/",
+    "title": "The 50 Best Video Games of 2026",
+    "link": "https://www.polygon.com/best-games-2026/",
+    "creator": "Polygon Staff",
+    "pubDate": "Mon, 21 Dec 2026 11:01:17 GMT",
+    "categories": [
+      "Reviews"
+    ],
+    "description": "Despite the Grand Theft Auto 6 of it all, 2026 was a pivotal year for new games, where creativity stood out more than ever.",
+    "contentEncoded": "<p>But 2026 was also, in many ways, the year of generative AI. Yes, the technology has been around for a few years. In 2026, it finally caught up to the industry in a real way, as executives across the field extolled the virtues of how such tools could “cut costs” and “improve efficiency.” Players responded in kind. Games caught with obvious AI use sparked calls for boycott, waves of review-bombing, and post-launch patches to remove corrupted assets. Even well-meaning indies who crafted games with clear artistic intent <a href=\"https://www.polygon.com/big-walks-ai-controversy-goty-2026/\" target=\"_blank\">caught heat</a> for openly disclosing minimal use of genAI tools.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/polygon-50-best-games-of-the-year-2026.jpg",
+      "type": "image/jpeg",
+      "length": "11721"
+    },
+    "decision": "keep",
+    "reason": "Year-end best games roundup, genuine game analysis and recommendations.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-21T16:03:02.789Z"
+  },
+  {
+    "guid": "https://www.polygon.com/alien-romulus-streaming-hbo-max-gnarly-sci-fi/",
+    "title": "Alien’s Gnarliest Sequel Is Officially Back on HBO Max",
+    "link": "https://www.polygon.com/alien-romulus-streaming-hbo-max-gnarly-sci-fi/",
+    "creator": "Debopriyaa Dutta",
+    "pubDate": "Mon, 21 Dec 2026 11:01:17 GMT",
+    "categories": [
+      "What to Watch",
+      "Alien: Romulus",
+      "Alien",
+      "Sci-Fi",
+      "Movies"
+    ],
+    "description": "Fede Álvarez’s Alien: Romulus is back on HBO Max. The sequel takes the franchise back to its claustrophobic roots and gives it a grisly new twist.",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/sci-fi/\" target=\"_blank\">Sci-fi</a> horror comes in many flavors. An isolated research group in The Arctic battles intense paranoia in <a href=\"https://www.polygon.com/john-carpenter-the-thing-makes-perfect-use-of-the-cold-the-prequel-movie-doesnt/\" target=\"_blank\"><em>The Thing</em></a><em>,</em> aliens known as “pod people” rapidly replace humans in <a href=\"https://www.polygon.com/invasion-of-the-body-snatchers-1978-streaming-december-2026/\" target=\"_blank\"><em>Invasion of the Body Snatchers</em></a>, and a fog-covered town teems with otherworldly monsters in <a href=\"https://www.polygon.com/stephen-king-the-mist-movie-free-to-stream/\" target=\"_blank\"><em>The Mist</em></a>. Sci-fi horror can transform even the most mundane settings into living nightmares, where people might turn against one another and expose the real nature of their humanity … or lack thereof.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/alien-romulus.jpg",
+      "type": "image/jpeg",
+      "length": "1303"
+    },
+    "decision": "toss",
+    "reason": "Streaming availability clickbait; film already released/reviewed.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-21T16:03:02.789Z"
+  },
+  {
+    "guid": "https://www.polygon.com/fortnite-family-guy-classic-peter-griffin-skin/",
+    "title": "Classic Peter Griffin Finally Comes to Fortnite",
+    "link": "https://www.polygon.com/fortnite-family-guy-classic-peter-griffin-skin/",
+    "creator": "Ashely Claudino",
+    "pubDate": "Mon, 21 Dec 2026 10:46:54 GMT",
+    "categories": [
+      "News",
+      "Fortnite"
+    ],
+    "description": "A new batch of Family Guy skins is now available in Fortnite, and it includes the classic version of Peter Griffin.",
+    "contentEncoded": "<p>Back in Chapter 1, there were only a handful of character models in <a href=\"https://www.polygon.com/fortnite/\" target=\"_blank\"><em>Fortnite</em></a>, so there wasn't much to work with. As time went on and collaboration opportunities appeared, Epic Games had to create more models. The only complication that kept coming up was accommodating characters whose proportions didn't fit the standard character model.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25125223/924733706.jpg",
+      "type": "image/jpeg",
+      "length": "803636"
+    },
+    "decision": "keep",
+    "reason": "Game news about major crossover event and new content.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-21T16:03:02.789Z"
+  },
+  {
     "guid": "https://www.polygon.com/avengers-doomsday-deaths-who-dies-who-lives/",
     "title": "Who Dies in 'Avengers: Doomsday,' and Who Makes It Out Alive?",
     "link": "https://www.polygon.com/avengers-doomsday-deaths-who-dies-who-lives/",
@@ -12973,142 +13201,5 @@
     "reason": "GTA 6 business/industry impact analysis.",
     "decidedBy": "claude",
     "firstSeen": "2026-11-21T19:04:28.311Z"
-  },
-  {
-    "guid": "https://www.polygon.com/dnd-dungeons-dragons-authors-get-settlement-money-wizards-of-the-coast/",
-    "title": "D&D Publisher Officially Hands Record-Breaking AI Settlement Money to Authors",
-    "link": "https://www.polygon.com/dnd-dungeons-dragons-authors-get-settlement-money-wizards-of-the-coast/",
-    "creator": "Ashely Claudino",
-    "pubDate": "Sat, 21 Nov 2026 15:59:00 GMT",
-    "categories": [
-      "News",
-      "Dungeons & Dragons"
-    ],
-    "description": "Wizards of the Coast is entitled to a hefty sum of Anthropic settlement money, but it's giving it to Dungeons & Dragons writers.",
-    "contentEncoded": "<p>Anthropic, known for <a href=\"https://www.polygon.com/anthropic-claude-ai-game-replicas/\" target=\"_blank\">creating the AI platform Claude</a>, was the target of a 2025 class-action lawsuit that resulted in the largest copyright settlement to date. While it was determined that Anthropic could use fairly obtained books to train large language models (LLMs) for Claude, the company resorted to using pirate libraries with thousands of unauthorized copies. This was later deemed an unfair use of authors' copyrighted work. Anthropic agreed to a settlement of $1.5 billion to be distributed among the publishers and authors of approximately half a million books.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/dungeons-dragons-world-of-warcraft-bronze-dragons.jpg",
-      "type": "image/jpeg",
-      "length": "1998"
-    },
-    "decision": "keep",
-    "reason": "D&D industry news about settlement and writers.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-21T19:04:28.311Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-dangelo-song-rockstar-games-radio/",
-    "title": "GTA 6 Officially Includes Unreleased Song From Music Legend D'Angelo",
-    "link": "https://www.polygon.com/gta-6-dangelo-song-rockstar-games-radio/",
-    "creator": "Tomas Franzese",
-    "pubDate": "Sat, 21 Nov 2026 15:53:57 GMT",
-    "categories": [
-      "News",
-      "Grand Theft Auto 6",
-      "Red Dead Redemption 2"
-    ],
-    "description": "Players have discovered that one of GTA 6's radio stations can play an unreleased song from the late D'Angelo.",
-    "contentEncoded": "<p>Following <em><a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\">Grand Theft Auto 6</a>'s</em><a href=\"https://www.polygon.com/gta-6-official-sales-figure-how-much-made/\" target=\"_blank\">record-breaking launch</a>, players discovered a touching tribute to the late musician D'Angelo in the game's vast soundtrack, which spans more than 800 songs. While you're listening to the radio while driving around Vice City, you might hear an unreleased song from the late artist.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/vintage_vice_city_pack_exclusive_looks_01-1.jpg",
-      "type": "image/jpeg",
-      "length": "1767"
-    },
-    "decision": "keep",
-    "reason": "GTA 6 content discovery news about game soundtrack.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-21T19:04:28.311Z"
-  },
-  {
-    "guid": "https://www.polygon.com/yellowjackets-season-4-plane-crash-location/",
-    "title": "5 Years Later, 'Yellowjackets' Officially Solves One of Its Last Huge Mysteries",
-    "link": "https://www.polygon.com/yellowjackets-season-4-plane-crash-location/",
-    "creator": "Aimee Hart",
-    "pubDate": "Sat, 21 Nov 2026 11:00:18 GMT",
-    "categories": [
-      "Analysis",
-      "Yellowjackets"
-    ],
-    "description": "The location where the Yellowjackets crash-landed has been a hot topic of discussion for years. 'Yellowjackets' season 4 has the answers.",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/yellowjackets-recap-season-4/\" target=\"_blank\"><em>Yellowjackets</em></a> has plenty of mysteries that have yet to be answered as the twisty survival thriller reaches its <span>final season</span>. Is the show supernatural or just a psychological thriller? Are there more adult Yellowjackets still alive? What does the symbol the teen Yellowjackets keep finding in the wilderness mean?</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/yellowjackets_s4_ds_0413_0673_rt.jpg",
-      "type": "image/jpeg",
-      "length": "13737600"
-    },
-    "decision": "toss",
-    "reason": "Generic TV series mystery reveal; not prestige/horror/game-related.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-21T11:40:13.713Z"
-  },
-  {
-    "guid": "https://www.polygon.com/george-rr-martins-best-non-game-of-thrones-books-ranked/",
-    "title": "George R.R. Martin’s 7 Best Non-Game of Thrones Books, Ranked",
-    "link": "https://www.polygon.com/george-rr-martins-best-non-game-of-thrones-books-ranked/",
-    "creator": "Ryan Epps",
-    "pubDate": "Sat, 21 Nov 2026 10:00:17 GMT",
-    "categories": [
-      "Polygon Lists",
-      "Books"
-    ],
-    "description": "From antebellum Mississippi vampires to cat-loving space traders, George R.R. Martin’s best work goes far beyond Westeros and Game of Thrones.",
-    "contentEncoded": "<p>George R.R. Martin will forever be associated with his book series, <em>A Song of Ice and Fire</em>, and HBO’s adaptation, <a href=\"https://www.polygon.com/game-of-thrones/\" target=\"_blank\"><em>Game of Thrones</em></a>, but there's considerably more to his bibliography than scheming Lannisters, fire-breathing dragons, and the unending wait for <a href=\"https://www.polygon.com/an-exhaustive-timeline-of-george-rr-martins-winds-of-winter-updates/\" target=\"_blank\"><em>The Winds of Winter</em></a>. Long before Westeros became a cultural phenomenon, Martin was building a reputation as one of science fiction and fantasy's most imaginative voices, writing everything from supernatural mysteries and vampiric thrillers to sprawling space operas and intimate character dramas.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/dying-of-the-light-cover.jpg",
-      "type": "image/jpeg",
-      "length": "287"
-    },
-    "decision": "toss",
-    "reason": "Graphic-novel/book promo excerpt; not game-related content.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-21T11:40:13.713Z"
-  },
-  {
-    "guid": "https://www.polygon.com/best-far-side-comics-ever-ranked-gary-larson/",
-    "title": "Gary Larson's 10 Greatest 'Far Side' Comics, Ranked",
-    "link": "https://www.polygon.com/best-far-side-comics-ever-ranked-gary-larson/",
-    "creator": "Brian VanHooker",
-    "pubDate": "Sat, 21 Nov 2026 09:06:18 GMT",
-    "categories": [
-      "Polygon Lists",
-      "comic strip",
-      "Comedy"
-    ],
-    "description": "Gary Larson's comic strip The Far Side was at its greatest when it was really, really funny. That's why is these are his 10 best comics",
-    "contentEncoded": "<p>What, exactly, is the measure of greatness when it comes to <a href=\"https://www.polygon.com/comics/\" target=\"_blank\">comic strips</a>? The daily newspaper comic is a very limiting art form, with only a few panels — sometimes just one panel — to make a joke. Because of its brevity, it's easy to trivialize the medium as simply the “funny papers,” a daily, disposable art form designed to pick you up after reading the actual news.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/screen-shot-2026-09-10-at-11-12-25-am.jpg",
-      "type": "image/jpeg",
-      "length": "93"
-    },
-    "decision": "toss",
-    "reason": "Nostalgia retrospective of old comic strip; filler content.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-21T11:40:13.713Z"
-  },
-  {
-    "guid": "https://www.polygon.com/the-legend-of-vox-machina-prime-video-rec/",
-    "title": "Goodbye 'Rings of Power,' Prime Video’s Legendary 48-Episode Fantasy Series Is Even Better",
-    "link": "https://www.polygon.com/the-legend-of-vox-machina-prime-video-rec/",
-    "creator": "Aimee Hart",
-    "pubDate": "Sat, 21 Nov 2026 09:00:17 GMT",
-    "categories": [
-      "What to Watch",
-      "The Legend of Vox Machina",
-      "Dungeons & Dragons",
-      "Animation",
-      "Fantasy"
-    ],
-    "description": "Prime Video's 'Rings of Power' is good, but for a wilder and more adult fantasy show, try 'The Legend of Vox Machina.’",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/lotr-rings-of-power/\" target=\"_blank\"><em>Rings of Power</em></a><em></em>is back on Prime Video for a third helping of fantasy storytelling, and we won’t pretend we aren’t enamored with all the shenanigans happening in Middle-earth right now. Still, considering how much Amazon has spent on the series (and how incoherent parts of the story can be), we’re not convinced it's the streamer’s best fantasy show. In our minds, that honor belongs to another.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/critical-role.jpg",
-      "type": "image/jpeg",
-      "length": "413"
-    },
-    "decision": "keep",
-    "reason": "D&D adaptation; aligns with game/fantasy interests.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-21T11:40:13.713Z"
   }
 ]
