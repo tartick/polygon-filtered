@@ -1,5 +1,78 @@
 [
   {
+    "guid": "https://www.polygon.com/short-story-games-real-life-schedules/",
+    "title": "8 Perfect Games You Can Beat in One Night for People With Real-Life Schedules",
+    "link": "https://www.polygon.com/short-story-games-real-life-schedules/",
+    "creator": "Rebecca Corgan",
+    "pubDate": "Sun, 20 Dec 2026 22:00:17 GMT",
+    "categories": [
+      "Polygon Lists",
+      "Florence",
+      "Venba",
+      "Before Your Eyes",
+      "A Short Hike",
+      "What Remains of Edith Finch",
+      "GRIS",
+      "Mixtape",
+      "Oxenfree"
+    ],
+    "description": "From Florence to Oxenfree, these eight short story games deliver a full emotional arc in a single evening, no 60-hour commitment required",
+    "contentEncoded": "<p>In the April 1846 issue of <em>Graham's Magazine</em>, Edgar Allan Poe explained how he built \"The Raven.\" He started with length. A poem, he decided, should run about a hundred lines. Any work too long to finish <a href=\"https://etc.usf.edu/lit2go/147/the-works-of-edgar-allan-poe/5371/the-philosophy-of-composition\" target=\"_blank\">in one sitting</a> loses something vital, he argued. That’s because the moment you set it down, daily life barges in and the spell breaks. His rule was written for poems and prose tales. It also fits a certain genre of video game with uncanny precision.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/11978691/GRIS___Screen_15.png",
+      "type": "image/jpeg",
+      "length": "2496455"
+    },
+    "decision": "keep",
+    "reason": "Game recommendations and analysis of specific games worth playing.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-21T00:20:20.803Z"
+  },
+  {
+    "guid": "https://www.polygon.com/peanuts-sally-brown-best-quotes-charlie-brown/",
+    "title": "63 Years Later, the Best 'Peanuts' Sally Line Is Still an Iconic Comic Strip Quote",
+    "link": "https://www.polygon.com/peanuts-sally-brown-best-quotes-charlie-brown/",
+    "creator": "Thomas Hindmarch",
+    "pubDate": "Sun, 20 Dec 2026 21:20:17 GMT",
+    "categories": [
+      "Analysis",
+      "comic strip"
+    ],
+    "description": "In Peanuts, it's Sally Brown vs. school",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/charlie-brown-final-peanuts-line/\" target=\"_blank\">Charlie Brown</a> might be the unluckiest character in the Western canon. The degree to which the universe conspires to dump misfortune directly on his head over and over is the beating heart of Charles Schulz's <a href=\"https://www.polygon.com/peanuts-inspirational-moment/\" target=\"_blank\"><em>Peanuts</em></a>. If you've got any problems at all, you can check in on good ol' Charlie Brown and be slightly cheered up by the knowledge that at least you've got it better than him.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/collage-maker-11-oct-2023-09-56-pm-1670.jpeg",
+      "type": "image/jpeg",
+      "length": "72"
+    },
+    "decision": "toss",
+    "reason": "Nostalgia retrospective about old comic strip, not new substance.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-21T00:20:20.803Z"
+  },
+  {
+    "guid": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training/",
+    "title": "Epic Games Set to Ban AI Training on Its Products in Ironic Twist",
+    "link": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training/",
+    "creator": "Ashely Claudino",
+    "pubDate": "Sun, 20 Dec 2026 21:03:51 GMT",
+    "categories": [
+      "Gaming",
+      "Fortnite"
+    ],
+    "description": "Epic Games has adopted an AI-focused model but doesn't want its products to be used to help train the technology.",
+    "contentEncoded": "<p>Epic Games has begun sending out email notices about <a href=\"https://legal.epicgames.com/epicgames/tos/preview?eulaKey=preview_epicgames_tos_eu\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">changes to its Terms of Service</a> taking effect in January. These terms will apply to all of its games, such as <a href=\"https://www.polygon.com/fortnite/\" target=\"_blank\"><em>Fortnite</em></a>, <em>Rocket League</em>, and <em>Fall Guys</em>. Most fans usually brush off Terms of Service update, but these might be of interest.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/2026-02-24-12_38_50-4-fortnite-chapter-2-the-end-event-cinematic-cutscene-with-_the-rock_-youtub.png",
+      "type": "image/jpeg",
+      "length": "683"
+    },
+    "decision": "keep",
+    "reason": "Gaming industry news about Fortnite and major publisher policy update.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-21T00:20:20.803Z"
+  },
+  {
     "guid": "https://www.polygon.com/xbox-game-pass-doki-doki-literature-club/",
     "title": "Xbox Game Pass Officially Gets the Most Terrifying Dating Sim Ever Made",
     "link": "https://www.polygon.com/xbox-game-pass-doki-doki-literature-club/",
@@ -13059,240 +13132,5 @@
     "reason": "Video game news about major release from established franchise.",
     "decidedBy": "claude",
     "firstSeen": "2026-11-21T03:27:07.295Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-7-release-setting/",
-    "title": "Everything We Know About GTA 7",
-    "link": "https://www.polygon.com/gta-7-release-setting/",
-    "creator": "Ari Notis",
-    "pubDate": "Sat, 21 Nov 2026 00:00:17 GMT",
-    "categories": [
-      "Analysis",
-      "Grand Theft Auto",
-      "Grand Theft Auto 6"
-    ],
-    "description": "GTA 7 is not much more than a hypothetical at this point, with GTA 6 having just been released, but there are some hints about GTA's future.",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> has only just been released, so it might seem a bit early to start thinking about <em>Grand Theft Auto 7</em>. I swear I’m not just writing an “Everything we know about GTA 7” article just so I can stuff a post with the “Everything we know about GTA 7” keyword and have Polygon own “Everything we know about GTA 7” search queries. That would be quite a gambit.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jason_and_lucia_04.jpg",
-      "type": "image/jpeg",
-      "length": "943"
-    },
-    "decision": "keep",
-    "reason": "GTA video game series news and analysis about future projects.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-21T03:27:07.295Z"
-  },
-  {
-    "guid": "https://www.polygon.com/8-near-perfect-fantasy-miniseries-that-hook-you-in-the-first-episode/",
-    "title": "8 Near-Perfect Fantasy Miniseries That Hook You in the First Episode",
-    "link": "https://www.polygon.com/8-near-perfect-fantasy-miniseries-that-hook-you-in-the-first-episode/",
-    "creator": "Ryan Epps",
-    "pubDate": "Sat, 21 Nov 2026 00:00:17 GMT",
-    "categories": [
-      "Polygon Lists",
-      "Fantasy"
-    ],
-    "description": "From gothic castles to hidden London underworlds, these essential fantasy miniseries cast an instant spell on viewers from episode one.",
-    "contentEncoded": "<p>Fantasy <a href=\"https://www.polygon.com/tv/\" target=\"_blank\">television</a> has given us some of the most imaginative stories ever told, transporting viewers to magical kingdoms, mysterious alternate realities, and worlds filled with creatures that shouldn't exist. Shows like <a href=\"https://www.polygon.com/game-of-thrones/\" target=\"_blank\"><em>Game of Thrones</em></a> and <a href=\"https://www.polygon.com/lotr-rings-of-power/\" target=\"_blank\"><em>Rings of Power</em></a> dominate the conversation, pushing some of the genre's best storytelling to the forefront, but there’s something to be said of the smaller productions and shorter stories.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jonathan-strange-mr-norrell-2015.jpg",
-      "type": "image/jpeg",
-      "length": "239"
-    },
-    "decision": "toss",
-    "reason": "Generic TV series list without prestige project or horror substance.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-21T03:27:07.295Z"
-  },
-  {
-    "guid": "https://www.polygon.com/netflix-steps-ending-explained/",
-    "title": "'Steps' Ending Explained: Director Reveals the True Meaning Behind Cinderella Adaptation",
-    "link": "https://www.polygon.com/netflix-steps-ending-explained/",
-    "creator": "Aimee Hart",
-    "pubDate": "Sat, 21 Nov 2026 00:00:17 GMT",
-    "categories": [
-      "Interview",
-      "Steps",
-      "Movies",
-      "Fantasy"
-    ],
-    "description": "The inclusive ending of Netflix's hottest animated hit 'Steps' is perfectly explained by its directors.",
-    "contentEncoded": "<p>Netflix’s newest animated sensation, directed by Alyce Tzue (<em>Soar</em>) and John Ripa (<em>Raya and the Last Dragon</em>), dares to ask: what if Cinderella’s ugly stepsisters weren’t so ugly and bad after all, but were instead besieged by a Western world that reacted to their East Asian heritage with distrust and unease?</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/cinderella-holds-a-glass-slipper-out-to-lilith-in-steps.jpg",
-      "type": "image/jpeg",
-      "length": "1098"
-    },
-    "decision": "toss",
-    "reason": "Generic animated series ending explainer without prestige or horror hooks.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-21T03:27:07.295Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-tenebrae-lux-jonathan-blow/",
-    "title": "Who is Johannes Zuch supposed to be in GTA 6?",
-    "link": "https://www.polygon.com/gta-6-tenebrae-lux-jonathan-blow/",
-    "creator": "Giovanni Colantonio",
-    "pubDate": "Fri, 20 Nov 2026 22:00:17 GMT",
-    "categories": [
-      "Analysis",
-      "Grand Theft Auto 6"
-    ],
-    "description": "Grand Theft Auto 6 includes an arthouse game parody called Tenebrae Lux that lampoons The Witness creator Jonathan Blow.",
-    "contentEncoded": "<p>Everyone is a target in <a href=\"https://www.polygon.com/gta-6-review/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a>. Even Jonathan Blow, the puzzle game designer known for <em>The Witness </em>and <em>Order of the Sinking Star</em>, isn’t safe.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-tenebrae-lux-puzzle.jpg",
-      "type": "image/jpeg",
-      "length": "637"
-    },
-    "decision": "keep",
-    "reason": "GTA 6 game analysis and industry commentary about developer parody.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-20T22:36:51.282Z"
-  },
-  {
-    "guid": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-november-20-22/",
-    "title": "10 New Movies to Watch This Weekend on Netflix, Prime Video, and HBO Max (November 20 - 22)",
-    "link": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-november-20-22/",
-    "creator": "Maria Loreto",
-    "pubDate": "Fri, 20 Nov 2026 22:00:17 GMT",
-    "categories": [
-      "Polygon Lists",
-      "Movies",
-      "The Odyssey",
-      "Steps"
-    ],
-    "description": "On this weekend's movie streaming and VOD column, there's the biggest movie of the year, Netflix's new animated movie, and more",
-    "contentEncoded": "<p>Happy weekend! <em><a href=\"https://www.polygon.com/hunger-games-sunrise-on-the-reaping-review/\" target=\"_blank\">The Hunger Games: Sunrise on the Reaping</a></em>is out in theaters, seemingly putting an end to one of the biggest franchises in recent years. It’s pretty good.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/appofeniacs.jpg",
-      "type": "image/jpeg",
-      "length": "150"
-    },
-    "decision": "toss",
-    "reason": "Generic streaming roundup; clickbait format with no specific substance.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-20T22:36:51.282Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-playtime-stats-launch-day-ps5-xbox-series-x/",
-    "title": "GTA 6 Players Are Officially Spending an ‘Absolutely Bonkers’ Amount of Time with the Game",
-    "link": "https://www.polygon.com/gta-6-playtime-stats-launch-day-ps5-xbox-series-x/",
-    "creator": "Austin Manchester",
-    "pubDate": "Fri, 20 Nov 2026 21:28:55 GMT",
-    "categories": [
-      "News",
-      "Grand Theft Auto",
-      "Grand Theft Auto 6",
-      "xbox",
-      "PlayStation"
-    ],
-    "description": "Grand Theft Auto 6 players enjoyed GTA 6 for an average of eight hours on its launch day, an \"absolutely bonkers\" number.",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> players weren't kidding about wanting to spend the game's entire launch day in Leonida. Much hullabaloo was made about people <a href=\"https://www.pbs.org/newshour/nation/will-people-skip-work-and-hurt-the-u-s-economy-to-play-grand-theft-auto-6\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">requesting time off from work or faking sick</a> to spend the entire day playing <em>GTA 6</em>, and plenty of companies tried to capitalize on that conversation with <a href=\"https://news.xbox.com/en-us/2026/11/16/dr-xbox-its-time-to-take-the-day-off-and-play-xbox/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">marketing stunts</a>.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/ultimate_edition_vice_city_style_01.jpg",
-      "type": "image/jpeg",
-      "length": "1848"
-    },
-    "decision": "keep",
-    "reason": "GTA 6 news about player engagement and launch metrics.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-20T22:36:51.282Z"
-  },
-  {
-    "guid": "https://www.polygon.com/free-games-right-now-steam-epic-ps-plus-nov-20-26/",
-    "title": "Every Free Game This Week on Steam, Epic, and Xbox (Nov. 20-26)",
-    "link": "https://www.polygon.com/free-games-right-now-steam-epic-ps-plus-nov-20-26/",
-    "creator": "Ashely Claudino",
-    "pubDate": "Fri, 20 Nov 2026 21:21:08 GMT",
-    "categories": [
-      "Gaming",
-      "Steam",
-      "xbox"
-    ],
-    "description": "Check out the free games you can try out this week across all digital platforms.",
-    "contentEncoded": "<p>Every week, there are limited-time offers that allow players to enjoy games for free, whether as temporary or permanent additions to their digital libraries. Here's everything that frugal and curious gaming fans can enjoy between Nov. 20 and Nov. 26, so they can make the most of their week without spending a dime.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/crusader-kings-3-1.jpg",
-      "type": "image/jpeg",
-      "length": "2045"
-    },
-    "decision": "toss",
-    "reason": "Generic list of free games; not substantive game coverage.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-20T22:36:51.282Z"
-  },
-  {
-    "guid": "https://www.polygon.com/baldurs-gate-3-shadowheart-prequel-book-dnd/",
-    "title": "'Baldur’s Gate 3' Official Prequel Announced for 2027",
-    "link": "https://www.polygon.com/baldurs-gate-3-shadowheart-prequel-book-dnd/",
-    "creator": "Sam Hill",
-    "pubDate": "Fri, 20 Nov 2026 21:18:22 GMT",
-    "categories": [
-      "Gaming",
-      "Baldur's Gate",
-      "Baldur's Gate 3"
-    ],
-    "description": "A new Baldur’s Gate 3 book will explore Shadowheart’s past in an official prequel novel coming in 2027.",
-    "contentEncoded": "<p>The world of <a href=\"https://www.polygon.com/game/baldurs-gate-3/40577/\" target=\"_blank\"><em>Baldur’s Gate 3</em></a> is expanding beyond video games once again, with a new official prequel <a href=\"http://polygon.com/books\" target=\"_blank\">novel</a> set to explore the darker corners of the Forgotten Realms. The upcoming book will take readers beneath the streets of Baldur’s Gate, where a murder threatens to expose the secrets of a secretive religious order.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/shadowheart-baldurs-gate-3.jpg",
-      "type": "image/jpeg",
-      "length": "258"
-    },
-    "decision": "keep",
-    "reason": "Baldur's Gate 3 news announcement for official prequel project.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-20T22:36:51.282Z"
-  },
-  {
-    "guid": "https://www.polygon.com/poltergeist-tobe-hooper-steven-spielberg-free-on-pluto-tv/",
-    "title": "44 Years Later, Steven Spielberg's Scariest Movie of All Time Is Officially Free on Streaming",
-    "link": "https://www.polygon.com/poltergeist-tobe-hooper-steven-spielberg-free-on-pluto-tv/",
-    "creator": "Brian VanHooker",
-    "pubDate": "Fri, 20 Nov 2026 21:04:18 GMT",
-    "categories": [
-      "What to Watch",
-      "Poltergeist",
-      "Horror",
-      "New to Streaming",
-      "Movies"
-    ],
-    "description": "The supernatural horror film Poltergeist is on Pluto TV, though there's still a debate as to who directed it",
-    "contentEncoded": "<p><em>Poltergeist</em>, which <span>became available to stream for free on Pluto TV on Nov. 1</span>, follows <span>an ordinary suburban family that begins to experience</span> strange things in their home. Furniture and toys move on their own, a glass of milk shatters out of nowhere, and the youngest child in the family, 5-year-old Carol Anne (Heather O'Rourke), begins to communicate with beings through the television. At first, these events are dismissed, but during a thunderstorm one night, a tree outside the windows of the kids’ room crashes in and snatches the boy. Then, a portal opens in their closet, sucking Carol Anne into another dimension. With help from some paranormal investigators, the family tries everything to bring her back.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/msdpolt_ec006.jpg",
-      "type": "image/jpeg",
-      "length": "765"
-    },
-    "decision": "toss",
-    "reason": "Horror classic streaming availability clickbait; retroactive content.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-20T22:36:51.282Z"
-  },
-  {
-    "guid": "https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-november-20-22/",
-    "title": "8 New TV Shows to Watch This Weekend on Netflix, Disney, and Paramount (November 20-22)",
-    "link": "https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-november-20-22/",
-    "creator": "Maria Loreto",
-    "pubDate": "Fri, 20 Nov 2026 21:00:18 GMT",
-    "categories": [
-      "Polygon Lists",
-      "TV",
-      "Yellowjackets",
-      "Percy Jackson and the Olympians"
-    ],
-    "description": "This weekend's TV column features the final season of a major horror show, the return of a beloved kids' fantasy series, and more.",
-    "contentEncoded": "<p>Happy weekend! Genre fans have plenty to look forward to when it comes to <a href=\"https://www.polygon.com/tv/\" target=\"_blank\">TV</a>. Earlier this week, Netflix announced the return of <em>3 Body Project</em>, the heady sci-fi series based on the Liu Cixin novels and adapted by the <em>Game of Thrones </em>showrunners. No big deal. Other series you can look forward to soon include <em><a href=\"https://www.polygon.com/alien-earth-review-good-and-bad/\" target=\"_blank\">Alien: Earth</a></em>season 2 and <a href=\"https://www.polygon.com/neuromancer-apple-tv-sci-fi-2027/\" target=\"_blank\"><em>Neuromancer</em></a>. This month, <a href=\"https://www.polygon.com/blade-runner-2099/\" target=\"_blank\"><em>Blade Runner 2099</em></a> is premiering on Prime Video.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/tcdyell_sn003.jpg",
-      "type": "image/jpeg",
-      "length": "415"
-    },
-    "decision": "toss",
-    "reason": "Generic streaming TV roundup without substantive content.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-20T22:36:51.282Z"
   }
 ]
