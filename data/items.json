@@ -1,5 +1,77 @@
 [
   {
+    "guid": "https://www.polygon.com/lost-the-constant-christmas-episode/",
+    "title": "18 Years Later, One Sci-Fi Mystery Episode Is Still TV's Most Unexpected Christmas Masterpiece",
+    "link": "https://www.polygon.com/lost-the-constant-christmas-episode/",
+    "creator": "Corey Plante",
+    "pubDate": "Tue, 22 Dec 2026 02:00:18 GMT",
+    "categories": [
+      "What to Watch",
+      "Lost",
+      "TV",
+      "Sci-Fi"
+    ],
+    "description": "Lost's season 4 episode, 'The Constant,' may be a time-traveling thriller of a bottle episode, but it's full of holiday spirit.",
+    "contentEncoded": "<p>Every Christmas Day, after the kids are tucked into bed and my wife has drifted off to sleep on the couch, I turn off whatever holiday movie we’ve settled on and fire “The Constant.” The fifth episode of <a href=\"https://www.polygon.com/opinion/548804/severance-season-3-lost-comparison-mystery-box/\" target=\"_blank\"><em>Lost</em></a> season 4 is my time-honored holiday tradition. It’s not the most obvious Christmas rewatch, but it is one of my favorite <a href=\"https://www.polygon.com/tv/\" target=\"_blank\">TV</a> episodes ever. There’s a freighter, a man who can’t stop jumping through time, and a phone call he’s waited eight years to make. But that call happens on Christmas Eve, and even after watching it for the umpteenth time, I still get a little choked up when Penny picks up.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/penny-lost-christmas-tree.jpg",
+      "type": "image/jpeg",
+      "length": "130"
+    },
+    "decision": "toss",
+    "reason": "Nostalgia retrospective about old TV episode from 18 years ago.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-22T03:48:47.197Z"
+  },
+  {
+    "guid": "https://www.polygon.com/avengers-doomsday-who-dies-most-heartbreaking-deaths/",
+    "title": "'Avengers: Doomsday’s 5 Most Heartbreaking Deaths, Ranked",
+    "link": "https://www.polygon.com/avengers-doomsday-who-dies-most-heartbreaking-deaths/",
+    "creator": "Brian VanHooker",
+    "pubDate": "Tue, 22 Dec 2026 01:00:18 GMT",
+    "categories": [
+      "Polygon Lists",
+      "Avengers: Doomsday",
+      "Marvel",
+      "Movies"
+    ],
+    "description": "Several charcters died in Avngers: Doomsday. These are the five best deaths in the film.",
+    "contentEncoded": "<p>True to its name, <a href=\"https://www.polygon.com/avengers-doomsday-review/\" target=\"_blank\"><em>Avengers: Doomsday</em></a> spelled certain doom for a great many characters, and <span>unlike in many past Marvel movies, a number of the deaths in this film feel as though they may be permanent.</span> I’ll admit that a handful of characters felt shortchanged — like <a href=\"https://www.polygon.com/avengers-doomsday-best-x-men-cameos-ranked/\" target=\"_blank\">Nightcrawler</a>, for example — but <span>several others were deeply affecting and heroic.</span><span>Although many heroes die in Avengers: Doomsday, these five deaths stand out as the most heroic and prove that Doomsday does at least some things right.</span></p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-doctor-doom.jpeg",
+      "type": "image/jpeg",
+      "length": "216"
+    },
+    "decision": "toss",
+    "reason": "Marvel/Avengers big-franchise churn; ranking filler content.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-22T03:48:47.197Z"
+  },
+  {
+    "guid": "https://www.polygon.com/avengers-doomsday-dune-3-dunesday-body-count-billions-dead/",
+    "title": "Avengers: Doomsday and Dune 3 Break Hollywood Record for Biggest Combined Death Toll",
+    "link": "https://www.polygon.com/avengers-doomsday-dune-3-dunesday-body-count-billions-dead/",
+    "creator": "Michael McWhertor",
+    "pubDate": "Mon, 21 Dec 2026 23:30:18 GMT",
+    "categories": [
+      "Movies",
+      "Dune: Part Three",
+      "Avengers: Doomsday",
+      "Marvel"
+    ],
+    "description": "Avengers: Doomsday and Dune: Part Three brought in a combined $1.1 billion this weekend — and killed many billions along the way.",
+    "contentEncoded": "<p>The arrival of \"<a href=\"https://www.polygon.com/avengers-doomsday-dune-3-box-office-record/\" target=\"_blank\">Dunesday</a>\" — the simultaneous release of Marvel Studios' <a href=\"https://www.polygon.com/avengers-doomsday/\" target=\"_blank\"><em>Avengers: Doomsday</em></a> and Warner Bros. <a href=\"https://www.polygon.com/dune-part-3/\" target=\"_blank\"><em>Dune: Part Three</em></a> — meant a record-breaking box office weekend. The dueling blockbusters earned more than $462 million combined domestically during their opening weekends and over $1 billion worldwide, helping to strengthen a standout year for the film industry.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/dun3-t3-0019r.jpeg",
+      "type": "image/jpeg",
+      "length": "1715"
+    },
+    "decision": "toss",
+    "reason": "Marvel/Avengers big-franchise churn combined with clickbait.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-22T03:48:47.197Z"
+  },
+  {
     "guid": "https://www.polygon.com/gta-6-la-cascara-safe-code-standout-vehicle-weapon-location/",
     "title": "La Cascara Motel safe code location in GTA 6",
     "link": "https://www.polygon.com/gta-6-la-cascara-safe-code-standout-vehicle-weapon-location/",
@@ -13049,99 +13121,5 @@
     "reason": "Nostalgia retrospective about old TV show; not substance-based news.",
     "decidedBy": "claude",
     "firstSeen": "2026-11-22T06:30:28.779Z"
-  },
-  {
-    "guid": "https://www.polygon.com/kite-eating-tree-peanuts/",
-    "title": "61 Years Later, Charlie Brown's Greatest Enemy Is Still an Undefeated 'Peanuts' Icon",
-    "link": "https://www.polygon.com/kite-eating-tree-peanuts/",
-    "creator": "Thomas Hindmarch",
-    "pubDate": "Sun, 22 Nov 2026 03:00:28 GMT",
-    "categories": [
-      "Comics",
-      "Peanuts",
-      "comic strip"
-    ],
-    "description": "Charlie Brown's only real arch-rival was a malevolent tree. Chomp chomp chomp.",
-    "contentEncoded": "<p>Like many comics aimed at children, Charles Schulz's <em>Peanuts</em> doesn't have too many actual villains. It has a number of antagonists, such as <a href=\"https://www.polygon.com/lucy-peanuts-best-line/\" target=\"_blank\">Lucy Van Pelt</a>, various other kids, or the impersonal cloud of <a href=\"https://www.polygon.com/peanuts-inspirational-moment/\" target=\"_blank\">failure</a> that constantly hangs over Charlie Brown's head, but it's rare to see a genuinely malevolent force in <em>Peanuts</em> — with one exception.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/charlie-brown-011-1024.jpg",
-      "type": "image/jpeg",
-      "length": "52"
-    },
-    "decision": "toss",
-    "reason": "Nostalgia retrospective about comic strip; not Polygon's core focus.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-22T06:30:28.779Z"
-  },
-  {
-    "guid": "https://www.polygon.com/jrpgs-real-life-schedules/",
-    "title": "8 Must-Play JRPGs for People With Real-Life Schedules",
-    "link": "https://www.polygon.com/jrpgs-real-life-schedules/",
-    "creator": "Rebecca Corgan",
-    "pubDate": "Sun, 22 Nov 2026 01:00:17 GMT",
-    "categories": [
-      "Polygon Lists",
-      "Dragon Quest 11: Echoes Of An Elusive Age",
-      "Bravely Default",
-      "Final Fantasy",
-      "Octopath Traveler",
-      "FANTASIAN Neo Dimension",
-      "Chrono Trigger"
-    ],
-    "description": "Busy schedule, long JRPG backlog? These eight games fit short sessions with chapter breaks, adjustable battles, and easy saves.",
-    "contentEncoded": "<p>It’s 9:15 on a Wednesday night. The dishes are done. You have about 45 minutes before bed, and you’re a JRPG fan (or you were, when you had more time). JRPGs tend to demand dozens of hours from players — and they can make it very difficult to pause, as some of them will interrupt you with a battle every few steps.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/octopath-traveler-switch-2.jpg",
-      "type": "image/jpeg",
-      "length": "969"
-    },
-    "decision": "keep",
-    "reason": "Game recommendations and feature; plausible click for JRPG interest.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-22T06:30:28.779Z"
-  },
-  {
-    "guid": "https://www.polygon.com/star-trek-movie-reboot-crimson-tide-training-day/",
-    "title": "Star Trek Reboot Officially Teased as Crimson Tide Meets Training Day Sci-Fi Thriller",
-    "link": "https://www.polygon.com/star-trek-movie-reboot-crimson-tide-training-day/",
-    "creator": "Elijah Gonzalez",
-    "pubDate": "Sun, 22 Nov 2026 00:40:17 GMT",
-    "categories": [
-      "Star Trek",
-      "Star Trek"
-    ],
-    "description": "The next Star Trek movie has writers and a strong pitch: Crimson Tide meets Training Day meets Starfleet.",
-    "contentEncoded": "<p>After more than a decade of waiting, it seems we may finally get a new theatrically released <a href=\"https://www.polygon.com/star-trek/\" target=\"_blank\">Star Trek</a><a href=\"http://polygon.com/movies\" target=\"_blank\">movie</a>. While dedicated Trekkies have heard that before, the directors of the only known Star Trek movie in development recently shared details about their project. The pair helming the <a href=\"https://www.polygon.com/star-trek-movie-new-setting-san-diego-comic-con/\" target=\"_blank\">new Trek film</a>, Jonathan Goldstein and John Francis Daley, broke down the movie's influences in <a href=\"https://www.inverse.com/entertainment/exclusive-new-star-trek-movie-writers-tease-dark-story-john-francis-daley-and-jonathan-goldstein\" target=\"_blank\">an interview with Inverse</a>.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/01/mcdsttr_ec059.jpg",
-      "type": "image/jpeg",
-      "length": "826"
-    },
-    "decision": "keep",
-    "reason": "Star Trek movie news announcement with real development details.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-22T06:30:28.779Z"
-  },
-  {
-    "guid": "https://www.polygon.com/dungeons-and-dragons-ravenloft-tv-show-netflix/",
-    "title": "New Dungeons & Dragons Live-Action Series Officially Replaces Netflix's Forgotten Realms",
-    "link": "https://www.polygon.com/dungeons-and-dragons-ravenloft-tv-show-netflix/",
-    "creator": "Sam Hill",
-    "pubDate": "Sat, 21 Nov 2026 23:34:17 GMT",
-    "categories": [
-      "TV",
-      "Dungeons & Dragons"
-    ],
-    "description": "Netflix’s new live-action Dungeons & Dragons series Ravenloft could bring the fan-favorite vampire Strahd to streaming.",
-    "contentEncoded": "<p>The Mists are apparently rolling into Netflix.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/ravenloft-coverart_annapodedworna-3.jpg",
-      "type": "image/jpeg",
-      "length": "2621"
-    },
-    "decision": "keep",
-    "reason": "D&D adaptation news with real substance and fantasy prestige project.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-21T23:45:21.965Z"
   }
 ]
