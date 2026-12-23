@@ -1,5 +1,48 @@
 [
   {
+    "guid": "https://www.polygon.com/clint-eastwood-dies-at-96/",
+    "title": "Hollywood Icon Clint Eastwood Dies at 96",
+    "link": "https://www.polygon.com/clint-eastwood-dies-at-96/",
+    "creator": "Francesco Cacciatore",
+    "pubDate": "Wed, 23 Dec 2026 09:41:11 GMT",
+    "categories": [
+      "News"
+    ],
+    "description": "The Academy Award-winning director and actor leaves behind a 70-year legacy.",
+    "contentEncoded": "<p>Award-winning actor and director Clint Eastwood died on Dec. 22 at the age of 96. After <span>getting his first break</span> in the popular Western TV series <em>Rawhide</em>, Eastwood became a Hollywood household name for his portrayal of tough-guy, lone-wolf characters in classics such as <em>Where Eagles Dare </em>and <em>Escape from Alcatraz</em>. Eastwood was instrumental in creating The Man with No Name, the antihero character he played in Sergio Leone's iconic Spaghetti Western trilogy: <em>A Fistful of Dollars</em>, <em>For a Few Dollars More</em>, and <em>The Good, the Bad and the Ugly</em>.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/screen-shot-2026-09-02-at-12-12-24-pm.jpg",
+      "type": "image/jpeg",
+      "length": "240"
+    },
+    "decision": "toss",
+    "reason": "Celebrity death news lacks gaming/horror/prestige film substance.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-23T10:49:30.399Z"
+  },
+  {
+    "guid": "https://www.polygon.com/the-family-man-nicolas-cage-christmas-movie/",
+    "title": "26 Years Later, Nic Cage’s 125-Minute Alt-Reality Christmas Movie Still Hits Hard",
+    "link": "https://www.polygon.com/the-family-man-nicolas-cage-christmas-movie/",
+    "creator": "Terry Terrones",
+    "pubDate": "Wed, 23 Dec 2026 09:00:17 GMT",
+    "categories": [
+      "What to Watch",
+      "Movies"
+    ],
+    "description": "Nicolas Cage and Téa Leoni make The Family Man an enduring Christmas classic about love, the road not taken, and second chances.",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/lost-the-constant-christmas-episode/\" target=\"_blank\">Christmas</a> movies have a habit of putting their protagonists through some fairly elaborate supernatural interventions. George Bailey gets a glimpse of a world in which he was never born, Ebenezer Scrooge gets a guided tour of his past, present, and future, and <a href=\"https://www.polygon.com/madden-film-nicolas-cage/\" target=\"_blank\">Nicolas Cage</a> gets a minivan and a job selling tires in New Jersey.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/family-man-nic-cage.webp",
+      "type": "image/jpeg",
+      "length": "1104"
+    },
+    "decision": "toss",
+    "reason": "Rule: streaming clickbait headline",
+    "decidedBy": "rule",
+    "firstSeen": "2026-12-23T10:49:30.399Z"
+  },
+  {
     "guid": "https://www.polygon.com/avengers-doomsday-who-dies-most-pointless-marvel-deaths/",
     "title": "5 Most Pointless Marvel Character Deaths in ‘Avengers: Doomsday,’ Ranked From Bad to Worst",
     "link": "https://www.polygon.com/avengers-doomsday-who-dies-most-pointless-marvel-deaths/",
@@ -13038,48 +13081,5 @@
     "reason": "Rule: category \"Guides\"",
     "decidedBy": "rule",
     "firstSeen": "2026-11-23T21:59:27.908Z"
-  },
-  {
-    "guid": "https://www.polygon.com/rerun-peanuts/",
-    "title": "32 Years Later, The Best 'Peanuts' Rerun Comic Strip Is Still an All-Time Classic",
-    "link": "https://www.polygon.com/rerun-peanuts/",
-    "creator": "Thomas Hindmarch",
-    "pubDate": "Mon, 23 Nov 2026 09:00:17 GMT",
-    "categories": [
-      "Analysis",
-      "comic strip"
-    ],
-    "description": "He just got here and he's already confused",
-    "contentEncoded": "<p>Every comic strip has an evolutionary arc. Every cartoonist changes their style over time as they hone their craft, develop their sense of humor shifts, master their particular style, and/or pander to their audience. Sometimes an early character may all but <a href=\"https://www.polygon.com/forgotten-peanuts-characters/\" target=\"_blank\">disappear from the comic</a>, or some incidental member of the cast may take up the spotlight. It's part of the fun of going on archive binges, whether it's old newspaper comics or long-running web series. Comics are living things, and few of them stay in the places where they started.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/rerun-van-pelt-snoopy-i-want-a-dog-for-christmas-charlie-brown.jpg",
-      "type": "image/jpeg",
-      "length": "65"
-    },
-    "decision": "toss",
-    "reason": "Nostalgia retrospective about old comic strip, matches toss pattern.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-23T09:41:49.561Z"
-  },
-  {
-    "guid": "https://www.polygon.com/clair-obscur-expedition-33-painted-symphony-2027-dates-locations/",
-    "title": "Clair Obscur: Expedition 33 ‘A Painted Symphony’ Officially Returns in 2027",
-    "link": "https://www.polygon.com/clair-obscur-expedition-33-painted-symphony-2027-dates-locations/",
-    "creator": "Willa Rowe",
-    "pubDate": "Mon, 23 Nov 2026 04:06:17 GMT",
-    "categories": [
-      "News"
-    ],
-    "description": "Clair Obscur: Expedition 33's acclaimed Painted Symphony concert series is getting a world tour in 2027",
-    "contentEncoded": "<p>Following a sold-out European tour earlier this year, <a href=\"https://apaintedsymphony.expedition33.com/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">A Painted Symphony</a> is coming back in 2027 with even more dates and locations. The concert series for<em><a href=\"https://www.polygon.com/review/563522/clair-obscur-expedition-33-review-ps5-pc-xbox/\" target=\"_blank\">Clair Obscur: Expedition 33</a></em> will get an encore performance next year with a global tour including the first ever performances in North America. The world tour was announced today with tickets going on sale Sept. 15. It will include Europe, the United Kingdom, and the United States. Fans in Asia, Africa, Australia, and South America are out of luck this time around.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/clair-obscur-expedition-33-esquie.jpg",
-      "type": "image/jpeg",
-      "length": "693"
-    },
-    "decision": "keep",
-    "reason": "Game news/update about acclaimed Clair Obscur project.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-23T09:41:49.561Z"
   }
 ]
