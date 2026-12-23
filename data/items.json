@@ -1,5 +1,192 @@
 [
   {
+    "guid": "https://www.polygon.com/clint-eastwood-inspired-pop-culture-characters/",
+    "title": "5 Beloved Pop Culture Characters Who Wouldn’t Exist Without Clint Eastwood",
+    "link": "https://www.polygon.com/clint-eastwood-inspired-pop-culture-characters/",
+    "creator": "Brian VanHooker",
+    "pubDate": "Wed, 23 Dec 2026 21:30:29 GMT",
+    "categories": [
+      "Polygon Lists",
+      "Star Wars",
+      "Judge Dredd",
+      "Movies",
+      "Teenage Mutant Ninja Turtles",
+      "Dirty Harry",
+      "A Fistful of Dollars",
+      "For A Few Dollars More"
+    ],
+    "description": "From Boba Fett to Judge Dredd, these five iconic pop culture characters drew inspiration from Clint Eastwood.",
+    "contentEncoded": "<p>In light of <a href=\"https://www.polygon.com/clint-eastwood-hang-em-high-streaming-free-youtube/\" target=\"_blank\">Clint Eastwood</a>’s death at <a href=\"https://www.polygon.com/clint-eastwood-dies-at-96/\" target=\"_blank\">age 96</a>, everyone is looking back on <span>the great movies he directed and the roles he played</span> over his incredibly long career. I’m doing that too, <span>and I’m excited to revisit</span><em>Unforgiven</em> later today, even if it isn’t exactly festive viewing. <span>Like few <a href=\"https://www.polygon.com/movies/\" target=\"_blank\">movie</a> stars today, Eastwood had a singular persona</span> that was evident in the characters he played and <span>his real-life demeanor</span>. There was no mistaking a Clint Eastwood character for one played by anyone else. That’s part of the reason he became an icon — there was just no one like him.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/screen-shot-2026-09-11-at-10-20-44-am.jpg",
+      "type": "image/jpeg",
+      "length": "164"
+    },
+    "decision": "toss",
+    "reason": "Nostalgia retrospective about pop culture influences; not substantive enough.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-23T22:48:18.099Z"
+  },
+  {
+    "guid": "https://www.polygon.com/avengers-doomsday-offscreen-moments/",
+    "title": "5 Huge Marvel Moments ‘Avengers: Doomsday’ Never Bothered to Show Us",
+    "link": "https://www.polygon.com/avengers-doomsday-offscreen-moments/",
+    "creator": "Brian VanHooker",
+    "pubDate": "Wed, 23 Dec 2026 21:01:17 GMT",
+    "categories": [
+      "Polygon Lists",
+      "Avengers: Doomsday",
+      "Marvel",
+      "Movies"
+    ],
+    "description": "Avengers: Doomsday featured many offscreen developments that we should have seen in the movie. These are the top five",
+    "contentEncoded": "<p>At the end of 2019’s <a href=\"https://www.polygon.com/marvel/\" target=\"_blank\"><em>Avengers: Endgame</em></a>, Steve Rogers (Chris Evans) heads out on his journey to return the Infinity Stones (and Mjolnir) that he and the other Avengers fetched throughout time. But a moment later, an <span>elderly Steve</span> appears and gives Sam Wilson (Anthony Mackie) the Captain America shield. <span>The film’s ending</span> confirms that Steve remained in the past to be with Peggy Carter (Hayley Atwell). Ever since then, fans have been <a href=\"https://www.reddit.com/r/marvelstudios/comments/nx66p1/how_did_captain_america_actually_return_the/\" target=\"_blank\">wishing</a> we could have actually sees Steve return those stones — especially the Soul Stone — as it had been guarded by his old enemy <a href=\"https://www.polygon.com/ross-marquand-red-skull-captain-america-infinity-stones-pitch/\" target=\"_blank\">Red Skull (Ross Marquand)</a>.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-23-at-8-54-54-am.jpg",
+      "type": "image/jpeg",
+      "length": "1610"
+    },
+    "decision": "toss",
+    "reason": "Marvel franchise churn; big-franchise explainer and fan speculation.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-23T22:48:18.099Z"
+  },
+  {
+    "guid": "https://www.polygon.com/gta-6-travis-scott-burn-this-shit-down-full-music-video-mv-manni-perez-lucia/",
+    "title": "GTA 6's Lucia and Travis Scott Just Gave Fans a Taste of a GTA Movie",
+    "link": "https://www.polygon.com/gta-6-travis-scott-burn-this-shit-down-full-music-video-mv-manni-perez-lucia/",
+    "creator": "Patricia Hernandez",
+    "pubDate": "Wed, 23 Dec 2026 20:47:27 GMT",
+    "categories": [
+      "News",
+      "Grand Theft Auto",
+      "Grand Theft Auto 6"
+    ],
+    "description": "Manni Perez assumes the role of GTA 6's Lucia for the ‘Burn This Shit Down’ MV",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/gta-grand-theft-auto/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> actors <a href=\"https://www.polygon.com/gta-6-manni-perez-lucia-caminos-actor-who-is-instagram-live-money/\" target=\"_blank\">Manni Perez</a> and <a href=\"https://www.polygon.com/gta-6-are-jason-lucia-dating-manni-perez-dylan-rourke-tga-2026/\" target=\"_blank\">Dylan Rourke</a> became <a href=\"https://www.polygon.com/gta-6-lucia-manni-perez-actor-tga-2026-best-performance/\" target=\"_blank\">a sensation this year,</a><span>so you'd think a <em>GTA 6</em> movie would be a given.</span> So far, despite apparent opportunities to do so, it sounds like Rockstar is <em>not </em>interested in expanding its open-world franchise into a new medium. That's too bad, because Travis Scott's new music video just proved a <em>GTA 6</em> movie would kick ass.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/manni.JPG",
+      "type": "image/jpeg",
+      "length": "79"
+    },
+    "decision": "keep",
+    "reason": "GTA 6 news with real game-to-media adaptation content.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-23T22:48:18.099Z"
+  },
+  {
+    "guid": "https://www.polygon.com/fortnite-lord-of-the-rings-lotr-release-date-leak/",
+    "title": "The Lord of the Rings Officially Heads to Fortnite in New Year's Event",
+    "link": "https://www.polygon.com/fortnite-lord-of-the-rings-lotr-release-date-leak/",
+    "creator": "Ashely Claudino",
+    "pubDate": "Wed, 23 Dec 2026 20:39:12 GMT",
+    "categories": [
+      "Gaming",
+      "Fortnite"
+    ],
+    "description": "Leakers have dug into Fortnite game files and uncovered that the Lord of the Rings collab will begin with the New Year’s countdown.",
+    "contentEncoded": "<p>Epic Games is on its winter break, which means there will be no more <a href=\"https://www.polygon.com/fortnite/\" target=\"_blank\"><em>Fortnite</em></a> updates until 2027. But the developers have added plenty of content to <em>Fortnite</em> to keep players busy until their return. As a result, the last set of leaks, which were uncovered with the <a href=\"https://www.polygon.com/fortnite-winterfest-2026-update-free-skins/\" target=\"_blank\">release of the <em>Fortnite</em> Winterfest update</a>, was particularly juicy. Among the leaks was a <a href=\"https://www.polygon.com/fortnite-the-lord-of-the-rings-lotr-collab-leak/\" target=\"_blank\">collaboration with The Lord of the Rings</a>.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22149022/two_towers_4k_eye_of_sauron.jpg",
+      "type": "image/jpeg",
+      "length": "206275"
+    },
+    "decision": "keep",
+    "reason": "Game news: Fortnite crossover announcement and release details.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-23T22:48:18.099Z"
+  },
+  {
+    "guid": "https://www.polygon.com/cairn-original-prototype/",
+    "title": "One of 2026's Best Video Games Succeeded by Ignoring What Everyone Thought It Needed",
+    "link": "https://www.polygon.com/cairn-original-prototype/",
+    "creator": "Matt Patches",
+    "pubDate": "Wed, 23 Dec 2026 20:30:17 GMT",
+    "categories": [
+      "Interview",
+      "Cairn"
+    ],
+    "description": "The Game Bakers know how lucky they are to have made Cairn on their own terms.",
+    "contentEncoded": "<p>That singular vision helped make <em>Cairn</em> one of the year's most distinctive games, earning it the No. 9 spot on Polygon's 2026 Game of the Year list. But it wasn't necessarily an easy sell, even to people who understood what the studio was trying to accomplish.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/5_rucksack_blogpost_rappel-1-1024x576.png",
+      "type": "image/jpeg",
+      "length": "112"
+    },
+    "decision": "keep",
+    "reason": "Game interview and design analysis about acclaimed 2026 game.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-23T22:48:18.099Z"
+  },
+  {
+    "guid": "https://www.polygon.com/gta-6-four-horses-mystery-monument-leonidan-supremacy/",
+    "title": "Four horses mystery walkthrough in GTA 6",
+    "link": "https://www.polygon.com/gta-6-four-horses-mystery-monument-leonidan-supremacy/",
+    "creator": "Paulo Kawanishi",
+    "pubDate": "Wed, 23 Dec 2026 19:23:08 GMT",
+    "categories": [
+      "Guides",
+      "Grand Theft Auto 6"
+    ],
+    "description": "Here's how to complete the four horses mystery in GTA 6 and where to find the clues to solve it.",
+    "contentEncoded": "<p>The <strong>four horses mystery</strong> in <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> is connected to the Monument of Leonidan Supremacy, a point of interest that you can visit north of Port Gellhorn. Although the statues might seem like a regular celebratory building, they hide a secret in plain sight that can lead you to the meeting spot of a secret cult and a special reward. However, be warned: by following the breadcrumb trail that leads to the conclusion of this mystery, you will end up with more questions than answers.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_horsesmystery_lead2.jpg",
+      "type": "image/jpeg",
+      "length": "189"
+    },
+    "decision": "toss",
+    "reason": "Rule: category \"Guides\"",
+    "decidedBy": "rule",
+    "firstSeen": "2026-12-23T22:48:18.099Z"
+  },
+  {
+    "guid": "https://www.polygon.com/avengers-secret-wars-2027-release-date-delay-russo-brothers/",
+    "title": "Avengers: Doomsday Directors Officially Address Worries Secret Wars Could Be Delayed",
+    "link": "https://www.polygon.com/avengers-secret-wars-2027-release-date-delay-russo-brothers/",
+    "creator": "Michael McWhertor",
+    "pubDate": "Wed, 23 Dec 2026 19:12:55 GMT",
+    "categories": [
+      "Marvel",
+      "Avengers: Secret Wars",
+      "Avengers: Doomsday"
+    ],
+    "description": "Joe and Anthony Russo say Avengers: Secret Wars is on track for a 2027 release, addressing rumors and worries about a potential delay.",
+    "contentEncoded": "<p>Now that <a href=\"https://www.polygon.com/avengers-doomsday/\" target=\"_blank\"><em>Avengers: Doomsday</em></a> has arrived in movie theaters — and already <a href=\"https://www.polygon.com/avengers-doosmday-1-billion-box-office/\" target=\"_blank\">earned more than $1 billion at the global box office</a> — Marvel fans are turning their attention to what's next: 2027's <a href=\"https://www.polygon.com/avengers-secret-wars/\" target=\"_blank\"><em>Avengers: Secret Wars</em></a>. One of the biggest questions about <em>Secret Wars</em> is whether <a href=\"http://polygon.com/marvel\" target=\"_blank\">Marvel Studios</a> and directors Joe and Anthony Russo can actually deliver the follow-up to <em>Doomsday</em> in just one year. After all, the Russos say that <a href=\"https://www.polygon.com/avengers-secret-wars-officially-reveals-when-it-will-begin-filming/\" target=\"_blank\"><em>Secret Wars</em> hasn't actually started filming</a>. </p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/secret-wars-alex-ross.jpg",
+      "type": "image/jpeg",
+      "length": "738"
+    },
+    "decision": "toss",
+    "reason": "Marvel franchise gossip and production speculation.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-23T22:48:18.099Z"
+  },
+  {
+    "guid": "https://www.polygon.com/zelda-movie-trailer-heros-shade-master-sword-fight-twilight-princess/",
+    "title": "The 'Zelda' Movie Could Finally Settle a 20-Year-Old Debate About Twilight Princess",
+    "link": "https://www.polygon.com/zelda-movie-trailer-heros-shade-master-sword-fight-twilight-princess/",
+    "creator": "Patricia Hernandez",
+    "pubDate": "Wed, 23 Dec 2026 18:38:43 GMT",
+    "categories": [
+      "Analysis",
+      "The Legend of Zelda",
+      "The Legend of Zelda"
+    ],
+    "description": "Zelda fans have spent decades arguing about a character in Twilight Princess, and Nintendo's 2027 movie may finally settle the debate",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/legend-of-zelda-movie-first-trailer-nintendo/\" target=\"_blank\">The first trailer</a> for <a href=\"https://www.polygon.com/zelda/\" target=\"_blank\">Nintendo</a>'s Zelda movie makes it clear that the film will take <a href=\"https://www.polygon.com/the-legend-of-zelda-movie-trailer-breakdown/\" target=\"_blank\">heavy inspiration from <em>The Legend of Zelda: Breath of the Wild</em>,</a> but there are some unexpected nods to other games in the franchise as well. One of these potential references happens near the end of the trailer, and its appearance is already causing some debate within the fandom.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/link2.JPG",
+      "type": "image/jpeg",
+      "length": "119"
+    },
+    "decision": "keep",
+    "reason": "Game-to-film adaptation analysis about Zelda movie.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-23T22:48:18.099Z"
+  },
+  {
     "guid": "https://www.polygon.com/3-body-problem-season-2-full-trailer/",
     "title": "Netflix’s Sci-Fi Blockbuster Officially Returns With Massive Time Skip in Season 2 Trailer",
     "link": "https://www.polygon.com/3-body-problem-season-2-full-trailer/",
@@ -13066,231 +13253,5 @@
     "reason": "Rule: category \"Guides\"",
     "decidedBy": "rule",
     "firstSeen": "2026-11-24T05:53:56.905Z"
-  },
-  {
-    "guid": "https://www.polygon.com/steam-awards-2026-game-of-the-year-nominations/",
-    "title": "Steam Officially Launches Its 2026 Game of the Year Awards Voting",
-    "link": "https://www.polygon.com/steam-awards-2026-game-of-the-year-nominations/",
-    "creator": "Michael McWhertor",
-    "pubDate": "Mon, 23 Nov 2026 21:48:05 GMT",
-    "categories": [
-      "News",
-      "Steam"
-    ],
-    "description": "The Steam Awards nominations are now live, letting Steam users vote on the best games of 2026.",
-    "contentEncoded": "<p>The Golden Joysticks has already <a href=\"https://www.polygon.com/golden-joystick-awards-2026-all-winners-game-of-the-year/\" target=\"_blank\">weighed in on 2026's Game of the Year</a> and <a href=\"https://www.polygon.com/game-awards-2026-nominees-list-game-of-the-year/\" target=\"_blank\">The Game Awards has revealed its nominees</a> for this year's best of the best. But one awards ceremony stands apart from the typical Game of the Year awards contest: the <a href=\"http://polygon.com/tag/steam\" target=\"_blank\">Steam</a> Awards.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22688609/InkeeWang_210625_ecl1087_Steam_0001.jpg",
-      "type": "image/jpeg",
-      "length": "12383146"
-    },
-    "decision": "keep",
-    "reason": "Video game news about major gaming awards and nominations.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-23T21:59:27.908Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-vicki-chapter-2-girls-trip/",
-    "title": "Goodbye, Mandy: GTA 6 Players Are Already Obsessed With Someone Else",
-    "link": "https://www.polygon.com/gta-6-vicki-chapter-2-girls-trip/",
-    "creator": "Austin Manchester",
-    "pubDate": "Mon, 23 Nov 2026 21:29:19 GMT",
-    "categories": [
-      "News",
-      "Grand Theft Auto",
-      "Grand Theft Auto 6",
-      "xbox",
-      "PlayStation"
-    ],
-    "description": "Grand Theft Auto 6 fans were obsessed with Mandy in Chapter 1, and have now moved on to obsessing over Vicki in Chapter 2.",
-    "contentEncoded": "<p>As <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> began releasing around the world last week, players quickly became <a href=\"https://www.polygon.com/gta-6-mandy-who-is-pipework-mission-lucia-jason-chapter-reddit/\" target=\"_blank\">obsessed with Mandy</a>. She's a neighbor of Jason's who tries to seduce the himbo while he fixes her sink. (And she is <a href=\"https://www.gamespot.com/articles/gta-6s-mandy-could-be-hiding-a-killer-secret/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">totally not a serial killer</a>, no way, why would you ask?) Mandy shows up early in <em>GTA 6</em>. But as more players advance in the game, they're becoming obsessed with a new character: Vicki, a standout character from Chapter 2.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/lucia_caminos_06.jpg",
-      "type": "image/jpeg",
-      "length": "460"
-    },
-    "decision": "keep",
-    "reason": "GTA 6 game news about player reactions and content.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-23T21:59:27.908Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-playable-video-games-ranked/",
-    "title": "Every Playable Video Game in GTA 6, Ranked Worst to Best",
-    "link": "https://www.polygon.com/gta-6-playable-video-games-ranked/",
-    "creator": "Giovanni Colantonio",
-    "pubDate": "Mon, 23 Nov 2026 21:04:57 GMT",
-    "categories": [
-      "Polygon Lists",
-      "Grand Theft Auto 6"
-    ],
-    "description": "Grand Theft Auto 6 features four playable video games within the game. Here's how they stack up.",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/gta-6-review/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> is so big that it’s actually five games in one. Like previous games in the series, there are several games-within-the-game that you can play while hanging out in Leonida. These aren’t just quick arcade games that you can play for a few minutes, but full-on console games that are actually pretty fun in their own right.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-lucia-arcade-cabinet.jpg",
-      "type": "image/jpeg",
-      "length": "552"
-    },
-    "decision": "toss",
-    "reason": "Ranking/list article; similar to tier lists, not substantive analysis.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-23T21:59:27.908Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-dealers-choice-pure-cut-explained/",
-    "title": "'Dealer's Choice' mission choices and outcomes in GTA 6",
-    "link": "https://www.polygon.com/gta-6-dealers-choice-pure-cut-explained/",
-    "creator": "Marloes Valentina Stella",
-    "pubDate": "Mon, 23 Nov 2026 20:57:33 GMT",
-    "categories": [
-      "Guides",
-      "Grand Theft Auto 6"
-    ],
-    "description": "'Dealer's Choice' is a mission in GTA 6 that makes you choose between pure or cut substances. Here are the 'Dealer's Choice' outcomes explained.",
-    "contentEncoded": "<p>Choosing between <strong>pure or cut drugs</strong> in <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> is tough; on the one hand, it'll be nice to make extra money… But on the other hand, shady dealings often end in shootouts. More than other <em>GTA 6</em> missions, the \"Dealer's Choice\" mission in Chapter 3 has a \"best\" and a \"worst\" way to handle things.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta6-dealers-choice-cut-pure-4.jpg",
-      "type": "image/jpeg",
-      "length": "2513"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-23T21:59:27.908Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-silent-hill-hotel-easter-egg-location-marbelle-hotel-safe/",
-    "title": "Where to find the Silent Hill hotel in GTA 6",
-    "link": "https://www.polygon.com/gta-6-silent-hill-hotel-easter-egg-location-marbelle-hotel-safe/",
-    "creator": "Paulo Kawanishi",
-    "pubDate": "Mon, 23 Nov 2026 20:26:31 GMT",
-    "categories": [
-      "Guides",
-      "Grand Theft Auto 6"
-    ],
-    "description": "Here's where to find the Silent Hill hotel in GTA 6, and how to open the safe inside the haunted Marbelle Hotel",
-    "contentEncoded": "<p>The <strong>Silent Hill hotel</strong> is one of the secrets you can stumble upon in <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a>. Like the meeting with <a href=\"https://www.polygon.com/gta-6-hell-event-port-hellhorn-circles-of-hell-hellspawn-comshot/\" target=\"_blank\">Dave and Beelzebub</a>, you can miss the chance to enter this specific hotel and experience the creepy event that takes place inside. From the outside, it looks like a regular building, but after you visit this place, Leonida will literally change for a while. Besides, there's a safe waiting for you to open and a unique reward to collect.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta6_guide_silenthill_lead.jpg",
-      "type": "image/jpeg",
-      "length": "287"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-23T21:59:27.908Z"
-  },
-  {
-    "guid": "https://www.polygon.com/live-action-naruto-movie-cast-hiroyuki-sanada/",
-    "title": "Naruto Movie Officially Casts Fan-favorite Actor for Key Role",
-    "link": "https://www.polygon.com/live-action-naruto-movie-cast-hiroyuki-sanada/",
-    "creator": "Austin Manchester",
-    "pubDate": "Mon, 23 Nov 2026 19:53:45 GMT",
-    "categories": [
-      "News",
-      "Anime",
-      "Movies",
-      "Naruto - Live Action"
-    ],
-    "description": "Hiroyuki Sanada has been cast in the live-action Naruto movie from Spider-Man: Brand New Day director Destin Daniel Cretton.",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/spider-man-brand-new-day/\" target=\"_blank\"><em>Spider-Man: Brand New Day</em></a> director Destin Daniel Cretton is gearing up for his next live-action adaptation of an iconic franchise. He's writing and directing a live-action Naruto movie, and is in the process of casting an important role.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/naruto-free-pluto.jpg",
-      "type": "image/jpeg",
-      "length": "254"
-    },
-    "decision": "toss",
-    "reason": "Naruto anime adaptation casting news; anime excluded from interests.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-23T21:59:27.908Z"
-  },
-  {
-    "guid": "https://www.polygon.com/steven-spielberg-western-the-heart-in-winter-cast/",
-    "title": "Steven Spielberg Officially Takes On a New Genre for Next Movie",
-    "link": "https://www.polygon.com/steven-spielberg-western-the-heart-in-winter-cast/",
-    "creator": "Sam Hill",
-    "pubDate": "Mon, 23 Nov 2026 19:43:16 GMT",
-    "categories": [
-      "Movies",
-      "Disclosure Day"
-    ],
-    "description": "Steven Spielberg’s first Western, The Heart in Winter, has assembled a star-studded cast and is targeting a 2028 release.",
-    "contentEncoded": "<p>Steven Spielberg is finally getting his chance to make a Western, and he's bringing some serious star power along for the ride. The legendary filmmaker is developing an adaptation of <em>The Heart in Winter</em>, with Jessie Buckley (<em>Hamnet</em>), Cillian Murphy (<a href=\"https://www.polygon.com/godzilla-minus-zero-christopher-nolan-oppenheimer-nuclear-war/\" target=\"_blank\"><em>Oppenheimer</em></a>), and Mark Rylance (<em>Bridge of Spies</em>) set to star.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/steven_spielberg_-36057844341.jpg",
-      "type": "image/jpeg",
-      "length": "7690"
-    },
-    "decision": "keep",
-    "reason": "Prestige film project from renowned director with substance.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-23T21:59:27.908Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-hacker-released-prison-sentence/",
-    "title": "GTA 6 Hacker Officially Walks Free After Judge's Final Warning",
-    "link": "https://www.polygon.com/gta-6-hacker-released-prison-sentence/",
-    "creator": "Sam Hill",
-    "pubDate": "Mon, 23 Nov 2026 19:32:22 GMT",
-    "categories": [
-      "Gaming",
-      "Grand Theft Auto 6",
-      "Grand Theft Auto"
-    ],
-    "description": "Arion Kurtaj, the hacker behind the 2022 GTA 6 leak, walks free after sentencing, with restrictions on his online activity.",
-    "contentEncoded": "<p>The man responsible for one of the biggest <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> leaks is finally out of prison, and the judge had one very simple message for him: Don't do it again, mister.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/jasonrob.jpg",
-      "type": "image/jpeg",
-      "length": "302"
-    },
-    "decision": "keep",
-    "reason": "GTA 6 business/industry news with real substance.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-23T21:59:27.908Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-ufo-dream-house-location-where-to-find-grand-theft-auto/",
-    "title": "Where to find the UFO dream house in GTA 6",
-    "link": "https://www.polygon.com/gta-6-ufo-dream-house-location-where-to-find-grand-theft-auto/",
-    "creator": "Ford James",
-    "pubDate": "Mon, 23 Nov 2026 19:15:49 GMT",
-    "categories": [
-      "Guides",
-      "Grand Theft Auto 6"
-    ],
-    "description": "This guide explains where to find the house that is depicted on planet Earth during the UFO dream sequence in GTA 6.",
-    "contentEncoded": "<p>If you're looking for the <strong>UFO dream house location in </strong><a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><strong><em>Grand Theft Auto 6</em></strong></a>, that means you've already seen the UFO itself once. This unmarked optional mission begins when you investigate an abandoned car at the side of the road, follow a trail of clothes strewn on the floor, then discover a woman in a rather unfortunate situation, being beamed up into the sky. The next time you go to sleep, a concerning dream sequence happens, with one part of it showing somewhere in Leonida depicted onto what is supposed to be planet Earth.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-ufo-dream-house-location-header.jpg",
-      "type": "image/jpeg",
-      "length": "126240"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-23T21:59:27.908Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-dubious-provenance-should-you-give-halifax-statue-trust-spare/",
-    "title": "Should you give the statue to Benedict Halifax during 'Dubious Provenance' in GTA 6?",
-    "link": "https://www.polygon.com/gta-6-dubious-provenance-should-you-give-halifax-statue-trust-spare/",
-    "creator": "Marloes Valentina Stella",
-    "pubDate": "Mon, 23 Nov 2026 19:10:02 GMT",
-    "categories": [
-      "Guides",
-      "Grand Theft Auto 6"
-    ],
-    "description": "Here's what happens if you give or withhold the statue from Benedict Halifax in GTA 6, as well as how to deal with him later on in the mission.",
-    "contentEncoded": "<p><strong>Giving the statue to Halifax</strong> during the <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> \"Dubious Provenance\" mission may not seem like the wisest choice, but don't be too quick to decide. In this <em>GTA 6</em> mission, one choice is more rewarding and more time-efficient than the other.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta6-dubious-provenance-give-halifax-statue-1.jpg",
-      "type": "image/jpeg",
-      "length": "2794"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-23T21:59:27.908Z"
   }
 ]
