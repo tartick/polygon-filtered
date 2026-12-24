@@ -6,7 +6,19 @@
     <description>Polygon.com minus the shovelware.</description>
     <atom:link href="https://tartick.github.io/polygon-filtered/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-US</language>
-    <lastBuildDate>Wed, 23 Dec 2026 20:47:27 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:00:17 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[GTA 6’s most unlikely rival didn’t even exist when it challenged Rockstar]]></title>
+      <link>https://www.polygon.com/volvys-adventure-reslimed-gta-6-gag-devolver-digital/</link>
+      <guid isPermaLink="true">https://www.polygon.com/volvys-adventure-reslimed-gta-6-gag-devolver-digital/</guid>
+      <dc:creator><![CDATA[Matt Patches]]></dc:creator>
+      <pubDate>Thu, 24 Dec 2026 01:00:17 GMT</pubDate>
+      <category><![CDATA[Interview]]></category>
+      <category><![CDATA[Grand Theft Auto 6]]></category>
+      <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/volvy.jpg" length="203" type="image/jpeg"/>
+      <description><![CDATA[Volvy's Adventure: Reslimed started as a Devolver Digital joke tweet that went head to head with Grand Theft Auto 6's historic release date.]]></description>
+      <content:encoded><![CDATA[<p>Let’s say, instead of being the “remaster of the original remake of the unreleased action-platformer starring the most famous video game mascot of all time,” that <a href="https://store.steampowered.com/app/4523120/Volvys_Adventure_Reslimed/" target="_blank"><em>Volvy’s Adventure: Reslimed</em></a> was a tremendous gag that also happened to be one of the year’s slickest retro platformers. Let’s just <em>say</em> that was the case.</p>]]></content:encoded>
+    </item>
     <item>
       <title><![CDATA[GTA 6's Lucia and Travis Scott Just Gave Fans a Taste of a GTA Movie]]></title>
       <link>https://www.polygon.com/gta-6-travis-scott-burn-this-shit-down-full-music-video-mv-manni-perez-lucia/</link>
@@ -636,18 +648,6 @@
       <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/murals-campfire.jpg" length="363" type="image/jpeg"/>
       <description><![CDATA[Dlala Studios, developer of Murals, offers advice on marketing games on Steam and in the face of big releases like GTA 6 and Hollow Knight: Silksong]]></description>
       <content:encoded><![CDATA[<p>It's been brought to the forefront by the recent release of <em>Grand Theft Auto 6</em>, which sent games of every kind scattering from prime October and November dates either forward into September or back in 2027. Sometimes, planners don't have <span>the luxury of advance warning</span>; when <em>Hollow Knight: Silksong</em>'s September 2025 release date was announced with just a couple of weeks' notice, it <a href="https://www.polygon.com/hollow-knight-silksong-release-date-indie-games/" target="_blank">played havoc with the plans of other indie games</a>. Some developers moved their titles; others couldn't. But there's a wider crisis of discoverability, with over 20,000 games released on Steam in 2025, and over 30,000 in 2026.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[Crimson Desert Franchise Could Expand Beyond Games Says Insider]]></title>
-      <link>https://www.polygon.com/crimson-desert-sequel-future/</link>
-      <guid isPermaLink="true">https://www.polygon.com/crimson-desert-sequel-future/</guid>
-      <dc:creator><![CDATA[Matt Patches]]></dc:creator>
-      <pubDate>Sat, 19 Dec 2026 15:00:17 GMT</pubDate>
-      <category><![CDATA[Interview]]></category>
-      <category><![CDATA[Crimson Desert]]></category>
-      <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/crimson-desert-writing.jpg" length="1316" type="image/jpeg"/>
-      <description><![CDATA[While Pearl Abyss isn't ready to announce Crimson Desert 2, expect more updates in 2027 and potential spinoffs]]></description>
-      <content:encoded><![CDATA[<p>The team at Pearl Abyss has spent much of 2026 expanding the already-epic scale they debuted in <em><a href="https://www.polygon.com/game/crimson-desert/40719/" target="_blank">Crimson Desert</a></em>in March. The South Korean team has pushed out a steady stream of updates since the March 19 launch date, including new story content, dialogue, cutscenes, and gameplay features. No one was surprised when the studio nabbed a Game Awards nomination for Best Community Support, and fewer were surprised <a href="https://www.polygon.com/the-game-awards-2026-all-winners/" target="_blank">when it won earlier in December</a>. But the developer may have even bigger ambitions for the open-world adventure.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>

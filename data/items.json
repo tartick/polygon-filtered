@@ -1,5 +1,51 @@
 [
   {
+    "guid": "https://www.polygon.com/volvys-adventure-reslimed-gta-6-gag-devolver-digital/",
+    "title": "GTA 6’s most unlikely rival didn’t even exist when it challenged Rockstar",
+    "link": "https://www.polygon.com/volvys-adventure-reslimed-gta-6-gag-devolver-digital/",
+    "creator": "Matt Patches",
+    "pubDate": "Thu, 24 Dec 2026 01:00:17 GMT",
+    "categories": [
+      "Interview",
+      "Grand Theft Auto 6"
+    ],
+    "description": "Volvy's Adventure: Reslimed started as a Devolver Digital joke tweet that went head to head with Grand Theft Auto 6's historic release date.",
+    "contentEncoded": "<p>Let’s say, instead of being the “remaster of the original remake of the unreleased action-platformer starring the most famous video game mascot of all time,” that <a href=\"https://store.steampowered.com/app/4523120/Volvys_Adventure_Reslimed/\" target=\"_blank\"><em>Volvy’s Adventure: Reslimed</em></a> was a tremendous gag that also happened to be one of the year’s slickest retro platformers. Let’s just <em>say</em> that was the case.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/volvy.jpg",
+      "type": "image/jpeg",
+      "length": "203"
+    },
+    "decision": "keep",
+    "reason": "GTA 6 news and game release context story.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-24T03:08:11.448Z"
+  },
+  {
+    "guid": "https://www.polygon.com/avengers-doomsday-ending-steve-rogers-mjolnir-worthy/",
+    "title": "‘Avengers: Doomsday’ Ends With an Overlooked Mystery About Steve Rogers",
+    "link": "https://www.polygon.com/avengers-doomsday-ending-steve-rogers-mjolnir-worthy/",
+    "creator": "Brian VanHooker",
+    "pubDate": "Thu, 24 Dec 2026 01:00:17 GMT",
+    "categories": [
+      "Analysis",
+      "Avengers: Doomsday",
+      "Marvel",
+      "Movies"
+    ],
+    "description": "In Avengers: Doomsday, Steve Rogers loses the ability to wield Thor’s hammer, Mjolnir. Let's explore what's really happening.",
+    "contentEncoded": "<p>In 2019, while watching <a href=\"https://www.polygon.com/2019/4/24/18514117/avengers-endgame-review-after-credits-spoilers-box-office-easter-eggs/\" target=\"_blank\"><em>Avengers: Endgame</em></a>, audiences saw <span>what may have been the most triumphant moment</span> in the history of the <a href=\"https://www.polygon.com/marvel/\" target=\"_blank\">Marvel Cinematic Universe</a>. During the final fight between the Avengers and Thanos, Steve Rogers (Chris Evans) summons Thor’s hammer, <a href=\"https://www.polygon.com/2019/4/29/18412725/avengers-thor-hammer-mjolnir-endgame-captain-america-asgardians-jane-mcu/\" target=\"_blank\">Mjolnir</a>. <span>The moment helped save Thor (Chris Hemsworth), and it proved</span> something that many fans had been saying since <span>various Avengers tried to lift the hammer</span> in <a href=\"https://www.polygon.com/2015/5/1/8523973/avengers-age-of-ultron-review/\" target=\"_blank\"><em>Avengers: Age of Ultron</em></a>: that Steve Rogers is, indeed, worthy.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/steve-rogers-holding-mjolnir-in-avengers-doomsday.avif",
+      "type": "image/jpeg",
+      "length": "75"
+    },
+    "decision": "toss",
+    "reason": "Big-franchise Marvel churn: ending explainers and character analysis.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-24T03:08:11.448Z"
+  },
+  {
     "guid": "https://www.polygon.com/clint-eastwood-inspired-pop-culture-characters/",
     "title": "5 Beloved Pop Culture Characters Who Wouldn’t Exist Without Clint Eastwood",
     "link": "https://www.polygon.com/clint-eastwood-inspired-pop-culture-characters/",
@@ -13118,140 +13164,6 @@
     "decision": "toss",
     "reason": "Streaming departure notice; James Cameron prestige doesn't override this format.",
     "decidedBy": "claude",
-    "firstSeen": "2026-11-24T05:53:56.905Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-collateral-easter-egg-streaming-for-free/",
-    "title": "GTA 6's Best Easter Egg Is a Classic Tom Cruise Crime-Thriller You Can Stream For Free",
-    "link": "https://www.polygon.com/gta-6-collateral-easter-egg-streaming-for-free/",
-    "creator": "Corey Plante",
-    "pubDate": "Tue, 24 Nov 2026 02:30:17 GMT",
-    "categories": [
-      "What to Watch",
-      "Collateral",
-      "Grand Theft Auto 6",
-      "Movies"
-    ],
-    "description": "A GTA 6 taxi encounter echoes Michael Mann’s Collateral, starring Tom Cruise and Jamie Foxx. Watch it free on Pluto TV or stream it on Paramount Plus.",
-    "contentEncoded": "<p>One of <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a>’s strangest random encounters occurs when you’re offering taxi services, and a man with a beard wearing a dark suit and sunglasses climbs into the backseat with a gun. This can happen if you’re playing as either Jason or Lucia, but both scenes play out the same way: The man wants you to run a red light, ignore phone calls, and drive him to Harborside Park in Vice Beach. He also sounds an awful lot like Tom Cruise, with <span>a calm but forceful demeanor that seems almost sociopathic</span>. Several <a href=\"https://www.youtube.com/watch?v=FoiHVulSWSs\" target=\"_blank\">clips</a> of the sequence have already hit the internet, and to many people, it’s an obvious nod to <em>Collateral</em>, Michael Mann’s 2004 thriller about a hitman who takes a cab driver hostage.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/collateral-tom-cruise.jpg",
-      "type": "image/jpeg",
-      "length": "8345"
-    },
-    "decision": "keep",
-    "reason": "GTA 6 news with film connection; game-to-film adaptation angle.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-24T05:53:56.905Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-3-retrospective-rockstar-games/",
-    "title": "25 Years Later, GTA 3 Is Still the Most Fascinating Open-World Experiment",
-    "link": "https://www.polygon.com/gta-3-retrospective-rockstar-games/",
-    "creator": "Ryan Epps",
-    "pubDate": "Tue, 24 Nov 2026 00:35:58 GMT",
-    "categories": [
-      "Analysis",
-      "Grand Theft Auto 3"
-    ],
-    "description": "Rockstar's 2001 GTA 3 changed the open-world game forever with its urban playground of Liberty City.",
-    "contentEncoded": "<p>The artwork’s nothing to write home about, just a collage of pictures in red, blue, and green hues, featuring obscure faces, a police chopper, and a car up in flames. Your instinct is to just go with your gut; <em>Silent Hill 2</em> is what you came here for, after all. But something’s telling you otherwise. Maybe it’s the store clerk going on about its open-world premise, or the name itself that strikes a chord within you. Whatever reason incites it, you make the ultimate decision. Little did you know, you’d be walking home with one of the greatest achievements in video game history.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/gta-3-4.jpg",
-      "type": "image/jpeg",
-      "length": "1218"
-    },
-    "decision": "toss",
-    "reason": "Nostalgia retrospective; '25 years later' format is tossable filler.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-24T05:53:56.905Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-nickelback-cover/",
-    "title": "GTA 6 Is So Unstoppable It's Even Made Nickelback Go Viral",
-    "link": "https://www.polygon.com/gta-6-nickelback-cover/",
-    "creator": "Ari Notis",
-    "pubDate": "Tue, 24 Nov 2026 00:00:18 GMT",
-    "categories": [
-      "Opinion",
-      "Grand Theft Auto 6"
-    ],
-    "description": "GTA 6 features a radio station with alternate-language covers of pop songs, the best of which is the Greek Nickelback \"How You Remind Me\" cover.",
-    "contentEncoded": "<p>It's still a debate whether <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> has the best gaming soundtrack of 2026, but it certainly has the<em> most</em> soundtrack of 2026. Rockstar Games' latest open-world crime epic features more than 800 songs, most of which you'll hear on its 26 genre-themed <a href=\"https://www.polygon.com/gta-6-radio-station-how-to-change/\" target=\"_blank\">radio stations</a>. Of all this breadth of wild music, you'd figure the most popular song on the soundtrack would be something that had overlap with a Fast and Furious OST. But it turns out the single best song in the <em>GTA 6</em> soundtrack is something by... Nickelback?</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/nickelback-photograph-gta-6.jpg",
-      "type": "image/jpeg",
-      "length": "135"
-    },
-    "decision": "keep",
-    "reason": "GTA 6 game feature analysis; legitimate game content.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-24T05:53:56.905Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-myths-debunked/",
-    "title": "The 6 Most Outrageous GTA 6 Myths, Debunked",
-    "link": "https://www.polygon.com/gta-6-myths-debunked/",
-    "creator": "Giovanni Colantonio",
-    "pubDate": "Mon, 23 Nov 2026 23:01:27 GMT",
-    "categories": [
-      "Analysis",
-      "Grand Theft Auto 6"
-    ],
-    "description": "Grand Theft Auto 6 has sparked a flurry of misinformation, as players keep sharing false details about Rockstar's new game.",
-    "contentEncoded": "<p>After a wild opening weekend, <a href=\"https://www.polygon.com/gta-6-review/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> is off to the races. Millions are playing Rockstar’s enormous open-world game and discovering its complexities in real time. There’s a lot to unpack in a game that’s filled with intersecting gameplay systems across a long story, and some players are already taking advantage of that. At the same time, the opening days of <em>GTA 6</em>’s launch have been filled with misinformation, much of it fueled by culture warriors and content creators looking to turn outrage into clicks on social media platforms that incentivize such behavior.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-boobie-ike.jpg",
-      "type": "image/jpeg",
-      "length": "1292"
-    },
-    "decision": "keep",
-    "reason": "GTA 6 news and game analysis; substantive game coverage.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-24T05:53:56.905Z"
-  },
-  {
-    "guid": "https://www.polygon.com/critical-role-aabria-iyengar-travis-willingham-returns-campaign-4/",
-    "title": "Legendary Critical Role Cast Members Officially Return With a Star-Studded New Guest Cast",
-    "link": "https://www.polygon.com/critical-role-aabria-iyengar-travis-willingham-returns-campaign-4/",
-    "creator": "Aimee Hart",
-    "pubDate": "Mon, 23 Nov 2026 22:52:35 GMT",
-    "categories": [
-      "News",
-      "Critical Role"
-    ],
-    "description": "A Critical Role cast reunion is on the horizon, with Travis Willingham and Aabria Iyengar returning for Campaign 4.",
-    "contentEncoded": "<p>It’s hard to believe the entire <a href=\"http://polygon.com/critical-role\" target=\"_blank\">Critical Role</a> table for <a href=\"https://www.polygon.com/critical-role-brennan-lee-mulligan-campaign-4/\" target=\"_blank\">Campaign 4</a> hasn’t been together since the Convergence arc in June. Since then, the Soldiers, Seekers, and Schemers tables <span>have remained separate</span>. Or, more accurately, the Seekers and Schemers tables have remained separate.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/critical-role-aabria-iyengar-travis-willingham.jpg",
-      "type": "image/jpeg",
-      "length": "187"
-    },
-    "decision": "keep",
-    "reason": "Critical Role game announcement; established keep from past decisions.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-24T05:53:56.905Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-port-gellhorn-missing-tourists-where-to-find-serial-killer/",
-    "title": "Where to find the Port Gellhorn serial killer in GTA 6",
-    "link": "https://www.polygon.com/gta-6-port-gellhorn-missing-tourists-where-to-find-serial-killer/",
-    "creator": "Josh Broadwell",
-    "pubDate": "Mon, 23 Nov 2026 22:48:22 GMT",
-    "categories": [
-      "Guides",
-      "Grand Theft Auto 6"
-    ],
-    "description": "Finding Gelhorn's missing tourists in GTA 6 takes requires some careful sleuthing, but if you need help, here's where to look for the missing tourists",
-    "contentEncoded": "<p>Finding <strong>Port Gelhorn's missing tourists and the serial killer in <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a></strong> takes you on a twisted journey around the town, one with few guideposts and a lot of chances to get stuck. It's a macabre scavenger hunt with only a few pictures and knowledge of the surrounding area to go by, though the reward at the end is comparatively small. This is a quest where the storytelling, more than anything else, is the reward.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-port-gelhorn-missing-tourists.jpg",
-      "type": "image/jpeg",
-      "length": "1541"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
     "firstSeen": "2026-11-24T05:53:56.905Z"
   }
 ]

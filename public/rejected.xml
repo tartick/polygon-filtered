@@ -6,7 +6,21 @@
     <description>Articles the Polygon filter tossed, with reasons.</description>
     <atom:link href="https://tartick.github.io/polygon-filtered/rejected.xml" rel="self" type="application/rss+xml"/>
     <language>en-US</language>
-    <lastBuildDate>Wed, 23 Dec 2026 21:30:29 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:00:17 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[‘Avengers: Doomsday’ Ends With an Overlooked Mystery About Steve Rogers]]></title>
+      <link>https://www.polygon.com/avengers-doomsday-ending-steve-rogers-mjolnir-worthy/</link>
+      <guid isPermaLink="true">https://www.polygon.com/avengers-doomsday-ending-steve-rogers-mjolnir-worthy/</guid>
+      <dc:creator><![CDATA[Brian VanHooker]]></dc:creator>
+      <pubDate>Thu, 24 Dec 2026 01:00:17 GMT</pubDate>
+      <category><![CDATA[Analysis]]></category>
+      <category><![CDATA[Avengers: Doomsday]]></category>
+      <category><![CDATA[Marvel]]></category>
+      <category><![CDATA[Movies]]></category>
+      <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/steve-rogers-holding-mjolnir-in-avengers-doomsday.avif" length="75" type="image/jpeg"/>
+      <description><![CDATA[[Filtered: Big-franchise Marvel churn: ending explainers and character analysis.] In Avengers: Doomsday, Steve Rogers loses the ability to wield Thor’s hammer, Mjolnir. Let's explore what's really happening.]]></description>
+      <content:encoded><![CDATA[<p>In 2019, while watching <a href="https://www.polygon.com/2019/4/24/18514117/avengers-endgame-review-after-credits-spoilers-box-office-easter-eggs/" target="_blank"><em>Avengers: Endgame</em></a>, audiences saw <span>what may have been the most triumphant moment</span> in the history of the <a href="https://www.polygon.com/marvel/" target="_blank">Marvel Cinematic Universe</a>. During the final fight between the Avengers and Thanos, Steve Rogers (Chris Evans) summons Thor’s hammer, <a href="https://www.polygon.com/2019/4/29/18412725/avengers-thor-hammer-mjolnir-endgame-captain-america-asgardians-jane-mcu/" target="_blank">Mjolnir</a>. <span>The moment helped save Thor (Chris Hemsworth), and it proved</span> something that many fans had been saying since <span>various Avengers tried to lift the hammer</span> in <a href="https://www.polygon.com/2015/5/1/8523973/avengers-age-of-ultron-review/" target="_blank"><em>Avengers: Age of Ultron</em></a>: that Steve Rogers is, indeed, worthy.</p>]]></content:encoded>
+    </item>
     <item>
       <title><![CDATA[5 Beloved Pop Culture Characters Who Wouldn’t Exist Without Clint Eastwood]]></title>
       <link>https://www.polygon.com/clint-eastwood-inspired-pop-culture-characters/</link>
@@ -647,19 +661,6 @@
       <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fantastic-four-doomsday.avif" length="220" type="image/jpeg"/>
       <description><![CDATA[[Filtered: Big-franchise Marvel churn: Avengers/Fantastic Four casting/plot gossip.] The end of Avengers: Doomsday teases a sinister turn for the Fantastic Four in Secret Wars, and it's lifted from a dark comics storyline.]]></description>
       <content:encoded><![CDATA[<p>In <a href="https://www.polygon.com/avengers-doomsday/" target="_blank"><em>Avengers: Doomsday</em></a>, Doctor Victor von Doom (Robert Downey Jr.) comes from the same universe as the Fantastic Four and attended MIT with Reed Richards (Pedro Pascal). Reed turns to his old friend for help when a multiversal incursion threatens to destroy the world, though, unsurprisingly, the dark wizard dictator turns out to be pretty untrustworthy. The movie pits Doom against an enormous cast of heroes from across the <a href="https://www.polygon.com/marvel/" target="_blank">Marvel Cinematic Universe</a> and the 20th Century Fox X-Men films, but the Fantastic Four have a special place in Doom’s plans.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[Review: Brandon Sanderson’s New Epic Fantasy Novel Ditches LOTR for ACOTAR]]></title>
-      <link>https://www.polygon.com/fires-of-december-brandon-sanderson-review/</link>
-      <guid isPermaLink="true">https://www.polygon.com/fires-of-december-brandon-sanderson-review/</guid>
-      <dc:creator><![CDATA[Sam Nelson]]></dc:creator>
-      <pubDate>Sun, 20 Dec 2026 09:04:17 GMT</pubDate>
-      <category><![CDATA[Reviews]]></category>
-      <category><![CDATA[Books]]></category>
-      <category><![CDATA[Brandon Sanderson]]></category>
-      <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fires-of-december.jpg" length="432" type="image/jpeg"/>
-      <description><![CDATA[[Filtered: Graphic-novel excerpt and book promo, not game-related.] Brandon Sanderson’s The Fires of December is a sweet, second-chance romantasy that gets bogged down in Cosmere lore.]]></description>
-      <content:encoded><![CDATA[<p><a href="https://www.polygon.com/brandon-sanderson-news/" target="_blank">Brandon Sanderson</a> is best known for his complex magic systems and worldbuilding, but the prolific author has always had a penchant for fairy-tale romance. His first <a href="https://www.polygon.com/books/" target="_blank">book</a>, <em>Elantris</em>, ends with the happy reunion of Prince Raoden and his betrothed, Princess Sarene. His second, <em>Warbreaker</em>, follows Princess Siri as she falls in love with the supposedly tyrannical God King after realizing he’s a captive of his own priesthood. In the first Mistborn book, the thief and spy Vin falls in love with the heir to a powerful noble house <span>while posing as one of the nobility</span>.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
