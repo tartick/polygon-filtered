@@ -6,7 +6,46 @@
     <description>Polygon.com minus the shovelware.</description>
     <atom:link href="https://tartick.github.io/polygon-filtered/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-US</language>
-    <lastBuildDate>Fri, 25 Dec 2026 10:13:37 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 16:00:17 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[The Witcher 3 Creators Reveal Why Their Biggest Games Won't Ever Be Truly Finished]]></title>
+      <link>https://www.polygon.com/witcher-3-ongoing-game-interview-cdpr/</link>
+      <guid isPermaLink="true">https://www.polygon.com/witcher-3-ongoing-game-interview-cdpr/</guid>
+      <dc:creator><![CDATA[Ari Notis]]></dc:creator>
+      <pubDate>Fri, 25 Dec 2026 16:00:17 GMT</pubDate>
+      <category><![CDATA[Interview]]></category>
+      <category><![CDATA[The Witcher]]></category>
+      <category><![CDATA[The Witcher 3: Wild Hunt - Remastered]]></category>
+      <category><![CDATA[The Witcher 3: Wild Hunt]]></category>
+      <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/tw3re_launch_character_close_up_geralt_pc_16x9_clean.png" length="9814" type="image/jpeg"/>
+      <description><![CDATA[The Witcher 3: Wild Hunt won Best Ongoing Game at the 2026 Game Awards. CDPR tells Polygon how the studio approaches always-on development.]]></description>
+      <content:encoded><![CDATA[<p>First released in 2015, <a href="https://www.polygon.com/game/the-witcher-3-wild-hunt/9333/" target="_blank"><em>The Witcher 3</em></a> is still widely regarded as one of the best open-world games ever made. In September of this year, CDPR released <a href="https://www.polygon.com/the-witcher-3-remastered-review-impressions/" target="_blank"><em>The Witcher 3: Wild Hunt — Remastered</em></a>, a version of the game built for PlayStation 5 and Xbox Series X that included both expansions and added a whole bunch of other improvements. For a minute there, before the <em>Zelda: Ocarina of Time</em> and <em>Grand Theft Auto 6</em> double-header, <em>The Witcher 3</em>’s remaster was the <a href="https://www.polygon.com/witcher-3-wild-hunt-remastered-review-roundup/" target="_blank">highest-reviewed game of 2026</a>.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[The 11 Best RPGs Under $20 in the Steam Winter Sale]]></title>
+      <link>https://www.polygon.com/best-rpgs-under-20-steam-winter-sale/</link>
+      <guid isPermaLink="true">https://www.polygon.com/best-rpgs-under-20-steam-winter-sale/</guid>
+      <dc:creator><![CDATA[Rebecca Corgan]]></dc:creator>
+      <pubDate>Fri, 25 Dec 2026 14:00:17 GMT</pubDate>
+      <category><![CDATA[Polygon Lists]]></category>
+      <category><![CDATA[PC]]></category>
+      <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/persona-5-royal-gang.webp" length="216" type="image/jpeg"/>
+      <description><![CDATA[From Disco Elysium to Cyberpunk 2077, these 11 RPGs in the Steam Winter Sale cost under $20 and can fill your holiday break and then some]]></description>
+      <content:encoded><![CDATA[<p>Between unwrapping presents and falling asleep on the couch, there's a stretch of holiday downtime that belongs solely to you. (<span>Even if you’re working or have family to care for</span>, this is what the last week of the year <em>feels</em> like, no?) If you spend that quiet week with a fresh Steam gift card, <span>you have perfect timing:</span>The <a href="https://store.steampowered.com/" target="_blank">Steam Winter Sale</a> runs through Jan. 4. RPGs are getting some of the steepest price cuts this year. Time to party!</p>]]></content:encoded>
+    </item>
+    <item>
+      <title><![CDATA[13 Best Video Game Remakes and Remasters of 2026]]></title>
+      <link>https://www.polygon.com/best-video-game-remakes-remasters-2026/</link>
+      <guid isPermaLink="true">https://www.polygon.com/best-video-game-remakes-remasters-2026/</guid>
+      <dc:creator><![CDATA[Austin Manchester]]></dc:creator>
+      <pubDate>Fri, 25 Dec 2026 12:00:17 GMT</pubDate>
+      <category><![CDATA[Polygon Lists]]></category>
+      <category><![CDATA[The Legend of Zelda: Ocarina of Time]]></category>
+      <category><![CDATA[Assassin's Creed Black Flag Resynced]]></category>
+      <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/assassins-creed-black-flag-resynced-review.jpg" length="498" type="image/jpeg"/>
+      <description><![CDATA[2026 was filled with great remakes and remasters. Here are the best, from The Legend of Zelda Ocarina of Time to Assassin's Creed Black Flag Resynced.]]></description>
+      <content:encoded><![CDATA[<p>Every year has its share of great video game remakes and remasters. Just look at <a href="https://www.polygon.com/best-video-game-remakes-remasters-rereleases/" target="_blank">2025, which included</a> the great <em>Metal Gear Solid Delta: Snake Eater</em>, <em>Dragon Quest 1+2 HD-2D Remake</em>, and <em>Super Mario Galaxy 1+2 </em>among a crop of excellent remakes, remasters, and re-releases.</p>]]></content:encoded>
+    </item>
     <item>
       <title><![CDATA[Polygon Slop, Thursday 12/24]]></title>
       <link>https://tartick.github.io/polygon-filtered/</link>
@@ -599,44 +638,6 @@
       <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/11978691/GRIS___Screen_15.png" length="2496455" type="image/jpeg"/>
       <description><![CDATA[From Florence to Oxenfree, these eight short story games deliver a full emotional arc in a single evening, no 60-hour commitment required]]></description>
       <content:encoded><![CDATA[<p>In the April 1846 issue of <em>Graham's Magazine</em>, Edgar Allan Poe explained how he built "The Raven." He started with length. A poem, he decided, should run about a hundred lines. Any work too long to finish <a href="https://etc.usf.edu/lit2go/147/the-works-of-edgar-allan-poe/5371/the-philosophy-of-composition" target="_blank">in one sitting</a> loses something vital, he argued. That’s because the moment you set it down, daily life barges in and the spell breaks. His rule was written for poems and prose tales. It also fits a certain genre of video game with uncanny precision.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[Epic Games Set to Ban AI Training on Its Products in Ironic Twist]]></title>
-      <link>https://www.polygon.com/epic-games-terms-of-service-update-ai-training/</link>
-      <guid isPermaLink="true">https://www.polygon.com/epic-games-terms-of-service-update-ai-training/</guid>
-      <dc:creator><![CDATA[Ashely Claudino]]></dc:creator>
-      <pubDate>Sun, 20 Dec 2026 21:03:51 GMT</pubDate>
-      <category><![CDATA[Gaming]]></category>
-      <category><![CDATA[Fortnite]]></category>
-      <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/2026-02-24-12_38_50-4-fortnite-chapter-2-the-end-event-cinematic-cutscene-with-_the-rock_-youtub.png" length="683" type="image/jpeg"/>
-      <description><![CDATA[Epic Games has adopted an AI-focused model but doesn't want its products to be used to help train the technology.]]></description>
-      <content:encoded><![CDATA[<p>Epic Games has begun sending out email notices about <a href="https://legal.epicgames.com/epicgames/tos/preview?eulaKey=preview_epicgames_tos_eu" rel="noopener noreferrer nofollow" target="_blank">changes to its Terms of Service</a> taking effect in January. These terms will apply to all of its games, such as <a href="https://www.polygon.com/fortnite/" target="_blank"><em>Fortnite</em></a>, <em>Rocket League</em>, and <em>Fall Guys</em>. Most fans usually brush off Terms of Service update, but these might be of interest.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[Xbox Game Pass Officially Gets the Most Terrifying Dating Sim Ever Made]]></title>
-      <link>https://www.polygon.com/xbox-game-pass-doki-doki-literature-club/</link>
-      <guid isPermaLink="true">https://www.polygon.com/xbox-game-pass-doki-doki-literature-club/</guid>
-      <dc:creator><![CDATA[Jen Glennon]]></dc:creator>
-      <pubDate>Sun, 20 Dec 2026 19:00:17 GMT</pubDate>
-      <category><![CDATA[What to Play]]></category>
-      <category><![CDATA[Doki Doki Literature Club!]]></category>
-      <category><![CDATA[Doki Doki Literature Club Plus!]]></category>
-      <category><![CDATA[xbox]]></category>
-      <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/assets_2024_08_1724246842_xbox-series-x_1tb-digital-edition_16x9_02_notext-2.jpg" length="3223" type="image/jpeg"/>
-      <description><![CDATA[If you're a fan of video games about video games and have a strong tolerance for horror, this cult classic is well worth checking out.]]></description>
-      <content:encoded><![CDATA[<p>More often than not, video games with a <a href="https://www.polygon.com/video-game-romances-need-to-grow-up/" target="_blank">dating mechanic</a> are an all-you-can-eat buffet. Picture it: you're the aloof transfer student <span>who's somehow managed</span> to mesmerize everyone from the class president to the captain of the basketball team in a matter of days. Or the hero who's out to save the world from mortal peril with the power of stunning good looks and friendship.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[We Used to Be a Proper Country With Glorious Arcades — Here’s Proof]]></title>
-      <link>https://www.polygon.com/atlas-arcadia-database-interview-1980s-arcades/</link>
-      <guid isPermaLink="true">https://www.polygon.com/atlas-arcadia-database-interview-1980s-arcades/</guid>
-      <pubDate>Sun, 20 Dec 2026 17:00:17 GMT</pubDate>
-      <category><![CDATA[Culture]]></category>
-      <category><![CDATA[Arcade]]></category>
-      <category><![CDATA[History]]></category>
-      <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/sandy-ut-from-right-side_aawatermark.jpg" length="3635" type="image/jpeg"/>
-      <description><![CDATA[Atlas Arcadia co-founder David Bishop talks to Polygon about preserving the arcade culture of the '90s and '00s]]></description>
-      <content:encoded><![CDATA[<p>Across America, countless <a href="https://fortune.com/2026/08/02/bars-bowling-alleys-movie-theaters-affordabilitiy-third-space-health/" rel="noopener noreferrer nofollow" target="_blank">third spaces</a> like shopping malls, all-ages clubs, movie theaters, and arcades have disappeared over the last couple of decades due to a surge in digital alternatives and rising real estate costs. Now, a trio of games industry veterans is working to preserve the history of one of those vanishing spaces — arcades.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
