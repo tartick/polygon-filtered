@@ -1,5 +1,185 @@
 [
   {
+    "guid": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-25-27/",
+    "title": "10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (December 25 – 27)",
+    "link": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-25-27/",
+    "creator": "Maria Loreto",
+    "pubDate": "Fri, 25 Dec 2026 22:00:17 GMT",
+    "categories": [
+      "Polygon Lists",
+      "Movies"
+    ],
+    "description": "In this week's streaming column, we have the new Nicolas Winding Refn, Quentin Tarantino's new story, and more.",
+    "contentEncoded": "<p>Happy weekend! It’s a hard time for movie fans who are not interested in <a href=\"https://www.polygon.com/avengers-doomsday/\" target=\"_blank\"><em>Avengers: Doomsday</em></a> and <a href=\"https://www.polygon.com/dune-part-3/\" target=\"_blank\"><em>Dune: Part Three</em></a>. Be sure to read our coverage of some of our theories and what we can expect for <a href=\"https://www.polygon.com/avengers-secret-wars-return-mcu-singular-universe-reset/\" target=\"_blank\"><em>Avengers: Secret Wars</em></a>, scheduled to come out in theaters next December.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/her-private-hell-1.jpg",
+      "type": "image/jpeg",
+      "length": "6302"
+    },
+    "decision": "toss",
+    "reason": "Generic streaming list without substantive film coverage.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-25T22:08:56.275Z"
+  },
+  {
+    "guid": "https://www.polygon.com/christopher-nolan-interstellar-lego-set-ideas-build/",
+    "title": "Christopher Nolan's 2014 Modern Sci-Fi Classic Is Getting an Unexpected New Release",
+    "link": "https://www.polygon.com/christopher-nolan-interstellar-lego-set-ideas-build/",
+    "creator": "",
+    "pubDate": "Fri, 25 Dec 2026 21:30:17 GMT",
+    "categories": [
+      "News",
+      "Interstellar"
+    ],
+    "description": "Interstellar, Christopher Nolan's sci-fi space epic, is getting an official Lego set, thanks to the fan-fueled Lego Ideas program.",
+    "contentEncoded": "<p>Director Christopher Nolan delivered a trio of mass market superhero blockbusters with his <a href=\"https://www.polygon.com/tag/batman/\" target=\"_blank\">Batman</a> trilogy (<em>Batman Begins</em>, <em>The Dark Knight</em>, <em>The Dark Knight Rises</em>), bringing an iconic new look to the Caped Crusader, his rogue's gallery, and the Batmobile. Nolan's version of Batman's ride, known as the Tumbler, even got its own Lego set, just one of many brick-based Batmobiles released over the years.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/2433440/interstellar.0.jpg",
+      "type": "image/jpeg",
+      "length": "2467859"
+    },
+    "decision": "keep",
+    "reason": "Lego set news about a prestige film.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-25T22:08:56.275Z"
+  },
+  {
+    "guid": "https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-december-25-27/",
+    "title": "8 New TV Shows to Watch this Weekend on Netflix, HBO and AMC (December 25 – 27)",
+    "link": "https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-december-25-27/",
+    "creator": "Maria Loreto",
+    "pubDate": "Fri, 25 Dec 2026 21:00:17 GMT",
+    "categories": [
+      "Polygon Lists",
+      "TV"
+    ],
+    "description": "In this week's TV column, there's the release of one of the most discussed TV shows of the year, the ending of a Netflix hit, and more.",
+    "contentEncoded": "<p>Happy weekend! Some of the major streamers have decided to drop big <a href=\"https://www.polygon.com/tv/\" target=\"_blank\">TV</a> shows over the holidays, including the new Harry Potter series, which gives JK Rowling’s series of seven novels the HBO treatment. The show has plans to adapt a book per season and is poised to be a great success despite the controversy that surrounds its author. The <em><a href=\"https://www.polygon.com/harry-potter-movies-ranked/\" target=\"_blank\">Harry Potter</a></em> series is one of HBO’s most ambitious undertakings and is expected to run for at least a decade.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/dominic-mclaughlin_0.jpg",
+      "type": "image/jpeg",
+      "length": "1122"
+    },
+    "decision": "toss",
+    "reason": "Generic TV scheduling list without real substance.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-25T22:08:56.275Z"
+  },
+  {
+    "guid": "https://www.polygon.com/disney-plus-marvel-television-break-avengers-secret-wars/",
+    "title": "Disney Plus just gave Marvel fans the best Christmas present: a break",
+    "link": "https://www.polygon.com/disney-plus-marvel-television-break-avengers-secret-wars/",
+    "creator": "Collier Jennings",
+    "pubDate": "Fri, 25 Dec 2026 20:00:17 GMT",
+    "categories": [
+      "FYI",
+      "Action",
+      "Sci-Fi",
+      "Avengers: Doomsday",
+      "Avengers: Secret Wars"
+    ],
+    "description": "There's only so many heroes one can handle",
+    "contentEncoded": "<p><span class=\"article-alert\">Editor's Note: The following article contains spoilers for <em>Avengers: Doomsday</em>.</span></p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/avengers-doomsday-final-trailer-screenshot.jpg",
+      "type": "image/jpeg",
+      "length": "299"
+    },
+    "decision": "toss",
+    "reason": "Marvel franchise churn and gossip.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-25T22:08:56.275Z"
+  },
+  {
+    "guid": "https://www.polygon.com/alfred-hitchcock-psycho-leaving-netflix/",
+    "title": "Alfred Hitchcock’s Most Perfect Thriller Is Leaving Netflix Soon",
+    "link": "https://www.polygon.com/alfred-hitchcock-psycho-leaving-netflix/",
+    "creator": "Brian VanHooker",
+    "pubDate": "Fri, 25 Dec 2026 19:35:18 GMT",
+    "categories": [
+      "What to Watch",
+      "Psycho",
+      "Horror"
+    ],
+    "description": "Psycho is worth watching even if you know the big twists",
+    "contentEncoded": "<p>Sometimes, when you finally watch some great, important, landmark <a href=\"https://www.polygon.com/movies/\" target=\"_blank\">film</a> for the very first time, it doesn’t quite live up to all the hype. Maybe you can appreciate its place in cinema history or whatever, but that doesn’t mean it’s <em>actually</em> all that entertaining (I kind of felt this way about Charlie Chaplin’s <em>City Lights</em>). The passage of time, changes in pacing, and the advancement of filmmaking techniques means that some classics just don’t hold up.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24565949/11__844_.jpg",
+      "type": "image/jpeg",
+      "length": "124338"
+    },
+    "decision": "toss",
+    "reason": "Rule: streaming clickbait headline",
+    "decidedBy": "rule",
+    "firstSeen": "2026-12-25T22:08:56.275Z"
+  },
+  {
+    "guid": "https://www.polygon.com/best-james-bond-games-ranked/",
+    "title": "The 7 Best James Bond Games of All Time, Ranked Once and For All",
+    "link": "https://www.polygon.com/best-james-bond-games-ranked/",
+    "creator": "Randy Rhodes",
+    "pubDate": "Fri, 25 Dec 2026 19:31:17 GMT",
+    "categories": [
+      "Polygon Lists",
+      "James Bond"
+    ],
+    "description": "From an N64 classic to IOI’s 2026 GOTY contender, these are the best James Bond games ever.",
+    "contentEncoded": "<p><a id=\"pwos-start-172922\" target=\"_blank\"></a><em>The Batman</em> star <a href=\"https://www.polygon.com/next-james-bond-actor-cast-denis-villeneuve/\" target=\"_blank\">Robert Pattinson will officially be the next James Bond</a>, filling the well-shined brogues of Daniel Craig nearly 20 years after he made his Bond debut in <em>Casino Royale</em>. With Dune director Denis Villeneuve set to direct, this 007 saga has the potential to reach the franchise's greatest heights. Meanwhile, thanks to IO Interactive, 007 is also seeing a renaissance in gaming after the iconic IP went dormant following <em>007 Legends</em> in 2012.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ss_43c8cf3875cb6643ac7d8244e9fd39381609814a-1920x1080.jpg",
+      "type": "image/jpeg",
+      "length": "163"
+    },
+    "decision": "keep",
+    "reason": "Video game features and rankings.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-25T22:08:56.275Z"
+  },
+  {
+    "guid": "https://www.polygon.com/toem-2-fourth-region/",
+    "title": "Even 2026's Gentlest Video Game Had to Kill Its Darlings",
+    "link": "https://www.polygon.com/toem-2-fourth-region/",
+    "creator": "Matt Patches",
+    "pubDate": "Fri, 25 Dec 2026 19:01:20 GMT",
+    "categories": [
+      "Interview",
+      "TOEM 2"
+    ],
+    "description": "Toem 2 built on the hit original with a jump button and climbing. But a level dedicated to the mechanic had to go.",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/toem-2-review/\" target=\"_blank\"><em>Toem 2</em></a> took one of the delicate leaps of the year as it leveled up from <a href=\"https://www.polygon.com/22696875/toem-photography-game-mode-nintendo-switch/\" target=\"_blank\">the 2021 original</a>. The simple but seismic question at the heart of the sequel: What happens when you can go <em>up</em>? A jump button and a ladder opened up a world of possibilities.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ss_3ca2aae60b48796a57582034ff98c2e0ac0ca0b4-1920x1080.jpg",
+      "type": "image/jpeg",
+      "length": "211"
+    },
+    "decision": "keep",
+    "reason": "Game development interview and analysis.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-25T22:08:56.275Z"
+  },
+  {
+    "guid": "https://www.polygon.com/kung-fu-hustle-leaving-tubi-december-2026/",
+    "title": "Stephen Chow's Martial Arts Masterpiece Is About to Disappear From Streaming",
+    "link": "https://www.polygon.com/kung-fu-hustle-leaving-tubi-december-2026/",
+    "creator": "Sam Hill",
+    "pubDate": "Fri, 25 Dec 2026 18:30:17 GMT",
+    "categories": [
+      "Movies",
+      "Kung Fu Hustle"
+    ],
+    "description": "Kung Fu Hustle is leaving Tubi at the end of the month. Revisit Stephen Chow's chaotic kung fu comedy before it disappears.",
+    "contentEncoded": "<p>Martial arts cinema has a reputation for taking itself seriously. There's Bruce Lee's brooding showdown in <a href=\"https://collider.com/tag/enter-the-dragon/\" rel=\"noopener noreferrer\" target=\"_blank\"><em>Enter the Dragon</em></a>, the monastery training of <a href=\"https://collider.com/shaw-brothers-36th-chamber-of-shaolin/\" rel=\"noopener noreferrer\" target=\"_blank\"><em>The 36th Chamber of Shaolin</em></a>, and the sweeping, poetic duels of <em>Crouching Tiger, Hidden Dragon</em>. Honor, sacrifice and mastery run through most of the genre's best-known entries, and its heroes tend to be stoic, disciplined and, in the best cases, a little tragic.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/kung-fu-hustle.jpg",
+      "type": "image/jpeg",
+      "length": "128"
+    },
+    "decision": "toss",
+    "reason": "Streaming departure clickbait, not substantive film coverage.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-25T22:08:56.275Z"
+  },
+  {
     "guid": "https://www.polygon.com/yellowjackets-season-4-episode-6-queer-tai-van/",
     "title": "Paramount’s Brutal Survival Thriller Just Delivered One of Its Most Powerful Episodes Yet",
     "link": "https://www.polygon.com/yellowjackets-season-4-episode-6-queer-tai-van/",
@@ -13106,269 +13286,5 @@
     "reason": "Rule: category \"Guides\"",
     "decidedBy": "rule",
     "firstSeen": "2026-11-26T02:46:53.086Z"
-  },
-  {
-    "guid": "https://www.polygon.com/avengers-doomsday-patrick-stewart-tribute/",
-    "title": "'Avengers: Doomsday' Is Making Sure Patrick Stewart Gets a Proper Sendoff",
-    "link": "https://www.polygon.com/avengers-doomsday-patrick-stewart-tribute/",
-    "creator": "Sam Hill",
-    "pubDate": "Wed, 25 Nov 2026 20:28:13 GMT",
-    "categories": [
-      "Movies",
-      "Avengers: Doomsday",
-      "Marvel",
-      "X-Men",
-      "Splinter"
-    ],
-    "description": "Marvel Studios president Kevin Feige confirms a Patrick Stewart tribute is being planned for Avengers: Doomsday.",
-    "contentEncoded": "<p>Patrick Stewart's final on-screen performance will arrive in December's <a href=\"https://www.polygon.com/avengers-doomsday/\" target=\"_blank\"><em>Avengers: Doomsday</em></a>, and <a href=\"http://polygon.com/marvel\" target=\"_blank\">Marvel</a> is making sure the late actor receives a fitting farewell.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/patrick-stewart-x-men.jpg",
-      "type": "image/jpeg",
-      "length": "3286"
-    },
-    "decision": "toss",
-    "reason": "Marvel franchise casting/set gossip; big-franchise churn.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-26T02:46:53.086Z"
-  },
-  {
-    "guid": "https://www.polygon.com/best-ps5-playstation-5-games/",
-    "title": "The 25 Best PS5 Games in 2026",
-    "link": "https://www.polygon.com/best-ps5-playstation-5-games/",
-    "creator": "Oli Welsh",
-    "pubDate": "Wed, 25 Nov 2026 20:23:05 GMT",
-    "categories": [
-      "What to Play",
-      "PlayStation 5",
-      "PlayStation"
-    ],
-    "description": "What are the best PlayStation 5 games? From GTA 6 to Star Wars: Galactic Racer, here are our favorite games to play on the Sony PS5.",
-    "contentEncoded": "<p>That aside, the PS5's library has grown to the extent that there's a lot to sort through, and new and old PS5 owners will be wondering what to play. So here’s our living list of the best video games we’ve played on the platform — influenced by the personal tastes of the Polygon team — to be updated as more games come out.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jason_and_lucia_20-1-1.jpg",
-      "type": "image/jpeg",
-      "length": "1368"
-    },
-    "decision": "keep",
-    "reason": "Video game recommendations and features; general keep.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-26T02:46:53.086Z"
-  },
-  {
-    "guid": "https://www.polygon.com/fortnite-pirate-shop-access-token-cheaters-crack-down/",
-    "title": "Fortnite Cracks Down on Pirate Shop Token Cheaters and Teammates",
-    "link": "https://www.polygon.com/fortnite-pirate-shop-access-token-cheaters-crack-down/",
-    "creator": "Ashely Claudino",
-    "pubDate": "Wed, 25 Nov 2026 19:54:35 GMT",
-    "categories": [
-      "News",
-      "Fortnite",
-      "Epic Games Publishing",
-      "PC",
-      "PlayStation",
-      "xbox",
-      "Nintendo"
-    ],
-    "description": "Epic Games is bringing cheaters to justice, as more and more players turn to illegitimate methods to get Fortnite's Pirate Shop Access token.",
-    "contentEncoded": "<p>With just over a week before Fortnite Treasure Hunters comes to an end, desperation has set in, as players begin to lose hope of finding the Pirate Shop Access token. This is the most coveted item in <a href=\"https://www.polygon.com/fortnite/\" target=\"_blank\"><em>Fortnite</em></a> history because it grants up to 28 days of free Item Shop cosmetics.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/one-piece-luffy-and-zoro.jpg",
-      "type": "image/jpeg",
-      "length": "501"
-    },
-    "decision": "keep",
-    "reason": "Fortnite game news about cheater crackdown and anti-cheat measures.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-25T20:06:55.142Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-standout-vehicles-key-lento-locations-list-grand-theft-auto/",
-    "title": "All Key Lento standout vehicles in GTA 6",
-    "link": "https://www.polygon.com/gta-6-standout-vehicles-key-lento-locations-list-grand-theft-auto/",
-    "creator": "Ford James",
-    "pubDate": "Wed, 25 Nov 2026 19:18:58 GMT",
-    "categories": [
-      "Guides",
-      "Grand Theft Auto 6"
-    ],
-    "description": "Standout vehicles are one of the many collectibles in GTA 6. Here's where to find every one in Key Lento.",
-    "contentEncoded": "<p>There are 12 <strong>standout vehicles in Key Lento</strong> in <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a>, ranging from an incredibly festive boat to a pizza delivery car, and finding them all is essential if you want to 100% complete the game. <em>GTA 6 </em>has 280 standout vehicles to find in total, and some of them are very tough to find, so we're here to help.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-standout-vehicles-key-lento-header.jpg",
-      "type": "image/jpeg",
-      "length": "514"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-25T20:06:55.142Z"
-  },
-  {
-    "guid": "https://www.polygon.com/lego-marvel-rivals-jeff-the-land-shark-set-announced/",
-    "title": "Lego Announces New Set for Fan-Favorite Marvel Character",
-    "link": "https://www.polygon.com/lego-marvel-rivals-jeff-the-land-shark-set-announced/",
-    "creator": "Willa Rowe",
-    "pubDate": "Wed, 25 Nov 2026 18:45:37 GMT",
-    "categories": [
-      "News",
-      "LEGO",
-      "Marvel Rivals",
-      "Toys"
-    ],
-    "description": "Lego has revealed its first Marvel Rivals set starring fan-favorite character Jeff the Land Shark",
-    "contentEncoded": "<p><span><a href=\"https://www.polygon.com/game/marvel-rivals/443869/\" target=\"_blank\"><em>Marvel Rivals</em></a>, the <em>Overwatch</em>-like hero shooter from NetEase and Marvel Games, is just a couple of weeks away from its second anniversary. To celebrate, <a href=\"https://www.polygon.com/tag/lego/\" target=\"_blank\">The Lego Group</a> is releasing a new set based on the game's take on an iconic Marvel character. This will be the first-ever <em>Marvel Rivals</em> set, though plenty of Marvel sets already exist, and to mark the occasion, it will turn the beloved <a href=\"https://www.polygon.com/gaming/493135/marvel-rivals-jeff-the-land-shark/\" target=\"_blank\">Jeff the Land Shark</a> into a brick-built figure.</span></p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/12/n7hRLND.png",
-      "type": "image/jpeg",
-      "length": "2402050"
-    },
-    "decision": "keep",
-    "reason": "Lego set announcement, Steven collects Lego news.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-25T20:06:55.142Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-whistle-how-to-distract-npcs/",
-    "title": "How to whistle to distract enemies in GTA 6",
-    "link": "https://www.polygon.com/gta-6-whistle-how-to-distract-npcs/",
-    "creator": "Paulo Kawanishi",
-    "pubDate": "Wed, 25 Nov 2026 18:39:58 GMT",
-    "categories": [
-      "Guides",
-      "Grand Theft Auto 6"
-    ],
-    "description": "Here's how to whistle in GTA 6 and when you can whistle, one of the best skills to use if you plan on hiding from enemies and taking them by surprise.",
-    "contentEncoded": "<p>Knowing <strong>how to whistle</strong> in <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> might sound like the least useful skill that Jason and Lucia would need to achieve their goals. As you progress through the game, you unlock different tools to help you deal with enemies and invade locations. However, none of the fancy technology you may have will work as well as a simple whistle in certain situations.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta6_guide_whistle_lead.jpg",
-      "type": "image/jpeg",
-      "length": "253"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-25T20:06:55.142Z"
-  },
-  {
-    "guid": "https://www.polygon.com/dropout-very-important-people-season-4-trailer-vic-michaelis/",
-    "title": "Dropout’s Most Unhinged Show Officially Returns with New Trailer",
-    "link": "https://www.polygon.com/dropout-very-important-people-season-4-trailer-vic-michaelis/",
-    "creator": "Austin Manchester",
-    "pubDate": "Wed, 25 Nov 2026 18:34:08 GMT",
-    "categories": [
-      "News",
-      "Dropout",
-      "Very Important People",
-      "Comedy",
-      "TV"
-    ],
-    "description": "Dropout released a new trailer for the Vic Michaelis-led improvised talk show Very Important People, and season 4 premieres in December.",
-    "contentEncoded": "<p>Fresh off their <a href=\"https://www.polygon.com/dropout-vic-michaelis-interview-star-wars-zero-company/\" target=\"_blank\">hilarious role in <em>Star Wars Zero Company</em></a>, Vic Michaelis returns to <a href=\"https://www.polygon.com/dropout/\" target=\"_blank\">Dropout</a> with a new season of <a href=\"https://www.polygon.com/tv/474987/dropout-very-important-people-season-2-vic-michaelis-interview/\" target=\"_blank\"><em>Very Important People</em></a>. Season 4 premieres next month, and Dropout released a new trailer on Wednesday that showcases just how chaotic it will get.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/very-important-people-vic-michaelis.jpg",
-      "type": "image/jpeg",
-      "length": "9578"
-    },
-    "decision": "toss",
-    "reason": "Generic TV renewal/season announcement for non-horror series.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-25T20:06:55.142Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-soft-lock-bug-chapter-3-game-breaking/",
-    "title": "GTA 6 Players Are Running Into a Game-Breaking Bug",
-    "link": "https://www.polygon.com/gta-6-soft-lock-bug-chapter-3-game-breaking/",
-    "creator": "Elijah Gonzalez",
-    "pubDate": "Wed, 25 Nov 2026 18:32:07 GMT",
-    "categories": [
-      "Grand Theft Auto",
-      "Grand Theft Auto",
-      "Grand Theft Auto 6",
-      "xbox",
-      "PlayStation"
-    ],
-    "description": "GTA 6 players are running into a game-breaking bug that makes it impossible to progress the story.",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a>’s Leonida is full of dangers: murderous wildlife, over-eager cops, unhinged backwoods drug dealers, terrible drivers, and much more. However, all these threats pale in comparison to a particularly deadly foe. <em>GTA 6</em> has a game-breaking soft lock bug that makes it impossible to progress.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-release-time-header.jpg",
-      "type": "image/jpeg",
-      "length": "410336"
-    },
-    "decision": "keep",
-    "reason": "GTA 6 game news about bug affecting gameplay and progression.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-25T20:06:55.142Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-leak-pc-port-settings-ps5-pro-ultra-medium-graphics-cards-price/",
-    "title": "New 'GTA 6' Leak Is Great News For PC Gamers, But There's A Catch",
-    "link": "https://www.polygon.com/gta-6-leak-pc-port-settings-ps5-pro-ultra-medium-graphics-cards-price/",
-    "creator": "Patricia Hernandez",
-    "pubDate": "Wed, 25 Nov 2026 18:10:10 GMT",
-    "categories": [
-      "News",
-      "Grand Theft Auto",
-      "Grand Theft Auto 6"
-    ],
-    "description": "A new leak gives PC players a sense of what to expect from Grand Theft Auto 6 with souped-up settings that aren't possible on PS5 Pro or Xbox",
-    "contentEncoded": "<p>Much has been said about the differences between <a href=\"https://www.polygon.com/gta-grand-theft-auto/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a>on PlayStation 5 <a href=\"https://www.polygon.com/gta-6-ps5-vs-xbox-series-x-comparison-tech-performance/\" target=\"_blank\">and Xbox</a>, but how will Rockstar Games' open-world game <a href=\"https://www.polygon.com/gta-6-pc-release-date-cloud-streaming-rockstar-news-xbox-mods/\" target=\"_blank\">fare on PC?</a> An official port has yet to be announced, but a recent leak of the <a href=\"https://www.polygon.com/gta-6-on-pc-port-emulator-cyberleek-exe-xbox-executable-is-it-playable/\" target=\"_blank\">Xbox build of the game has kicked off a race</a> to recompile the game and make it unofficially available on more platforms. As that work continues, yet another leak offers PC players some perspective on what might be possible in <em>GTA 6</em> when the game isn't held down by console constraints.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jason2.JPG",
-      "type": "image/jpeg",
-      "length": "148"
-    },
-    "decision": "keep",
-    "reason": "GTA 6 PC port news with technical specs and system requirements.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-25T20:06:55.142Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-dolores-snake/",
-    "title": "GTA 6 Fans Are Hissing Mad About Dolores the Snake",
-    "link": "https://www.polygon.com/gta-6-dolores-snake/",
-    "creator": "Jen Glennon",
-    "pubDate": "Wed, 25 Nov 2026 17:55:12 GMT",
-    "categories": [
-      "Culture",
-      "Grand Theft Auto 6"
-    ],
-    "description": "A Reddit post highlighting the inaccuracies of the reptile habitat in GTA 6 has captured the attention of gamers and normies alike",
-    "contentEncoded": "<p>After more than a decade of waiting, <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> is finally here. Perhaps most surprising of all, it's actually living up to the world's sky-high expectations, and players everywhere are sharing their delight and awe at the game's immaculate attention to detail on social media. But there's one group of players who aren't so thrilled about the level of realism in <em>GTA 6</em>: snake owners.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-dolores.jpg",
-      "type": "image/jpeg",
-      "length": "92"
-    },
-    "decision": "toss",
-    "reason": "Reddit culture piece about minor game detail, not substantive news.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-25T20:06:55.142Z"
-  },
-  {
-    "guid": "https://www.polygon.com/diablo-4-season-16-changes-season-15-content/",
-    "title": "Diablo 4 Officially Gets a Big Live-Service Change",
-    "link": "https://www.polygon.com/diablo-4-season-16-changes-season-15-content/",
-    "creator": "Elijah Gonzalez",
-    "pubDate": "Wed, 25 Nov 2026 17:29:46 GMT",
-    "categories": [
-      "News",
-      "Diablo 4",
-      "PC",
-      "Diablo",
-      "xbox",
-      "PlayStation"
-    ],
-    "description": "Diablo 4's 16th season will make a big change to the game’s usual update cadence, keeping much of season 15.",
-    "contentEncoded": "<p>Like many games built around a live-service model, <em><a href=\"https://www.polygon.com/game/diablo-4/40629/\" target=\"_blank\">Diablo 4</a></em>adds and removes a lot of content each season to keep players coming back as often as possible. However, the game’s next season will be a bit of a departure from that usual formula.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/cover_art_no_logo.png",
-      "type": "image/jpeg",
-      "length": "2161"
-    },
-    "decision": "keep",
-    "reason": "Diablo 4 live-service update and seasonal changes news.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-25T20:06:55.142Z"
   }
 ]
