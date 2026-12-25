@@ -1,5 +1,120 @@
 [
   {
+    "guid": "https://www.polygon.com/scarface-streaming-leaving-netflix-december-2026/",
+    "title": "Al Pacino’s 10/10 ’80s Gangster Thriller Is Leaving Streaming",
+    "link": "https://www.polygon.com/scarface-streaming-leaving-netflix-december-2026/",
+    "creator": "Sam Hill",
+    "pubDate": "Fri, 25 Dec 2026 02:15:17 GMT",
+    "categories": [
+      "Movies",
+      "Scarface",
+      "Scarface: The World Is Yours"
+    ],
+    "description": "One of the greatest gangster movies ever made, Scarface, leaves Netflix at the end of the month.",
+    "contentEncoded": "<p>Millions of people have spent the last month back in a world of crime, thanks to <em><a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\">Grand Theft Auto 6</a></em> and its sun-baked, neon-soaked take on Florida. If that has you craving some classic gangster cinema, one of the genre's most influential <a href=\"http://polygon.com/movies\" target=\"_blank\">movies</a> is about to leave Netflix.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23985686/scarface.png",
+      "type": "image/jpeg",
+      "length": "2792200"
+    },
+    "decision": "toss",
+    "reason": "Rule: streaming clickbait headline",
+    "decidedBy": "rule",
+    "firstSeen": "2026-12-25T02:58:50.617Z"
+  },
+  {
+    "guid": "https://www.polygon.com/prison-of-husks-fyi/",
+    "title": "Bloodborne 2 Is Never Happening But An Alternative Officially Releases Next Month",
+    "link": "https://www.polygon.com/prison-of-husks-fyi/",
+    "creator": "Giovanni Colantonio",
+    "pubDate": "Fri, 25 Dec 2026 02:00:17 GMT",
+    "categories": [
+      "FYI",
+      "Steam"
+    ],
+    "description": "Set to launch in January, Prison of Husks looks to shake up the Soulslike genre by taking it back to the PS2 era.",
+    "contentEncoded": "<p>After years of dominance among action aficionados, the Soulslike genre lost a bit of momentum in 2026. Standout games like <a href=\"https://www.polygon.com/nioh-3-review/\" target=\"_blank\"><em>Nioh 3</em></a> and <em>Mortal Shell 2 </em>still gave players plenty of challenge, but this year was lacking that one ultra-tough action RPG that had everyone talking (and swearing) as more traditional action games came back into fashion. While that might not change in 2027 as FromSoftware itself prepares for an experimental year, there are still some Soulslikes on the horizon that could shake the genre up — and the most exciting one drops in just one month.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/prison-of-husks-art.jpg",
+      "type": "image/jpeg",
+      "length": "153"
+    },
+    "decision": "keep",
+    "reason": "PS2-era Soulslike game release announcement with specific launch date.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-25T02:58:50.617Z"
+  },
+  {
+    "guid": "https://www.polygon.com/best-fantasy-books-like-harry-potter-magical-schools/",
+    "title": "6 Magical Fantasy Masterpieces That Put 'Harry Potter' to Shame",
+    "link": "https://www.polygon.com/best-fantasy-books-like-harry-potter-magical-schools/",
+    "creator": "Sam Nelson",
+    "pubDate": "Fri, 25 Dec 2026 01:00:17 GMT",
+    "categories": [
+      "Polygon Lists",
+      "Books",
+      "Fantasy",
+      "Harry Potter",
+      "The Magicians"
+    ],
+    "description": "It’s time to leave Hogwarts behind",
+    "contentEncoded": "<p>J. K. Rowling’s <a href=\"https://www.polygon.com/tag/harry-potter/\" target=\"_blank\">Harry Potter</a> series captured the imagination of a generation of young readers and inspired one hugely successful film series and a far weaker prequel trilogy. HBO is trying to recapture that magic with a <a href=\"https://www.polygon.com/harry-potter/\" target=\"_blank\">new series</a> launching on Dec. 25, using eight episodes to adapt the plot of <em>Harry Potter and the Philosopher's Stone</em>,<em></em>which Chris Columbus condensed into a great two-and-a-half-hour movie in 2001.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/5933439/the-magicians-episode-101-screenshot-02_1200.0.jpg",
+      "type": "image/jpeg",
+      "length": "93244"
+    },
+    "decision": "toss",
+    "reason": "Book recommendation list; not game, horror, or prestige film/TV news.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-25T02:58:50.617Z"
+  },
+  {
+    "guid": "https://www.polygon.com/resident-evil-requiem-leon-kennedy-scared/",
+    "title": "Capcom Didn't Think Resident Evil Fans Wanted to See Leon Scared Anymore",
+    "link": "https://www.polygon.com/resident-evil-requiem-leon-kennedy-scared/",
+    "creator": "Jason Venter",
+    "pubDate": "Fri, 25 Dec 2026 00:30:17 GMT",
+    "categories": [
+      "Gaming",
+      "Resident Evil Requiem"
+    ],
+    "description": "Leon Kennedy's past heroics posed a challenge for Capcom's team as it went to work on Resident Evil: Requiem.",
+    "contentEncoded": "<p>Leon Kennedy has seen some things. Players have learned that when the going gets tough, Leon is the guy you want on the ground, dealing with whatever unfathomable nightmare the world has thrown at the general populace. If <a href=\"https://www.polygon.com/resident-evil-games-ranked-worst-best/\" target=\"_blank\">the Resident Evil universe</a> has its Superman, in other words, his last name is Kennedy.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/resident-evil-requiem-mods.jpg",
+      "type": "image/jpeg",
+      "length": "404"
+    },
+    "decision": "keep",
+    "reason": "Resident Evil game/film adaptation news with creative development insight.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-25T02:58:50.617Z"
+  },
+  {
+    "guid": "https://www.polygon.com/terry-matalas-death-note-prestige-tv-adaptation/",
+    "title": "Marvel Showrunner Wants to Give Death Note the Prestige TV Treatment",
+    "link": "https://www.polygon.com/terry-matalas-death-note-prestige-tv-adaptation/",
+    "creator": "Elijah Gonzalez",
+    "pubDate": "Thu, 24 Dec 2026 23:50:17 GMT",
+    "categories": [
+      "Anime",
+      "Anime",
+      "VisionQuest"
+    ],
+    "description": "In an interview with Polygon, VisionQuest creator Terry Matalas said that he’d like to make his own Death Note TV series.",
+    "contentEncoded": "<p>Live-action adaptations of <a href=\"http://polygon.com/anime\" target=\"_blank\">anime</a> and <a href=\"http://polygon.com/manga\" target=\"_blank\">manga</a> don’t exactly have the best track record. Outside of Netflix’s <a href=\"https://www.polygon.com/netflixs-one-piece-season-4-release-2027/\" target=\"_blank\"><em>One Piece</em></a>, the Wachowski sisters’ phantasmagorical <a href=\"https://www.polygon.com/movies/22446139/speed-racer-movie-cars-fossil-fuel-commentary/\" target=\"_blank\"><em>Speed Racer</em></a>, and a handful of others, Hollywood has not done right by these increasingly ubiquitous stories. A recent infamous example is the maligned <em>Death Note </em>movie, which critics and audiences took to task for squandering its source material.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/6031177/death-note.0.jpg",
+      "type": "image/jpeg",
+      "length": "445742"
+    },
+    "decision": "toss",
+    "reason": "Anime adaptation pitch; anime news is toss per taste profile.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-25T02:58:50.617Z"
+  },
+  {
     "guid": "https://www.polygon.com/gta-6-ghost-ship-cursed-knife-location-easter-egg/",
     "title": "How to get the cursed knife from the ghost ship Easter egg in GTA 6",
     "link": "https://www.polygon.com/gta-6-ghost-ship-cursed-knife-location-easter-egg/",
@@ -13072,30 +13187,5 @@
     "reason": "Generic list of old TV episode recommendations, not substantive news.",
     "decidedBy": "claude",
     "firstSeen": "2026-11-25T10:23:16.070Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-chapter-1-tragic-ending-home-sweet-home/",
-    "title": "GTA 6's Most Heartbreaking Scene Is Exactly Why You Had To Do All Those Chores",
-    "link": "https://www.polygon.com/gta-6-chapter-1-tragic-ending-home-sweet-home/",
-    "creator": "Austin Manchester",
-    "pubDate": "Wed, 25 Nov 2026 00:00:17 GMT",
-    "categories": [
-      "Opinion",
-      "Grand Theft Auto",
-      "Grand Theft Auto 6",
-      "xbox",
-      "PlayStation"
-    ],
-    "description": "Grand Theft Auto 6 features an exhilarating and heartbreaking sequence to end its first chapter as Lucia and Jason start a life on the run.",
-    "contentEncoded": "<p>Jason repairs the steps leading up to his and Lucia’s home, fixes a railing, buys groceries, orders flowers, paints the walls of their bedroom, and more to prepare for Lucia’s arrival from prison. All those chores might seem less thrilling than the opening hours you’d expect in a big-budget action game. But it turns out they set up a tragic heartbreak I simply did not see coming.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jason_and_lucia_08.jpg",
-      "type": "image/jpeg",
-      "length": "816"
-    },
-    "decision": "keep",
-    "reason": "GTA 6 game analysis and opinion about narrative/story elements.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-25T01:32:47.396Z"
   }
 ]
