@@ -13283,51 +13283,5 @@
     "reason": "TV retrospective, not horror, prestige, or genuinely anticipated project.",
     "decidedBy": "claude",
     "firstSeen": "2026-11-26T12:13:20.741Z"
-  },
-  {
-    "guid": "https://www.polygon.com/10-classic-books-worth-reading-over-and-over/",
-    "title": "10 Classic Books Worth Reading Over and Over",
-    "link": "https://www.polygon.com/10-classic-books-worth-reading-over-and-over/",
-    "creator": "Ryan Epps",
-    "pubDate": "Thu, 26 Nov 2026 05:00:18 GMT",
-    "categories": [
-      "Polygon Lists",
-      "Books"
-    ],
-    "description": "From Russian masterpieces to modern dystopias, these are the books that never get old.",
-    "contentEncoded": "<p>Most of us treat classic <a href=\"https://www.polygon.com/books/\" target=\"_blank\">literature</a> like a checklist to conquer in high school or college and then never touch those books again. You power through the plot, underline a few quotes for a term paper, and move on to whatever else is new. The catch is that great books rarely reveal their most fascinating tricks on the first pass. When you already know the ending, your brain stops racing for answers and begins to notice the machinery holding all those mysteries and themes together. Suddenly, an unreliable narrator's sleight of hand becomes obvious, or a throwaway line in chapter two hits like a freight train <span>in light of later developments</span>.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/pride-and-prejudice.jpg",
-      "type": "image/jpeg",
-      "length": "1519"
-    },
-    "decision": "toss",
-    "reason": "Generic book list, outside gaming and core Polygon interests.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-26T12:13:20.741Z"
-  },
-  {
-    "guid": "https://www.polygon.com/fantasy-books-better-than-harry-potter/",
-    "title": "6 Fantasy Books Better Than Harry Potter",
-    "link": "https://www.polygon.com/fantasy-books-better-than-harry-potter/",
-    "creator": "S.W. Sondheimer",
-    "pubDate": "Thu, 26 Nov 2026 04:57:17 GMT",
-    "categories": [
-      "Polygon Lists",
-      "Books",
-      "Fantasy",
-      "Harry Potter"
-    ],
-    "description": "Great fantasy books like Darker by Four, Impossible Creatures, and Six of Crows are arguably even better than Harry Potter.",
-    "contentEncoded": "<p>There's no denying that <a href=\"https://www.polygon.com/harry-potter/\" target=\"_blank\">Harry Potter</a> continues to be a phenomenon. After seven bestsellers translated into multiple languages, years of extravagant midnight release parties, <span>eight big-budget films, a stage play, and theme parks, there's still enormous hype for both the upcoming HBO television show and an all-star re-recording of the audiobooks.</span> Clearly, there is something about the boy who lived and his world that draws people in and keeps them captivated. <span>All of this begs</span> one very important question, however: how good are the Harry Potter books, really?</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/impossible-creatures-key-art.jpeg",
-      "type": "image/jpeg",
-      "length": "227"
-    },
-    "decision": "toss",
-    "reason": "Book recommendations list, not gaming or adjacent Polygon content.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-26T12:13:20.741Z"
   }
 ]
