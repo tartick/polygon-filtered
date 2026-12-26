@@ -1,5 +1,185 @@
 [
   {
+    "guid": "https://www.polygon.com/hulk-new-series-2027-free-comic-book-day/",
+    "title": "Marvel is Officially Rebooting The Hulk in 2027",
+    "link": "https://www.polygon.com/hulk-new-series-2027-free-comic-book-day/",
+    "creator": "Willa Rowe",
+    "pubDate": "Sat, 26 Dec 2026 19:45:17 GMT",
+    "categories": [
+      "No social"
+    ],
+    "description": "Marvel has officially announced an all-new Hulk series coming in 2027 after the fallout of the Infernal Hulk saga",
+    "contentEncoded": "<p>After a co-starring appearance in <a href=\"https://www.polygon.com/spider-man-brand-new-day/\" target=\"_blank\"><em>Spider-Man: Brand New Day</em></a> and strong hints that the Hulk will play a major role in next year's <a href=\"https://www.polygon.com/avengers-secret-wars-release-date-cast-story/\" target=\"_blank\"><em>Avengers: Secret Wars</em></a>, Marvel is giving one of its oldest heroes a fresh start in 2027. <a href=\"http://polygon.com/marvel\" target=\"_blank\">Marvel</a> is rolling out the red (or maybe green) carpet next year to kick off an all-new era for the Jade Giant. With the <em>Infernal Hulk</em> saga set to wrap up in 2027, Marvel Comics has revealed that <a href=\"https://www.polygon.com/will-the-hulk-ever-win-a-fight-again-in-the-mcu/\" target=\"_blank\">Bruce Banner</a> is getting back to basics with a new #1 from an incredible creative team.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hulk-alex-ross.jpg",
+      "type": "image/jpeg",
+      "length": "411"
+    },
+    "decision": "toss",
+    "reason": "Marvel/Avengers big-franchise churn; Hulk casting and development gossip.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-26T20:02:59.942Z"
+  },
+  {
+    "guid": "https://www.polygon.com/jk-rowling-jabs-the-harry-potter-movies-while-praising-hbos-new-reboot/",
+    "title": "J.K. Rowling Takes a Subtle Jab at the 'Harry Potter' Movies While Praising HBO’s New Reboot",
+    "link": "https://www.polygon.com/jk-rowling-jabs-the-harry-potter-movies-while-praising-hbos-new-reboot/",
+    "creator": "Rachel Leishman",
+    "pubDate": "Sat, 26 Dec 2026 19:00:17 GMT",
+    "categories": [
+      "News",
+      "Harry Potter",
+      "Harry Potter"
+    ],
+    "description": "The new Harry Potter series premiered on Christmas Day. And it has the author's stamp of approval.",
+    "contentEncoded": "<p>HBO premiered its new <a href=\"https://www.polygon.com/harry-potter/\" target=\"_blank\"><em>Harry Potter </em></a>series on Christmas Day with a bit of a mixed response online. Certain fans praised the show for being book accurate, others thought the series lost the magic that the films had, and controversial author J.K. Rowling claims that the show got a 10/10 from her family and that the show finally got her books right. The author posted on social media, defending the casting choice of Paapa Essiedu as Severus Snape in the series and fought users on X over it, and shared that her family enjoyed the show when she showed them. </p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/dominic-mclaughlin_0.jpg",
+      "type": "image/jpeg",
+      "length": "1122"
+    },
+    "decision": "toss",
+    "reason": "Generic TV series news; not prestige or genuinely anticipated enough.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-26T20:02:59.942Z"
+  },
+  {
+    "guid": "https://www.polygon.com/a-knights-tale-heath-ledger-netflix/",
+    "title": "Heath Ledger’s 132-Minute Medieval Adventure Is Officially Back on Netflix",
+    "link": "https://www.polygon.com/a-knights-tale-heath-ledger-netflix/",
+    "creator": "Terry Terrones",
+    "pubDate": "Sat, 26 Dec 2026 18:00:17 GMT",
+    "categories": [
+      "What to Watch",
+      "Streaming",
+      "Movies",
+      "A Knight's Tale"
+    ],
+    "description": "Now back on Netflix, Heath Ledger’s A Knight’s Tale remains an irresistible blend of medieval adventure, romance, comedy, and classic rock.",
+    "contentEncoded": "<p>A medieval adventure about jousting starring an up-and-coming Australian actor and featuring a soundtrack heavy on classic rock wasn't exactly an easy sell in 2001. Trailers for <em>A Knight's Tale</em> featured the words “He Will Rock You” flashing across the screen <span>to Queen's music</span>. Was this a period piece? A sports <a href=\"https://www.polygon.com/movies/\" target=\"_blank\">movie</a>? An extended music video? Whatever it was, it looked ridiculous.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/21768128/sphe_knights_tale_2001_Full_Image_GalleryBackground_en_US_1484000598764._RI_.jpg",
+      "type": "image/jpeg",
+      "length": "459033"
+    },
+    "decision": "toss",
+    "reason": "Rule: streaming clickbait headline",
+    "decidedBy": "rule",
+    "firstSeen": "2026-12-26T20:02:59.942Z"
+  },
+  {
+    "guid": "https://www.polygon.com/avengers-doomsday-wins-christmas-box-office/",
+    "title": "'Avengers: Doomsday' Dominates Christmas Box Office as Holiday Ticket Sales Surge",
+    "link": "https://www.polygon.com/avengers-doomsday-wins-christmas-box-office/",
+    "creator": "Rachel Leishman",
+    "pubDate": "Sat, 26 Dec 2026 17:00:17 GMT",
+    "categories": [
+      "News",
+      "Avengers: Doomsday",
+      "Dune: Part Three"
+    ],
+    "description": "Christmas was a great time for movie theaters. And 'Avengers: Doomsday' led the holiday box office charge.",
+    "contentEncoded": "<p>The holiday season ushered in a lot of new movies at the theater. <em>Mr. Irrelevant, Werwulf, </em>and <em>Artificial </em>all hit theaters on Christmas Day and it was still an exciting time to head into theaters because of <em>Dune: Part Three </em>and <em><a href=\"https://www.polygon.com/avengers-doomsday/\" target=\"_blank\">Avengers: Doomsday.</a></em>And the holiday box office was a big one for the season, with one film nearly tying with pre-pandemic numbers at the cinema. All of this just shows that when there is a huge slate of movies out, people will go to the theaters and even the Christmas holiday isn't going to change that! And this year's was impressive. </p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fantastic-four-doomsday.avif",
+      "type": "image/jpeg",
+      "length": "220"
+    },
+    "decision": "toss",
+    "reason": "Marvel/Avengers box office churn; filler without substance.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-26T20:02:59.942Z"
+  },
+  {
+    "guid": "https://www.polygon.com/low-commitment-jrpgs/",
+    "title": "8 Must-Play JRPGs For People With Real-Life Schedules",
+    "link": "https://www.polygon.com/low-commitment-jrpgs/",
+    "creator": "Rebecca Corgan",
+    "pubDate": "Sat, 26 Dec 2026 16:41:42 GMT",
+    "categories": [
+      "Polygon Lists",
+      "Final Fantasy"
+    ],
+    "description": "Busy schedule, long JRPG backlog? These eight games fit short sessions with chapter breaks, adjustable battles, and easy saves.",
+    "contentEncoded": "<p>It’s 9:15 on a Wednesday night. The dishes are done. You have about 45 minutes before bed, and you’re a JRPG fan (or you were, when you had more time). JRPGs tend to demand dozens of hours from players — and they can make it very difficult to pause, as some of them will interrupt you with a battle every few steps.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/chained-echoes-key-art-cropped.png",
+      "type": "image/jpeg",
+      "length": "3356"
+    },
+    "decision": "keep",
+    "reason": "Game recommendations and analysis for busy players; keeps game content.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-26T20:02:59.942Z"
+  },
+  {
+    "guid": "https://www.polygon.com/007-first-light-development-overhaul/",
+    "title": "007 First Light Underwent A Major Late-Development Overhaul After Disappointing Feedback",
+    "link": "https://www.polygon.com/007-first-light-development-overhaul/",
+    "creator": "",
+    "pubDate": "Sat, 26 Dec 2026 16:36:33 GMT",
+    "categories": [
+      "Exclusive",
+      "007 First Light"
+    ],
+    "description": "The social-focused gameplay sections of 007 First Light gave IO Interactive some trouble before launch, the studio told Polygon in an interview.",
+    "contentEncoded": "<p>IO Interactive released <a href=\"https://www.polygon.com/007-first-light/\" target=\"_blank\"><em>007 First Light</em></a> to positive reviews in May and even went on to snag a Game of the Year nomination at <a href=\"https://www.polygon.com/the-game-awards-2026-all-winners/\" target=\"_blank\">The Game Awards 2026</a>. In an interview with Polygon earlier this month, though, developers revealed that the James Bond game went through a major overhaul in the final stages of development.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/007-first-light-cast-cameos-patrick-gibson.jpg",
+      "type": "image/jpeg",
+      "length": "74"
+    },
+    "decision": "keep",
+    "reason": "Game development news and studio interview; substantive game coverage.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-26T20:02:59.942Z"
+  },
+  {
+    "guid": "https://www.polygon.com/avengers-secret-wars-battleworld-domains-map/",
+    "title": "7 Marvel Universes That Could Make ‘Avengers: Secret Wars’ the MCU’s Wildest Movie Yet",
+    "link": "https://www.polygon.com/avengers-secret-wars-battleworld-domains-map/",
+    "creator": "Thomas Hindmarch",
+    "pubDate": "Sat, 26 Dec 2026 16:00:18 GMT",
+    "categories": [
+      "Polygon Lists",
+      "Marvel",
+      "Avengers: Doomsday",
+      "Avengers: Secret Wars"
+    ],
+    "description": "From Marvel Zombies to Marvel 2099, these seven alternate universes could become Battleworld domains in Avengers: Secret Wars.",
+    "contentEncoded": "<p>Back in 2015, Jonathan Hickman and Esad Ribic destroyed not just one <a href=\"https://www.polygon.com/marvel/\" target=\"_blank\">Marvel</a> Universe but every one of them. Over the course of the setting's 64-year history, generations of creators had made contributions to Marvel's lore, which included dozens of dark timelines, bad futures, and alternate dimensions.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/secret-wars-alex-ross.jpg",
+      "type": "image/jpeg",
+      "length": "738"
+    },
+    "decision": "toss",
+    "reason": "Marvel/Avengers speculative churn; alternate universe fan speculation.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-26T20:02:59.942Z"
+  },
+  {
+    "guid": "https://www.polygon.com/avengers-secret-wars-cameos-christmas-2026-tease/",
+    "title": "Did Robert Downey Jr. Just Tease A Bunch Avengers: Secret Wars Cameos?",
+    "link": "https://www.polygon.com/avengers-secret-wars-cameos-christmas-2026-tease/",
+    "creator": "Tomas Franzese",
+    "pubDate": "Sat, 26 Dec 2026 15:51:41 GMT",
+    "categories": [
+      "Marvel"
+    ],
+    "description": "Doom's Christmas list sure does feature a lot of characters who didn't appear in Avengers: Doomsday",
+    "contentEncoded": "<p>Robert Downey Jr.'s Christmas Instagram post has Marvel fans speculating about potential <a href=\"https://www.polygon.com/avengers-secret-wars/\" target=\"_blank\"><em>Avengers: Secret Wars</em></a> cameos. He posted a list featuring many MCU characters, including some who did not show up in <a href=\"https://www.polygon.com/avengers-doomsday/\" target=\"_blank\"><em>Avengers: Doomsday</em></a>. That includes the likes of Andrew Garfield's Spider-Man, Phil Coulson, and Storm. </p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-doctor-doom.jpeg",
+      "type": "image/jpeg",
+      "length": "216"
+    },
+    "decision": "toss",
+    "reason": "Marvel/Avengers casting gossip and fan speculation clickbait.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-26T20:02:59.942Z"
+  },
+  {
     "guid": "https://www.polygon.com/elden-ring-video-game-architecture-book-chapter-5-excerpt/",
     "title": "The Key To Elden Ring's Near-Perfect Open World Isn't What You Think",
     "link": "https://www.polygon.com/elden-ring-video-game-architecture-book-chapter-5-excerpt/",
@@ -13259,144 +13439,6 @@
     },
     "decision": "keep",
     "reason": "Video game news about free DLC promotion.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-26T21:52:34.971Z"
-  },
-  {
-    "guid": "https://www.polygon.com/in-defense-of-the-return-of-jafar/",
-    "title": "32 Years Later, Disney's Most Notorious Cash-Grab Sequel Is Better Than You Remember",
-    "link": "https://www.polygon.com/in-defense-of-the-return-of-jafar/",
-    "creator": "Brian VanHooker",
-    "pubDate": "Thu, 26 Nov 2026 20:00:17 GMT",
-    "categories": [
-      "Turkey Day",
-      "The Return of Jafar",
-      "Aladdin",
-      "Movies"
-    ],
-    "description": "The Aladdin sequel The Return of Jafar is often derided as a bad, cheap sequel which started Disney's direct-to-video sequel trend, but I love it",
-    "contentEncoded": "<p>Ever since former Disney CEO Bob Chapek released his autobiography last September, a rather unexpected Disney movie has been a topic for discussion: the direct-to-VHS sequel to <span><em>Aladdin</em></span><span>titled <em>The Return of Jafar</em></span><em>.</em> Released in 1994, <em>The Return of Jafar</em> was the first in a long line of direct-to-VHS (and later direct-to-DVD) sequels to theatrical Disney films. Besides <em>Aladdin</em>, Disney made sequels to <em>The Lion King</em>, <em>The Little Mermaid</em>, <em>Pocahontas</em>, <em>Mulan</em>, and several other then-modern Disney animated features, as well as some much older classics like <em>Cinderella</em> and <em>Bambi</em>. These movies used <span>cheaper animation produced by Disney’s TV division</span> and <span>were developed in far less time than Disney spends developing animated feature films</span>.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/vs-disney-aladdinthereturnofjafardisney-0-49.jpg",
-      "type": "image/jpeg",
-      "length": "657"
-    },
-    "decision": "toss",
-    "reason": "Nostalgia retrospective about old Disney sequel.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-26T21:52:34.971Z"
-  },
-  {
-    "guid": "https://www.polygon.com/cats-movie-retrospective/",
-    "title": "7 Years Later, Hollywood’s Most Notorious Fantasy Flop Deserves Another Shot",
-    "link": "https://www.polygon.com/cats-movie-retrospective/",
-    "creator": "Corey Plante",
-    "pubDate": "Thu, 26 Nov 2026 19:00:18 GMT",
-    "categories": [
-      "Turkey Day",
-      "Cats",
-      "Movies"
-    ],
-    "description": "Seven years later, a first watch of Tom Hooper’s Cats on Netflix finds plenty to enjoy, especially Taylor Swift’s catnip number.",
-    "contentEncoded": "<p>I vividly remember learning the phrase “uncanny valley” in 2019. First came the <a href=\"https://www.polygon.com/2019/4/30/18522870/sonic-the-hedgehog-live-action-movie-trailer/\" target=\"_blank\">trailer for <em>Sonic the Hedgehog</em></a> that April, with those alarmingly human teeth. Then came the <a href=\"https://www.polygon.com/2019/7/18/20696161/cats-trailer-movie-musical-release-date-taylor-swift-ian-mckellen/\" target=\"_blank\">first trailer for Tom Hooper’s <em>Cats</em></a> in July. Suddenly, there was a name for a feeling I’d had my whole life. The uncanny valley is that uneasy feeling you get when something looks or moves almost like a real person, but some small detail makes the whole thing feel wrong. <span>That feeling is a lot more common these days, now that AI-generated videos are everywhere.</span> But it was <em>Cats</em> that really brought the uncanny valley into the popular lexicon.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/catnip.jpg",
-      "type": "image/jpeg",
-      "length": "81"
-    },
-    "decision": "toss",
-    "reason": "Years-later retrospective of old movie, no substance.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-26T21:52:34.971Z"
-  },
-  {
-    "guid": "https://www.polygon.com/best-star-wars-games/",
-    "title": "The 14 Best Star Wars Games of All Time, Ranked",
-    "link": "https://www.polygon.com/best-star-wars-games/",
-    "creator": "Jason Venter",
-    "pubDate": "Thu, 26 Nov 2026 18:01:21 GMT",
-    "categories": [
-      "Polygon Lists",
-      "Star Wars"
-    ],
-    "description": "Out of the many Star Wars games released over the years, these fantastic titles deserve your attention now and forever.",
-    "contentEncoded": "<p>Star Wars video games date all the way back to <em>The Empire Strikes Back</em> on the Atari 2600 in 1982. Since then, the franchise itself has largely matured alongside the medium, encompassing everything from role-playing games and first-person shooters to arcade racers and XCOM clones (the latter of two seeing well-regard releases just this year). No matter the year or the hardware, some of the best Star Wars games are worth revisiting. Here are the 12 best Star Wars games of all time, ranked.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/star-wars-zero-company-final-trailer.png",
-      "type": "image/jpeg",
-      "length": "1428"
-    },
-    "decision": "toss",
-    "reason": "Star Wars big-franchise churn list piece.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-26T21:52:34.971Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-best-side-characters/",
-    "title": "Sorry Jason And Lucia, These 5 GTA 6 Side Characters Steal Every Scene They're In",
-    "link": "https://www.polygon.com/gta-6-best-side-characters/",
-    "creator": "Tomas Franzese",
-    "pubDate": "Thu, 26 Nov 2026 18:00:18 GMT",
-    "categories": [
-      "Polygon Lists",
-      "Grand Theft Auto 6"
-    ],
-    "description": "Jason and Lucia aren’t GTA 6's only great characters, as these 5 have really endeared themselves to Polygon’s writers",
-    "contentEncoded": "<p>Although Jason and Lucia are the stars of <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> and amazing characters in their own right, there are lots of side characters who steal the show whenever they show up. From folks <a href=\"https://www.polygon.com/gta-6-vicki-chapter-2-girls-trip/\" target=\"_blank\">critical to the main story path</a> to weirdos you meet if you take the time to stop and chat with someone on the side of the road, <em>GTA 6</em> constantly introduces wild, memorable characters almost every hour.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/gta-6-brian-heder.jpg",
-      "type": "image/jpeg",
-      "length": "338"
-    },
-    "decision": "keep",
-    "reason": "GTA 6 character analysis and feature.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-26T21:52:34.971Z"
-  },
-  {
-    "guid": "https://www.polygon.com/rockstar-game-workers-union-vote-gta-6/",
-    "title": "GTA 6 Developers Have Voted Against Unionization by 75% to 25%",
-    "link": "https://www.polygon.com/rockstar-game-workers-union-vote-gta-6/",
-    "creator": "Oli Welsh",
-    "pubDate": "Thu, 26 Nov 2026 17:16:26 GMT",
-    "categories": [
-      "News",
-      "Grand Theft Auto 6"
-    ],
-    "description": "Rockstar Games workers have rejected a union deal with the IWGB as Grand Theft Auto 6 breaks records",
-    "contentEncoded": "<p>Rockstar Games' UK workforce has voted firmly against unionization the week after the studio's latest game, <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a>, <a href=\"https://www.polygon.com/gta-6-sales-gta-5-record/\" target=\"_blank\">demolished sales records</a>.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jason_and_lucia_15-1.jpg",
-      "type": "image/jpeg",
-      "length": "1003"
-    },
-    "decision": "keep",
-    "reason": "Video game industry news about labor unionization.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-26T21:52:34.971Z"
-  },
-  {
-    "guid": "https://www.polygon.com/james-bond-movies-leaving-prime-video-november-2026/",
-    "title": "Prime Video Is Saying Goodbye to Six Decades of James Bond Movies",
-    "link": "https://www.polygon.com/james-bond-movies-leaving-prime-video-november-2026/",
-    "creator": "Sam Hill",
-    "pubDate": "Thu, 26 Nov 2026 16:13:26 GMT",
-    "categories": [
-      "Movies",
-      "James Bond",
-      "GoldenEye",
-      "No Time to Die",
-      "Goldfinger"
-    ],
-    "description": "Nearly every James Bond movie is leaving Prime Video on Nov. 30, including Casino Royale, GoldenEye, Skyfall, and No Time to Die.",
-    "contentEncoded": "<p>James Bond fans looking to revisit the legendary spy's cinematic adventures might want to clear their schedules before the end of November. Prime Video is preparing to remove a huge chunk of the 007 franchise from its streaming library, with nearly every <a href=\"https://www.polygon.com/best-james-bond-movies-of-all-time/\" target=\"_blank\">James Bond movie</a> currently available on the platform scheduled to leave at the same time.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22910713/bond_25_B25_37397_RC2_rgb.jpg",
-      "type": "image/jpeg",
-      "length": "2599644"
-    },
-    "decision": "toss",
-    "reason": "Streaming content leaving service, clickbait pattern.",
     "decidedBy": "claude",
     "firstSeen": "2026-11-26T21:52:34.971Z"
   }
