@@ -1,5 +1,74 @@
 [
   {
+    "guid": "https://www.polygon.com/nicolas-cage-the-retirement-plan-netflix-success/",
+    "title": "Forget New Releases, Nicolas Cage's Crime Thriller Is Winning Netflix Right Now",
+    "link": "https://www.polygon.com/nicolas-cage-the-retirement-plan-netflix-success/",
+    "creator": "Rachel Leishman",
+    "pubDate": "Sat, 26 Dec 2026 23:00:17 GMT",
+    "categories": [
+      "News",
+      "The Retirement Plan"
+    ],
+    "description": "Nicolas Cage has plenty of movies that deserved better. And one has found streaming success on Netflix.",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/longlegs-streaming-netflix-nicolas-cage/\" target=\"_blank\">Nicolas Cage is one of the biggest stars </a>working today. It helps that he has an impressive list of IMDb credits to back him up. But not all of his movies are hits. At least when they're released. There are quite a few Cage movies that have fans questioning his choices and wondering what Cage is up to in the film. One such film is a 2023 release that has since found streaming success on Netflix, taking the number 10 spot and seemingly climbing.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-retirement-plan.jpg",
+      "type": "image/jpeg",
+      "length": "559"
+    },
+    "decision": "toss",
+    "reason": "Streaming clickbait about a movie's Netflix success ranking.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-26T23:33:27.415Z"
+  },
+  {
+    "guid": "https://www.polygon.com/avengers-doomsday-director-on-female-x-men/",
+    "title": "'Avengers: Doomsday' Directors Reveal Why Female X-Men Took a Backseat Against Doom",
+    "link": "https://www.polygon.com/avengers-doomsday-director-on-female-x-men/",
+    "creator": "Rachel Leishman",
+    "pubDate": "Sat, 26 Dec 2026 21:00:17 GMT",
+    "categories": [
+      "News",
+      "Avengers: Doomsday",
+      "X-Men"
+    ],
+    "description": "The new film 'Avengers: Doomsday' had a problem with female characters. Where were the female X-Men heroes?",
+    "contentEncoded": "<p>The Marvel Cinematic Universe used to have a female hero problem. In the years since <em>The Avengers</em>, the franchise has done a lot of work to include female centric stories and heroes just as its comic had done before it. It didn't really extend into <em><a href=\"https://www.polygon.com/avengers-doomsday/\" target=\"_blank\">Avengers: Doomsday</a></em>though. And the excuses as to why there weren't as many female heroes feel a little shallow. Especially when teams like the X-Men have a lot of powerful women on their side, women who were represented in the Fox films and who fans would have loved to see back on screen in <em>Doomsday</em>. </p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/magneto-doomsday-1.jpg",
+      "type": "image/jpeg",
+      "length": "771"
+    },
+    "decision": "toss",
+    "reason": "Big-franchise Marvel churn; Avengers/X-Men casting/production gossip.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-26T23:33:27.415Z"
+  },
+  {
+    "guid": "https://www.polygon.com/batman-knightquest-jim-krieg-interview-bane/",
+    "title": "Batman's New Movie Makes a (Very) R-Rated Change from the Comics",
+    "link": "https://www.polygon.com/batman-knightquest-jim-krieg-interview-bane/",
+    "creator": "Sam Nelson",
+    "pubDate": "Sat, 26 Dec 2026 21:00:17 GMT",
+    "categories": [
+      "Interview",
+      "Batman",
+      "Batman Knightfall Part 2: Knightquest",
+      "Animation"
+    ],
+    "description": "“It shows how powerful and savage he is.”",
+    "contentEncoded": "<p>The 1993 <a href=\"https://www.polygon.com/dc/\" target=\"_blank\">DC Comics</a> story arc <em>Batman: Knightfall </em>shocked readers by laying <a href=\"https://www.polygon.com/tag/batman/\" target=\"_blank\">Batman</a> low, introducing the vicious villain Bane who broke Bruce Wayne’s back and forced him to find a replacement hero to protect Gotham City. Director Jeff Wamester is adapting <a href=\"https://www.polygon.com/batman-knightfall-part-1-streaming-hbo-max-bane-dark-knight-rises/\" target=\"_blank\"><em>Knightfall</em></a> into an animated trilogy, and while writer Jeremy Adams stayed very faithful to the source material for the first film, writer and producer Jim Krieg takes more liberties with the follow-up, <a href=\"https://www.polygon.com/batman-knightquest-review/\" target=\"_blank\"><em>Knightquest</em></a>. He tells Polygon he’s taking advantage of the self-contained, R-rated series to do things you couldn’t get away with in ‘90s comic books.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/knightfallpt2_knightquest_still_3840x2160_07.jpg",
+      "type": "image/jpeg",
+      "length": "2536"
+    },
+    "decision": "keep",
+    "reason": "Notable film news with substance; R-rated Batman adaptation interview.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-26T23:33:27.415Z"
+  },
+  {
     "guid": "https://www.polygon.com/hulk-new-series-2027-free-comic-book-day/",
     "title": "Marvel is Officially Rebooting The Hulk in 2027",
     "link": "https://www.polygon.com/hulk-new-series-2027-free-comic-book-day/",
@@ -13374,72 +13443,5 @@
     "reason": "Nostalgia retrospective about old comic strip, not gaming or core interests.",
     "decidedBy": "claude",
     "firstSeen": "2026-11-27T04:05:50.872Z"
-  },
-  {
-    "guid": "https://www.polygon.com/star-trek-voyager-across-the-unknown-year-of-hell-dlc-announced/",
-    "title": "Star Trek: Voyager Officially Revisits the Series' Best Two-Parter in a Brand-New Way",
-    "link": "https://www.polygon.com/star-trek-voyager-across-the-unknown-year-of-hell-dlc-announced/",
-    "creator": "Willa Rowe",
-    "pubDate": "Thu, 26 Nov 2026 21:50:18 GMT",
-    "categories": [
-      "News",
-      "Star Trek",
-      "Star Trek: Voyager - Across the Unknown"
-    ],
-    "description": "Star Trek: Voyager - Across the Unknown strategy game officially reveals Year of Hell DLC",
-    "contentEncoded": "<p>One of the best two-episode arcs in<em><a href=\"https://www.polygon.com/star-trek-strange-new-worlds-season-3-episode-8-vulcans-voyager-tuvix/\" target=\"_blank\">Star Trek: Voyager</a>,</em> if not the entire <a href=\"https://www.polygon.com/star-trek/\" target=\"_blank\">Star Trek</a> franchise, is the \"Year of Hell\" duology. The story from the show's fourth season <span>pitted the crew of Voyager against</span> a unique threat that tested their perseverance <span>more than any previous enemy had.</span></p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2026/05/star-trek-voyager.jpg",
-      "type": "image/jpeg",
-      "length": "125"
-    },
-    "decision": "keep",
-    "reason": "Video game news and DLC announcement for strategy game.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-26T21:52:34.971Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-boston-massachussetts/",
-    "title": "GTA: Boston Would Go Wicked Hard, Kid",
-    "link": "https://www.polygon.com/gta-6-boston-massachussetts/",
-    "creator": "Giovanni Colantonio",
-    "pubDate": "Thu, 26 Nov 2026 21:00:18 GMT",
-    "categories": [
-      "Opinion",
-      "Grand Theft Auto"
-    ],
-    "description": "Grand Theft Auto 6 is a perfect Florida satire, and now I'm dying to see Rockstar's take on Massachusetts.",
-    "contentEncoded": "<p>Considering that <a href=\"https://www.polygon.com/gta-6-review/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> just launched after a 13-year wait, it’s safe to say that we won’t be getting another one any time soon. That’s fine, because Leonida is so enormous that I know I’ll still be finding secrets in it years from now. And yet, I can’t help myself. I’m already wondering where the series could possibly go next. Allow me to offer one unsolicited idea: Massachusetts.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/image-10.png",
-      "type": "image/jpeg",
-      "length": "816"
-    },
-    "decision": "keep",
-    "reason": "GTA 6 opinion piece analyzing game's satirical approach.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-26T21:52:34.971Z"
-  },
-  {
-    "guid": "https://www.polygon.com/the-sims-4-free-maker-pack-holiday-giveaway-2026/",
-    "title": "The Sims 4 Officially Makes 13 DLCs Free for a Limited Time",
-    "link": "https://www.polygon.com/the-sims-4-free-maker-pack-holiday-giveaway-2026/",
-    "creator": "Ashely Claudino",
-    "pubDate": "Thu, 26 Nov 2026 20:46:54 GMT",
-    "categories": [
-      "Gaming",
-      "The Sims 4"
-    ],
-    "description": "The Sims 4 is hosting a holiday giveaway that allows players to claim up to 13 free Maker Packs throughout the next eight weeks.",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/game/the-sims-4/12679/\" target=\"_blank\"><em>The Sims 4</em></a> has received <span>a steady stream of content</span>since it launched 12 years ago. However, 2026 has been particularly dry. The last major expansion, <em>Royalty & Legacy</em>, was released in February, and aside from kits, the game hasn't received much content this year. This may be because of the team's focus on Project Renee (which may be on hold) or because of internal matters related to <a href=\"https://www.polygon.com/ea-owned-saudi-arabia-public-investment-fund-private-equity/\" target=\"_blank\">Electronic Arts' private-equity buyout</a>.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/19683316/Same_Sex_Couple_16x9.jpg",
-      "type": "image/jpeg",
-      "length": "943855"
-    },
-    "decision": "keep",
-    "reason": "Video game news about free DLC promotion.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-26T21:52:34.971Z"
   }
 ]
