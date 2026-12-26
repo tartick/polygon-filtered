@@ -1,5 +1,138 @@
 [
   {
+    "guid": "https://www.polygon.com/the-fifth-element-leaving-tubi-december-2026/",
+    "title": "Bruce Willis’ Action Sci-Fi Cult Classic Is About to Disappear From Free Streaming",
+    "link": "https://www.polygon.com/the-fifth-element-leaving-tubi-december-2026/",
+    "creator": "Sam Hill",
+    "pubDate": "Sat, 26 Dec 2026 01:35:17 GMT",
+    "categories": [
+      "Movies",
+      "The Fifth Element",
+      "Sci-Fi"
+    ],
+    "description": "Watch Bruce Willis and Milla Jovovich in The Fifth Element free on Tubi before the 1997 sci-fi adventure leaves.",
+    "contentEncoded": "<p>Some <a href=\"https://www.polygon.com/sci-fi/\" target=\"_blank\">science fiction</a> imagines the future as cold, gray, and very serious. Then there’s the kind with flying cars, neon-orange hair, a blue-skinned opera singer, and Bruce Willis trying to hang on to his cab while the universe hangs in the balance. Nearly 30 years after it hit theaters, this gloriously strange space adventure remains hard to mistake for anything else, but your chance to watch it for free is running out.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22523903/FA4.jpeg",
+      "type": "image/jpeg",
+      "length": "383345"
+    },
+    "decision": "toss",
+    "reason": "Streaming availability clickbait; classic action film, not prestige",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-26T02:35:24.312Z"
+  },
+  {
+    "guid": "https://www.polygon.com/low-commitment-open-world-rpgs/",
+    "title": "8 Must-Play Open-World RPGs for People With Real-Life Schedules",
+    "link": "https://www.polygon.com/low-commitment-open-world-rpgs/",
+    "creator": "Rebecca Corgan",
+    "pubDate": "Sat, 26 Dec 2026 01:01:17 GMT",
+    "categories": [
+      "Polygon Lists"
+    ],
+    "description": "Busy schedule with no time to game? These eight open-world RPGs fit into short sessions, one quest or shrine at a time.",
+    "contentEncoded": "<p>Raise your hand if this has ever happened to you: A friend texts you a screenshot of a map with 400 icons on it and the message “you’re going to <em>love</em> this game.” You’re excited — the map is detailed, the game looks great, and you do love it…for about 10 seconds. Until you check your calendar and remember that you’ve got a dentist appointment, three work deadlines, and a birthday dinner to prepare for, so that map is going to have to stay unexplored for a minute. (My hand is raised.)</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22138241/Immortals_Fenyx_Rising_beginners_guide.png",
+      "type": "image/jpeg",
+      "length": "2439567"
+    },
+    "decision": "keep",
+    "reason": "Game recommendations and features about games",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-26T02:35:24.312Z"
+  },
+  {
+    "guid": "https://www.polygon.com/wishlister-dec-25/",
+    "title": "6 Upcoming Steam Games to Wishlist After Christmas",
+    "link": "https://www.polygon.com/wishlister-dec-25/",
+    "creator": "Giovanni Colantonio",
+    "pubDate": "Sat, 26 Dec 2026 00:30:16 GMT",
+    "categories": [
+      "Wishlister",
+      "Steam"
+    ],
+    "description": "Now that your holiday shopping is done, it's time to window shop for upcoming Steam games that you can add to your wishlist today.",
+    "contentEncoded": "<p>We’re a few weeks removed from <a href=\"https://www.polygon.com/the-game-awards-2026-all-news-trailers-reveals/\" target=\"_blank\">The Game Awards</a>, which means that we’ve had plenty of time to digest all the biggest announcements from the awards show. We’re heading into 2027 hungry for<em> The Witcher 4</em>, <em>Star Wars: Knights of the Old Republic Remake</em>,<em> Resident Evil Veronica</em>, and more. But the more time passes, the easier it is for some of the smaller announcements from a crowded week to get lost in the shuffle.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/c2135-climbing-wall.jpg",
+      "type": "image/jpeg",
+      "length": "514"
+    },
+    "decision": "keep",
+    "reason": "Game news and announcements; upcoming games to watch",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-26T02:35:24.312Z"
+  },
+  {
+    "guid": "https://www.polygon.com/best-switch-2-games-december-2026/",
+    "title": "The 25 Best Switch 2 Games",
+    "link": "https://www.polygon.com/best-switch-2-games-december-2026/",
+    "creator": "Oli Welsh",
+    "pubDate": "Sat, 26 Dec 2026 00:24:56 GMT",
+    "categories": [
+      "What to Play",
+      "Nintendo",
+      "Nintendo Switch 2"
+    ],
+    "description": "The best Nintendo Switch 2 games include Zelda: Ocarina of Time, Fire Emblem: Fortune's Weave, and plenty more.",
+    "contentEncoded": "<p>That's in addition to stellar third-party support, with almost unanimous buy-in from indies and several big publishers going all-in on porting their biggest titles to Switch 2 — notably Square Enix, with the Final Fantasy 7 series, and Capcom, with Resident Evil, Onimusha, <em>Pragmata</em>, and more coming.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zelda-ocarina-of-time-great-deku-tree-and-link.jpg",
+      "type": "image/jpeg",
+      "length": "367"
+    },
+    "decision": "keep",
+    "reason": "Game recommendations and roundup for Switch 2",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-26T02:35:24.312Z"
+  },
+  {
+    "guid": "https://www.polygon.com/john-wick-animated-movie-keanu-reeves/",
+    "title": "Keanu Reeves Sets Official Return to John Wick Franchise for New Movie",
+    "link": "https://www.polygon.com/john-wick-animated-movie-keanu-reeves/",
+    "creator": "Austin Manchester",
+    "pubDate": "Fri, 25 Dec 2026 23:30:17 GMT",
+    "categories": [
+      "Movies",
+      "John Wick"
+    ],
+    "description": "Keanu Reeves will officially star in an animated John Wick prequel movie from creator Chad Stahelski. John Wick 5 is also in development.",
+    "contentEncoded": "<p>Though <a href=\"https://www.polygon.com/entertainment/23870227/john-wick-movies-video-game-logic/\" target=\"_blank\">John Wick</a> seemingly met his end in <a href=\"https://www.polygon.com/23653939/john-wick-chapter-4-eat-the-rich/\" target=\"_blank\"><em>John Wick: Chapter 4</em></a>, actor Keanu Reeves isn't done with his stylish assassin character just yet. A fifth John Wick live-action movie is reportedly in development, and director Chad Stahelski is also working on an <a href=\"https://www.polygon.com/anime/551982/chad-stahelski-lazarus-john-wick-animation-interview/\" target=\"_blank\">animated prequel film</a>. Now, Reeves is officially confirmed to return for the latter.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/16282061/fin04_jw3_1sht_johnwick_vf.jpg",
+      "type": "image/jpeg",
+      "length": "915754"
+    },
+    "decision": "toss",
+    "reason": "Action franchise news without prestige or horror substance",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-26T02:35:24.312Z"
+  },
+  {
+    "guid": "https://www.polygon.com/dragon-age-alternatives-2027-rpgs/",
+    "title": "4 Fantasy RPGs Out in 2027 That Are Better Than Waiting For a New Dragon Age",
+    "link": "https://www.polygon.com/dragon-age-alternatives-2027-rpgs/",
+    "creator": "Rebecca Corgan",
+    "pubDate": "Fri, 25 Dec 2026 22:30:17 GMT",
+    "categories": [
+      "Polygon Lists",
+      "Dragon Age"
+    ],
+    "description": "Dragon Age might not ever get a new entry, but you can fill the void soon with these four exciting upcoming fantasy RPGs.",
+    "contentEncoded": "<p>The fire’s burning low. The road ahead looks grim. The companion who has spent half your journey needling you clearly has something on their mind, and you’re one or two correct dialogue choices away from getting them to spill. You pick a reply. You feel it land. Then somebody makes a joke about cheese, and the tension breaks.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/solasta-2-party-loading-screen.jpg",
+      "type": "image/jpeg",
+      "length": "324"
+    },
+    "decision": "keep",
+    "reason": "Upcoming RPG recommendations and game features",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-26T02:35:24.312Z"
+  },
+  {
     "guid": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-25-27/",
     "title": "10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (December 25 – 27)",
     "link": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-25-27/",
@@ -13196,95 +13329,5 @@
     "reason": "Book recommendations list, not gaming or adjacent Polygon content.",
     "decidedBy": "claude",
     "firstSeen": "2026-11-26T12:13:20.741Z"
-  },
-  {
-    "guid": "https://www.polygon.com/ridley-scott-alien-leaving-netflix/",
-    "title": "Ridley Scott’s Sci-Fi Thriller Masterpiece Is Officially Being Removed From Netflix",
-    "link": "https://www.polygon.com/ridley-scott-alien-leaving-netflix/",
-    "creator": "Maria Loreto",
-    "pubDate": "Thu, 26 Nov 2026 00:01:17 GMT",
-    "categories": [
-      "What to Watch",
-      "Alien",
-      "Movies",
-      "Alien"
-    ],
-    "description": "Ridley Scott's Alien leaves Netflix on Dec. 1. Here's why the 1979 sci-fi horror classic's restraint still makes it the best movie in the franchise.",
-    "contentEncoded": "<p>Ridley Scott is one of those staple filmmakers. The 88-year-old English director has made countless noteworthy films, TV shows, and commercials over the course of his prolific career, dabbling in so many genres that it’s difficult to narrow down the parameters of his work. With the release of this year’s <a href=\"https://www.polygon.com/the-dog-stars-review-ridley-scott/\" target=\"_blank\"><em>The Dog Stars</em></a>, Scott has directed 31 feature films. They don’t all share the same characteristics, but broadly, his films are known for huge and immersive sets, battles on an epic scale, and big and heady concepts.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/alien_2.jpg",
-      "type": "image/jpeg",
-      "length": "143"
-    },
-    "decision": "keep",
-    "reason": "Horror film review/analysis of classic Alien; prestige project.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-26T02:46:53.086Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-adrenaline-how-to-get/",
-    "title": "How to get adrenaline in GTA 6",
-    "link": "https://www.polygon.com/gta-6-adrenaline-how-to-get/",
-    "creator": "Josh Broadwell",
-    "pubDate": "Wed, 25 Nov 2026 22:57:40 GMT",
-    "categories": [
-      "Guides",
-      "Grand Theft Auto 6"
-    ],
-    "description": "You can get more adrenaline in GTA 6 by looking in specific places at robbery locations or in ambulances. Here's how to get adrenaline in GTA 6",
-    "contentEncoded": "<p><strong>Adrenaline</strong> acts as an emergency boost to all your stats in <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a>, as it temporarily negates health, stamina, and focus loss. It's meant to get you out of an emergency situation safely or help you burst into a tense situation and mop it up fast. Unlike Zombix and other restoratives, though, you can't buy adrenaline — not from anywhere we've found so far, at least — nor can you expect to find it in abundance throughout Leonida. There is, however, a small set of locations you can reliably get adrenaline from.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-adrenaline.jpg",
-      "type": "image/jpeg",
-      "length": "500761"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-26T02:46:53.086Z"
-  },
-  {
-    "guid": "https://www.polygon.com/exoprimal-capcom-shutting-down-2027/",
-    "title": "Capcom Is Officially Killing Its 'Jurassic World Meets Overwatch' Shooter",
-    "link": "https://www.polygon.com/exoprimal-capcom-shutting-down-2027/",
-    "creator": "Michael McWhertor",
-    "pubDate": "Wed, 25 Nov 2026 22:23:21 GMT",
-    "categories": [
-      "Gaming",
-      "Exoprimal"
-    ],
-    "description": "Exoprimal, the not-Dino Crisis multiplayer shooter, is officially shutting down in 2027, four years after is PlayStation, Xbox, and PC launch.",
-    "contentEncoded": "<p>Four years after <a href=\"https://www.polygon.com/reviews/23802000/exoprimal-review-exosuits-dinosaurs-game-pass-ps5-pc-xbox/\" target=\"_blank\">the game's launch</a>, Capcom is officially shutting down <em><a href=\"https://www.polygon.com/game/exoprimal/40861/\" target=\"_blank\">Exoprimal</a></em>, the company's 5v5 action game about a futuristic dinosaur crisis. Capcom announced Tuesday that service for <em>Exoprimal</em> will be discontinued in September 2027 — meaning that <em>Exoprimal </em>will no longer be playable — and that the game will no longer be sold starting in March 2027.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ss_e86abd66a1098f48451d0659216b16c2a75f1b84-1920x1080.jpg",
-      "type": "image/jpeg",
-      "length": "665"
-    },
-    "decision": "keep",
-    "reason": "Video game shutdown news; industry/business update.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-26T02:46:53.086Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-peewees-billboard-location-challenge-waink/",
-    "title": "All Peewees Billboard locations in GTA 6",
-    "link": "https://www.polygon.com/gta-6-peewees-billboard-location-challenge-waink/",
-    "creator": "Johnny Yu",
-    "pubDate": "Wed, 25 Nov 2026 22:18:47 GMT",
-    "categories": [
-      "Guides",
-      "Grand Theft Auto 6"
-    ],
-    "description": "Peewees Billboards will lead you to a grand prize in GTA 6. Here's where you can find them all, how to solve the puzzle, and how to claim the reward.",
-    "contentEncoded": "<p><strong>Peewees Billboards</strong> are one of the many scannable WAiNK collectibles in <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a>, but they're also part of the Mr. Enigma X Peewees scavenger hunt. Mr. Enigma, a play on Dr. Pepper, and the Peewees, a play on Popeyes, have teamed up to create a challenge where you must find four Peewees billboards, and you'll earn a valuable reward.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/peewees-billboard_gta6.jpg",
-      "type": "image/jpeg",
-      "length": "371"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-26T02:46:53.086Z"
   }
 ]
