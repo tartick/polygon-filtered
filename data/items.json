@@ -1,5 +1,232 @@
 [
   {
+    "guid": "https://www.polygon.com/elden-ring-video-game-architecture-book-chapter-5-excerpt/",
+    "title": "The Key To Elden Ring's Near-Perfect Open World Isn't What You Think",
+    "link": "https://www.polygon.com/elden-ring-video-game-architecture-book-chapter-5-excerpt/",
+    "creator": "Patricia Hernandez",
+    "pubDate": "Sat, 26 Dec 2026 15:30:17 GMT",
+    "categories": [
+      "Elden Ring",
+      "Elden Ring"
+    ],
+    "description": "A new Elden Ring release takes as closer look at FromSoftware's world design and how the RPG developer pulled off its amazing open world",
+    "contentEncoded": "<p>Fans remember games like <a href=\"https://www.polygon.com/elden-ring/\" target=\"_blank\"><em>Elden Ring</em></a><span>primarily for their boss battles</span>, but the bulk of the game isn't necessarily spent fighting for your life against an endless flurry of impossible behemoths. What really sets the tone for those encounters is the scenery, and in this respect, <span>FromSoftware is a master architect</span>.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25505194/cerulean_coast_elden_ring_24.jpg",
+      "type": "image/jpeg",
+      "length": "302334"
+    },
+    "decision": "keep",
+    "reason": "Elden Ring game design analysis and world-building feature",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-26T15:38:24.365Z"
+  },
+  {
+    "guid": "https://www.polygon.com/best-video-game-weirdos-2026/",
+    "title": "2026’s Weirdest Little Guys in Video Games, Ranked",
+    "link": "https://www.polygon.com/best-video-game-weirdos-2026/",
+    "creator": "Jen Glennon",
+    "pubDate": "Sat, 26 Dec 2026 15:30:17 GMT",
+    "categories": [
+      "Best of the Year",
+      "Star Wars: Galactic Racer",
+      "Grand Theft Auto 6",
+      "Fire Emblem: Fortune's Weave",
+      "Mina the Hollower",
+      "Pragmata"
+    ],
+    "description": "From scholarly body-snatchers to killer clowns, games turned out a bumper crop of eccentric characters this year",
+    "contentEncoded": "<p> Cal is a devoted friend to Jason and Lucia throughout <em>GTA 6</em>, <span>starting with the game’s very first action-packed mission</span> in the Kingfisher camp. But he doesn’t share the big-money dreams of his felonious besties. Cal is perfectly content to go fishing, knock back a few brewskis, play some video games, and throw some meat on the grill.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/biddy-blas.avif",
+      "type": "image/jpeg",
+      "length": "191"
+    },
+    "decision": "keep",
+    "reason": "Year-end video game character retrospective and ranking",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-26T15:38:24.365Z"
+  },
+  {
+    "guid": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-dec-25-jan-1/",
+    "title": "Every Free Game on Steam Right Now (Dec. 25-Jan. 1)",
+    "link": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-dec-25-jan-1/",
+    "creator": "Ashely Claudino",
+    "pubDate": "Sat, 26 Dec 2026 15:20:33 GMT",
+    "categories": [
+      "Gaming",
+      "Steam"
+    ],
+    "description": "Check out the free games you can try out this week across all digital platforms.",
+    "contentEncoded": "<p>Every week, there are limited-time offers that allow players to enjoy games for free, whether as temporary or permanent additions to their digital libraries. Here's everything that frugal and curious gaming fans can enjoy between Dec. 4 and Dec. 10, so they can make the most of their week without spending a dime.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/steam-warhammer-space-marine.jpg",
+      "type": "image/jpeg",
+      "length": "608"
+    },
+    "decision": "toss",
+    "reason": "Free games list is filler content without substance",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-26T15:38:24.365Z"
+  },
+  {
+    "guid": "https://www.polygon.com/artificial-intelligence-ai-content-rejection-increase-study/",
+    "title": "Gamers Are Increasingly Rejecting One of the Industry’s Biggest Trends",
+    "link": "https://www.polygon.com/artificial-intelligence-ai-content-rejection-increase-study/",
+    "creator": "Ashely Claudino",
+    "pubDate": "Sat, 26 Dec 2026 15:18:54 GMT",
+    "categories": [
+      "Gaming",
+      "AI"
+    ],
+    "description": "While AI has become a common tool in entertainment, consumers are starting to reject it.",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/ai-artificial-intelligence/\" target=\"_blank\">Artificial intelligence</a> continues to evolve, becoming an increasingly prominent part of everyday life. The AI boom has also reached most fields of the entertainment industry, wreaking havoc. While some see it as a way to maximize productivity and push creativity to its limits, others believe it is the reason behind industry layoffs and avoidable errors. It remains a controversial topic of discussion as people's opinions about it differ greatly.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/nintendoswitch2_professor_layton_and_the_new_world_of_steam_screenshot-4.png",
+      "type": "image/jpeg",
+      "length": "2486"
+    },
+    "decision": "keep",
+    "reason": "Gaming industry trend analysis with consumer reception data",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-26T15:38:24.365Z"
+  },
+  {
+    "guid": "https://www.polygon.com/fortnite-lord-of-the-rings-announcement-trailer-lotr-collab/",
+    "title": "Fortnite Officially Announces Lord of the Rings Crossover with Epic Trailer",
+    "link": "https://www.polygon.com/fortnite-lord-of-the-rings-announcement-trailer-lotr-collab/",
+    "creator": "Ashely Claudino",
+    "pubDate": "Sat, 26 Dec 2026 15:13:35 GMT",
+    "categories": [
+      "Gaming",
+      "Fortnite",
+      "The Lord of the Rings"
+    ],
+    "description": "Fans can get a first look at the upcoming Lord of the Rings x Fortnite collaboration in the first official teaser.",
+    "contentEncoded": "<p>Recent leaks pointed to The Lord of the Rings as the next major crossover in <a href=\"https://www.polygon.com/fortnite/\" target=\"_blank\"><em>Fortnite</em></a>. Reports from various dataminers suggested that the collaboration would include a <a href=\"https://www.polygon.com/fortnite-lord-of-the-rings-lotr-release-date-leak/\" target=\"_blank\">massive New Year's event</a>, character skins, fun emotes, and even dangerous boss fights.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gandalf-the-white-fortnite.jpg",
+      "type": "image/jpeg",
+      "length": "256"
+    },
+    "decision": "keep",
+    "reason": "Major game crossover announcement with official trailer",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-26T15:38:24.365Z"
+  },
+  {
+    "guid": "https://www.polygon.com/oswald-trailer/",
+    "title": "Oswald Looks Like Disney's Answer To Coyote Vs. ACME In First Trailer",
+    "link": "https://www.polygon.com/oswald-trailer/",
+    "creator": "Tomas Franzese",
+    "pubDate": "Sat, 26 Dec 2026 15:09:44 GMT",
+    "categories": [
+      "Disney",
+      "Oswald: The Lucky Rabbit"
+    ],
+    "description": "The upcoming Disney Plus series also blends animation and live action footage",
+    "contentEncoded": "<p>On Christmas, Disney released the first trailer for <a href=\"https://www.polygon.com/oswald-disney-plus-epic-mickey-d23/\" target=\"_blank\"><em>Oswald</em></a>, an upcoming three-episode Disney Plus series that blends live action and animation like <a href=\"https://www.polygon.com/coyote-vs-acme-director-screenwriter-interview/\" target=\"_blank\"><em>Coyote vs. ACME</em></a> and stars one of the company's more obscure characters. It already looks incredibly charming, albeit while not-so-subtly encouraging the viewer to visit Disneyland.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/oswald-alternate.png",
+      "type": "image/jpeg",
+      "length": "5665"
+    },
+    "decision": "toss",
+    "reason": "TV show news without substantial gaming connection",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-26T15:38:24.365Z"
+  },
+  {
+    "guid": "https://www.polygon.com/heated-rivalry-season-2-first-look-2027-release-window/",
+    "title": "Crave's Hit Drama Teases Season 2 With a First Look and a 2027 Release",
+    "link": "https://www.polygon.com/heated-rivalry-season-2-first-look-2027-release-window/",
+    "creator": "Rachel Leishman",
+    "pubDate": "Sat, 26 Dec 2026 15:00:17 GMT",
+    "categories": [
+      "News",
+      "Heated Rivalry"
+    ],
+    "description": "The hit Crave series, which stars Hudson Williams and Connor Storrie, is set to release in spring of 2027.",
+    "contentEncoded": "<p>It is rare in the modern age to have a show captivate audiences and have, for the most part, people agree on it. Late 2025 one show did that and held public attention for quite some time. But its been a year since its release and fans are waiting for more. Now, new images from Season 2 of the hit series have been released with a release window of spring 2027! </p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/heated-rivalry.jpg",
+      "type": "image/jpeg",
+      "length": "665"
+    },
+    "decision": "toss",
+    "reason": "Generic TV series renewal announcement",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-26T15:38:24.365Z"
+  },
+  {
+    "guid": "https://www.polygon.com/final-fantasy-7-rebirth-no-promises-to-keep/",
+    "title": "One Of Final Fantasy 7 Rebirth's Most Iconic Scenes Was A Last-Minute Addition",
+    "link": "https://www.polygon.com/final-fantasy-7-rebirth-no-promises-to-keep/",
+    "creator": "Tomas Franzese",
+    "pubDate": "Sat, 26 Dec 2026 14:30:54 GMT",
+    "categories": [
+      "News",
+      "Final Fantasy 7 Rebirth",
+      "Final Fantasy VII Revelation"
+    ],
+    "description": "Aerith's No Promises to Keep performance wasn't always part of Final Fantasy 7 Rebirth",
+    "contentEncoded": "<p>While <a href=\"https://www.polygon.com/final-fantasy-7-revelation/\" target=\"_blank\"><em>Final Fantasy 7 Revelation</em></a> is only a few months away, we're still learning new things about <em>Final Fantasy 7 Remake</em> and <em>Rebirth</em>. In a new retrospective video with Game Informer, director Naoki Hamaguchi discussed the development origins of Aerith's 'No Promises to Keep' performance in <em>Rebirth</em>, revealing that the scene wasn't originally planned for the game.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ff7-promises-to-keep.jpg",
+      "type": "image/jpeg",
+      "length": "498"
+    },
+    "decision": "keep",
+    "reason": "Final Fantasy game development insight and feature",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-26T15:38:24.365Z"
+  },
+  {
+    "guid": "https://www.polygon.com/jumanji-open-world-movie-streaming-release-date-vod-netflix/",
+    "title": "When Will Jumanji: Open World Come to Streaming, Blu-ray, and DVD?",
+    "link": "https://www.polygon.com/jumanji-open-world-movie-streaming-release-date-vod-netflix/",
+    "creator": "Sam Nelson",
+    "pubDate": "Sat, 26 Dec 2026 14:00:17 GMT",
+    "categories": [
+      "FYI",
+      "Jumanji: Open World",
+      "Fantasy"
+    ],
+    "description": "Here’s when the game will be coming home",
+    "contentEncoded": "<p>Jacob Kasdan brought the world of Chris Van Allsburg’s children’s book <em>Jumanji</em> back to theaters in 2017. His new trilogy imagined that the magical board game featured in Joe Johnston’s 1995 film transformed into a video game to lure in a new generation of unsuspecting kids.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-cast-of-jumanji-open-world-on-a-train.jpg",
+      "type": "image/jpeg",
+      "length": "6343"
+    },
+    "decision": "toss",
+    "reason": "Streaming release date list is filler clickbait",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-26T15:38:24.365Z"
+  },
+  {
+    "guid": "https://www.polygon.com/video/the-scene-that-made-them-all-stop/",
+    "title": "The scene that made them all STOP",
+    "link": "https://www.polygon.com/video/the-scene-that-made-them-all-stop/",
+    "creator": "Simone de Rochefort",
+    "pubDate": "Sat, 26 Dec 2026 13:28:18 GMT",
+    "categories": [
+      "No social",
+      "Fire Emblem: Fortune's Weave"
+    ],
+    "description": "Which Fire Emblem: Fortune's Weave scene is Jimmie Yamaguchi talking about?",
+    "contentEncoded": "<p>Which Fire Emblem: Fortune's Weave scene is Jimmie Yamaguchi talking about? </p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-scene-that-made-them-all-stop.png",
+      "type": "image/jpeg",
+      "length": "1240"
+    },
+    "decision": "keep",
+    "reason": "Fire Emblem game scene discussion and analysis",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-26T15:38:24.365Z"
+  },
+  {
     "guid": "https://www.polygon.com/the-fifth-element-leaving-tubi-december-2026/",
     "title": "Bruce Willis’ Action Sci-Fi Cult Classic Is About to Disappear From Free Streaming",
     "link": "https://www.polygon.com/the-fifth-element-leaving-tubi-december-2026/",
@@ -13172,116 +13399,5 @@
     "reason": "Streaming content leaving service, clickbait pattern.",
     "decidedBy": "claude",
     "firstSeen": "2026-11-26T21:52:34.971Z"
-  },
-  {
-    "guid": "https://www.polygon.com/sopranos-road-to-respect-anniversary/",
-    "title": "20 Years Ago, The Sopranos PS2 Game Sank So GTA 6 Could Swim",
-    "link": "https://www.polygon.com/sopranos-road-to-respect-anniversary/",
-    "creator": "Giovanni Colantonio",
-    "pubDate": "Thu, 26 Nov 2026 11:00:18 GMT",
-    "categories": [
-      "Opinion",
-      "The Sopranos: Road to Respect"
-    ],
-    "description": "Grand Theft Auto 6 would probably exist without The Sopranos: Road to Respect, but it's funny to imagine that it wouldn't.",
-    "contentEncoded": "<p>Part of what makes <a href=\"https://www.polygon.com/gta-6-review/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> feel like a major cultural moment is that there’s never been a game quite like it. There are plenty of open-world games that share a similar structure, but there’s very little in the way of big-budget sandbox crime simulators that balance rich storytelling with emergent chaos. If you want to play a game like GTA in 2026, your only real option is GTA.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/sopranos-road-to-respect-characters.jpg",
-      "type": "image/jpeg",
-      "length": "170"
-    },
-    "decision": "keep",
-    "reason": "Video game analysis connecting The Sopranos PS2 game to GTA 6 industry impact.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-26T12:13:20.741Z"
-  },
-  {
-    "guid": "https://www.polygon.com/outlander-2008-defense-turkey-day/",
-    "title": "'Alien' Meets 'Vikings' in a 2008 Sci-Fi Spin on Beowulf That Deserves Redemption",
-    "link": "https://www.polygon.com/outlander-2008-defense-turkey-day/",
-    "creator": "Sam Nelson",
-    "pubDate": "Thu, 26 Nov 2026 10:00:18 GMT",
-    "categories": [
-      "Turkey Day",
-      "Outlander",
-      "Sci-Fi"
-    ],
-    "description": "A space marine learns to love Norse drinking games",
-    "contentEncoded": "<p>Beowulf is one of the oldest surviving pieces of English literature, and its story of a hero defending the Danes from a monster has inspired numerous adaptations. John McTiernan told the story in his 1999 film <em>The 13th Warrior,</em> and Robert Zemeckis used motion capture for a 2007 version. But my favorite telling of the story eschews history and fantasy to turn the tale of Beowulf and Grendel into an <a href=\"https://www.polygon.com/tag/alien/\" target=\"_blank\"><em>Alien</em></a><em>-</em>inspired <a href=\"https://www.polygon.com/sci-fi/\" target=\"_blank\">sci-fi</a> action flick.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/wulfric-jack-huston-and-kainan-jim-caviezel-stand-together-in-heorot-in-outlander.jpg",
-      "type": "image/jpeg",
-      "length": "529"
-    },
-    "decision": "toss",
-    "reason": "Nostalgia retrospective about 2008 sci-fi film, not game-related.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-26T12:13:20.741Z"
-  },
-  {
-    "guid": "https://www.polygon.com/sally-brown-rock-snakes-peanuts/",
-    "title": "51 Years Later, One of Peanuts’ Best Sally Brown Strips Is Still a Perfect School Joke",
-    "link": "https://www.polygon.com/sally-brown-rock-snakes-peanuts/",
-    "creator": "Thomas Hindmarch",
-    "pubDate": "Thu, 26 Nov 2026 09:30:18 GMT",
-    "categories": [
-      "Opinion",
-      "comic strip"
-    ],
-    "description": "In a 1975 Peanuts strip, Sally Brown turns a tip from Linus about rock snakes into one of her funniest school reports.",
-    "contentEncoded": "<p>For years, one of the problems with reading Charles Schulz's <a href=\"https://www.polygon.com/best-peanuts-comic-strip-ever/\" target=\"_blank\"><em>Peanuts</em></a> was <span>the inconsistency among its collected editions</span>. You'd think that <em>Peanuts’ </em>publishers, <span>as the stewards of one of the most influential comic strips</span> in the Western world, would simply reprint the <a href=\"https://www.polygon.com/comics/\" target=\"_blank\">comics</a> in chronological order. <span>It was rarely that simple.</span></p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/linus-van-pelt-sally-brown-the-snoopy-show.jpg",
-      "type": "image/jpeg",
-      "length": "209"
-    },
-    "decision": "toss",
-    "reason": "Comic strip retrospective, not gaming or Polygon core content.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-26T12:13:20.741Z"
-  },
-  {
-    "guid": "https://www.polygon.com/the-lord-of-the-rings-hunt-for-gollum-production-end/",
-    "title": "The Lord of the Rings’ Next Movie Officially Wraps Production, but Now the Hard Part Begins",
-    "link": "https://www.polygon.com/the-lord-of-the-rings-hunt-for-gollum-production-end/",
-    "creator": "Francesco Cacciatore",
-    "pubDate": "Thu, 26 Nov 2026 09:16:01 GMT",
-    "categories": [
-      "News",
-      "The Lord of the Rings: The Hunt for Gollum"
-    ],
-    "description": "Will Andy Serkis' 'The Hunt for Gollum' be able to revitalize the franchise more than a decade after The Hobbit trilogy?",
-    "contentEncoded": "<p><a href=\"https://x.com/warnerbros/status/2125651261492256856?s=19\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Warner Bros. announced</a> on Nov. 25, 2026, that <span>production on the next installment</span> in The Lord of the Rings movie franchise has wrapped. <em>The Hunt for Gollum</em>, directed by Andy Serkis, is currently headed for post-production ahead of the movie's Dec. 17, 2027 release. The news follows <a href=\"https://www.polygon.com/lord-of-the-rings-hunt-for-gollum-filming-wrapped-announced/\" target=\"_blank\">Serkis' announcement</a> in November <span>that filming had ended</span>.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/19765023/thehobbitanunexpectedjourney_warnerbros_photo18.jpg",
-      "type": "image/jpeg",
-      "length": "4140095"
-    },
-    "decision": "toss",
-    "reason": "Film production news without notable substance or prestige anchor.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-26T12:13:20.741Z"
-  },
-  {
-    "guid": "https://www.polygon.com/torchwood-remains-the-best-doctor-who-spin-off/",
-    "title": "20 Years Later, One of TV’s Greatest Sci-Fi Franchises Still Hasn’t Topped Its Riskiest Spin-Off",
-    "link": "https://www.polygon.com/torchwood-remains-the-best-doctor-who-spin-off/",
-    "creator": "Aimee Hart",
-    "pubDate": "Thu, 26 Nov 2026 09:00:17 GMT",
-    "categories": [
-      "Turkey Day",
-      "Torchwood"
-    ],
-    "description": "Russell T. Davies did an amazing job on 'The War Between Land and Sea,' but if you ask us, it's still no 'Torchwood.'",
-    "contentEncoded": "<p>Last year was a mixed bag for Whovians. Disney dumped <a href=\"http://polygon.com/doctor-who\" target=\"_blank\"><em>Doctor Who</em></a>, leaving the franchise in such dire straits that the BBC had no choice but to look for someone new to steer the long-running sci-fi show into a new era. That said, the franchise also got a major win with Russell T. Davies and director Dylan Holmes-Williams’s climate-focused spin-off, <a href=\"https://www.polygon.com/doctor-who-spin-off-ratings-war-land-sea/\" target=\"_blank\"><em>The War Between Land and Sea</em></a>, which debuted in the U.K. that December but still hasn't officially been released in the U.S.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/cyberwoman-torchwood.jpg",
-      "type": "image/jpeg",
-      "length": "163"
-    },
-    "decision": "toss",
-    "reason": "TV retrospective, not horror, prestige, or genuinely anticipated project.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-26T12:13:20.741Z"
   }
 ]
