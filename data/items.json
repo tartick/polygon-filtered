@@ -1,5 +1,53 @@
 [
   {
+    "guid": "https://www.polygon.com/twilight-netflix-new-series-midnight-sun/",
+    "title": "Netflix Officially Confirms New Twilight Series for Two Seasons",
+    "link": "https://www.polygon.com/twilight-netflix-new-series-midnight-sun/",
+    "creator": "Ashely Claudino",
+    "pubDate": "Sun, 27 Dec 2026 02:45:17 GMT",
+    "categories": [
+      "News",
+      "Twilight",
+      "Midnight Sun"
+    ],
+    "description": "Midnight Sun, the retelling of Twilight from Edward Cullen's point of view, is coming to Netflix as a two-season animated series.",
+    "contentEncoded": "<p>Love it or hate it, you've probably encountered the <a href=\"https://www.polygon.com/in-defense-of-twilights-sparkly-x-men-vampires/\" target=\"_blank\">Twilight</a> series at some point in your life. And the popularity of the vampire romantic drama is not over yet: Netflix is taking <em>Midnight Sun</em>, a 2020 novel that retells <em>Twilight</em> from Edward Cullen's perspective, and turning it into an <a href=\"https://www.polygon.com/animation-cartoons/\" target=\"_blank\">animated</a><a href=\"http://polygon.com/tv\" target=\"_blank\">television</a> series.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23286244/Twilight_main.jpeg",
+      "type": "image/jpeg",
+      "length": "903004"
+    },
+    "decision": "toss",
+    "reason": "Generic TV series renewal announcement, not horror or prestige content.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-27T02:47:24.255Z"
+  },
+  {
+    "guid": "https://www.polygon.com/star-wars-2026-best-movies-shows-books-series/",
+    "title": "11 Ways Star Wars Proved It’s Far From Dead in 2026",
+    "link": "https://www.polygon.com/star-wars-2026-best-movies-shows-books-series/",
+    "creator": "Aimee Hart",
+    "pubDate": "Sun, 27 Dec 2026 01:01:17 GMT",
+    "categories": [
+      "Polygon Lists",
+      "Star Wars",
+      "Sci-Fi",
+      "Movies",
+      "Books"
+    ],
+    "description": "Star Wars may not be the juggernaut it used to be, but as 2026 proves, Lucasfilm is still capable of delivering wins for a galaxy far, far away.",
+    "contentEncoded": "<p>Next year marks the 50th anniversary of George Lucas’s <a href=\"http://polygon.com/star-wars\" target=\"_blank\"><em>Star Wars</em></a>, a film that kicked off a multimedia franchise that has captivated fans ever since. Star Wars in 2026 is in a very different place than it was in 1977. Instead of following the tales of Luke Skywalker, Leia Organa, and Han Solo, a vast array of other characters has taken center stage, with new additions (such as Biddy Blas, <em>scrib doon</em>) and old favorites bringing fans in for even more Star Wars adventures throughout the year.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/star-wars-1977-uk-poster-detail.jpg",
+      "type": "image/jpeg",
+      "length": "1175"
+    },
+    "decision": "toss",
+    "reason": "Star Wars franchise churn; 'fans are furious' style piece about big franchises.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-27T02:47:24.255Z"
+  },
+  {
     "guid": "https://www.polygon.com/nicolas-cage-the-retirement-plan-netflix-success/",
     "title": "Forget New Releases, Nicolas Cage's Crime Thriller Is Winning Netflix Right Now",
     "link": "https://www.polygon.com/nicolas-cage-the-retirement-plan-netflix-success/",
