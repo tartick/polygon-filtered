@@ -1,5 +1,206 @@
 [
   {
+    "guid": "https://www.polygon.com/gta-6-hunting-unlock-sell-how-to/",
+    "title": "How to hunt animals in GTA 6",
+    "link": "https://www.polygon.com/gta-6-hunting-unlock-sell-how-to/",
+    "creator": "Paulo Kawanishi",
+    "pubDate": "Mon, 28 Dec 2026 19:46:49 GMT",
+    "categories": [
+      "Guides",
+      "Grand Theft Auto 6"
+    ],
+    "description": "Here's how to unlock hunting in GTA 6, how hunting works, and how to sell animals you have hunted to earn money.",
+    "contentEncoded": "<p><strong>Hunting animals</strong> is one of the secondary activities in <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a>. There's a list of 61 animals to hunt, including some rare ones to look for, and even a system where the quality of each target is examined. Although completely optional, hunting is a good way to earn some money and get closer to reaching 100% completion.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_hunting_lead.jpg",
+      "type": "image/jpeg",
+      "length": "422"
+    },
+    "decision": "toss",
+    "reason": "Rule: category \"Guides\"",
+    "decidedBy": "rule",
+    "firstSeen": "2026-12-28T19:57:00.243Z"
+  },
+  {
+    "guid": "https://www.polygon.com/mixtape-licensing-johnny-galvatron-interview/",
+    "title": "Mixtape's Soundtrack Is Licensed in Perpetuity, and Artists Licensed Songs 'for Pennies'",
+    "link": "https://www.polygon.com/mixtape-licensing-johnny-galvatron-interview/",
+    "creator": "Giovanni Colantonio",
+    "pubDate": "Mon, 28 Dec 2026 19:00:21 GMT",
+    "categories": [
+      "Interview",
+      "Mixtape"
+    ],
+    "description": "Mixtape director Johnny Galvatron explains the \"generous\" licensing deals that made the hit indie possible.",
+    "contentEncoded": "<p>As a three-hour indie game, <em><a href=\"https://www.polygon.com/mixtape-review/\" target=\"_blank\">Mixtape</a></em>might sound like a low-cost project from a development standpoint. That equation changes as soon as you play the game and hear songs by the likes of The Smashing Pumpkins, Joy Division, and The Cure. Music licensing can be a pricey proposition. <em>Grand Theft Auto 6</em> is living proof of that, which is estimated to have spent <a href=\"https://theankler.com/exclusive-the-secret-document-revealing-what-gta-vi-paid-for-music/\" target=\"_blank\">up to $16 million</a> of its budget on music alone. Thankfully, <em>Mixtape</em> didn’t need to break the bank to land killer songs.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/mixtape.jpg",
+      "type": "image/jpeg",
+      "length": "715"
+    },
+    "decision": "keep",
+    "reason": "Game industry news and artist interview about indie game soundtrack licensing.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-28T19:57:00.243Z"
+  },
+  {
+    "guid": "https://www.polygon.com/daredevil-born-again-season-3-mcu-timeline-avengers-doomsday/",
+    "title": "Marvel Officially Confirms Where ‘Daredevil: Born Again’ Season 3 Fits Into the MCU Timeline",
+    "link": "https://www.polygon.com/daredevil-born-again-season-3-mcu-timeline-avengers-doomsday/",
+    "creator": "Brian VanHooker",
+    "pubDate": "Mon, 28 Dec 2026 18:40:59 GMT",
+    "categories": [
+      "News",
+      "Daredevil: Born Again",
+      "Avengers: Doomsday",
+      "Marvel"
+    ],
+    "description": "Polygon has confirmation when Daredevil: Born Again season 3 will take place on the MCU timeline.",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/daredevil-born-again-season-2-review/\" target=\"_blank\"><em>Daredevil: Born Again</em> season 2</a> ended on <a href=\"https://www.polygon.com/daredevil-born-again-season-2-finale-pro-january-6th/\" target=\"_blank\">a huge cliffhanger</a>. The finale saw Karen Page (Deborah Ann Woll) put on trial for acts of vigilantism with Matt Murdock (Charlie Cox) defending her. Because she is being charged under the Safer Streets Initiative enacted by Mayor Wilson Fisk (Vincent D’Onofrio), Fisk is called to the witness stand.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-28-at-1-02-54-pm.jpg",
+      "type": "image/jpeg",
+      "length": "156"
+    },
+    "decision": "toss",
+    "reason": "Marvel/MCU big-franchise churn casting and timeline gossip.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-28T19:57:00.243Z"
+  },
+  {
+    "guid": "https://www.polygon.com/playstation-privacy-policy-ai-training-person-info/",
+    "title": "PlayStation Quietly Changes Privacy Policy, and Your Data Can Now Train AI",
+    "link": "https://www.polygon.com/playstation-privacy-policy-ai-training-person-info/",
+    "creator": "Michael McWhertor",
+    "pubDate": "Mon, 28 Dec 2026 17:20:11 GMT",
+    "categories": [
+      "News"
+    ],
+    "description": "Sony's new privacy policy adds disclosure that PlayStation Account holders' personal information can be used to train AI.",
+    "contentEncoded": "<p><a href=\"http://polygon.com/playstation\" target=\"_blank\">PlayStation</a> will now exploit its users' personal information to develop and train artificial intelligence and machine learning models. In fact, it appears to have been doing so since September, according to a recently publicized update to Sony Interactive Entertainment's privacy policy, which permits Sony to use personal information (PI) to \"develop, enhance, and optimize new technologies, such as AI-powered tools and capabilities.\"</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24674044/playstation_showcase_may_2023_logo.jpg",
+      "type": "image/jpeg",
+      "length": "3202313"
+    },
+    "decision": "keep",
+    "reason": "PlayStation business/industry news affecting gaming ecosystem.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-28T19:57:00.243Z"
+  },
+  {
+    "guid": "https://www.polygon.com/gta-6-chapter-4-3-hotel-y-fast-travel-tablet-hideout/",
+    "title": "GTA 6's Chapter 4 Comes With A Ragebaiting Catch",
+    "link": "https://www.polygon.com/gta-6-chapter-4-3-hotel-y-fast-travel-tablet-hideout/",
+    "creator": "Patricia Hernandez",
+    "pubDate": "Mon, 28 Dec 2026 16:47:28 GMT",
+    "categories": [
+      "Grand Theft Auto",
+      "Grand Theft Auto",
+      "Grand Theft Auto 6"
+    ],
+    "description": "A critical PSA for anyone leaving chapter 3 in GTA 6 that's useful to know even if you're already in the middle of chapter 4",
+    "contentEncoded": "<p>After <a href=\"https://www.polygon.com/gta-6-chapter-3-2-im-not-leaving-trend-tiktok-reddit-gameplay-changes/\" target=\"_blank\">spending maybe 100 hours in the third chapter</a> of <a href=\"https://www.polygon.com/gta-grand-theft-auto/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a>, I did the brave thing and finally moved on to chapter four. The post-heist chapter feels luxurious at first — Jason and Lucia get to check into a <span>five-star hotel</span> with a dedicated concierge. There's room service and <span>all sorts of car services</span> at the Y Hotel. The ocean view from the hotel room's balcony? Gorgeous. Yet there's one quiet downside to this land of luxury that's making chapter 4 feel like a slog.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-with-gun.jpg",
+      "type": "image/jpeg",
+      "length": "1147"
+    },
+    "decision": "toss",
+    "reason": "GTA 6 walkthrough/guide tip; not news or analysis.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-28T19:57:00.243Z"
+  },
+  {
+    "guid": "https://www.polygon.com/devolver-reflecting-on-going-private/",
+    "title": "Cult of the Lamb Publisher Is Officially Entering a New Era of Freedom",
+    "link": "https://www.polygon.com/devolver-reflecting-on-going-private/",
+    "creator": "Tomas Franzese",
+    "pubDate": "Mon, 28 Dec 2026 16:45:14 GMT",
+    "categories": [
+      "Exclusive",
+      "Virtue and a Sledgehammer",
+      "Cult of the Lamb",
+      "Look Outside"
+    ],
+    "description": "'As long as we stay kind of faithful to that and give fans what they want, then there'll always be a place for us'",
+    "contentEncoded": "<p>Devolver Digital, the indie publisher behind 2026 games like <a href=\"https://www.polygon.com/virtue-sledgehammer-neuroscientist-interview/\" target=\"_blank\"><em>Virtue and a Sledgehammer</em></a> and <a href=\"https://www.polygon.com/volvys-adventure-reslimed-gta-6-gag-devolver-digital/\" target=\"_blank\"><em>Volvy's Adventure: Reslimed</em></a>, went private again in September after trading on the UK's AIM market for around five years. Earlier this month, Polygon caught up with brand strategist Robbie Paterson to discuss Devolver's slate and new direction as a private company. His comments painted a picture of a company happy to control its own future.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25123060/vlcsnap_2023_11_30_13h07m17s053.png",
+      "type": "image/jpeg",
+      "length": "819082"
+    },
+    "decision": "keep",
+    "reason": "Game publisher business news and industry analysis.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-28T19:57:00.243Z"
+  },
+  {
+    "guid": "https://www.polygon.com/pokemon-pokopia-delibirds-gift-swap-event-christmas-holiday/",
+    "title": "Pokémon Pokopia 'Delibird's Gift Swap' event guide",
+    "link": "https://www.polygon.com/pokemon-pokopia-delibirds-gift-swap-event-christmas-holiday/",
+    "creator": "Paulo Kawanishi",
+    "pubDate": "Mon, 28 Dec 2026 14:55:14 GMT",
+    "categories": [
+      "Guides",
+      "Pokemon Pokopia"
+    ],
+    "description": "Here's how to complete the Pokémon Pokopia \"Delibird's Gift Swap\" event, the full list of rewards and habitats, and how to get gifts",
+    "contentEncoded": "<p><strong>\"Delibird's Gift Swap\"</strong> is a two-part event in <a href=\"https://www.polygon.com/pokemon-pokopia/\" target=\"_blank\"><em>Pokémon Pokopia</em></a> that brings the magic of the holiday season to the game. During the event, you will help Delibird to find beautifully wrapped <strong>gift boxes,</strong> and in exchange, the Pokémon will give you unique items and furniture. You'll even receive a reward for preparing a cooking pot and throwing a party.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pokopia_guide_delibirdsevent_lead.jpg",
+      "type": "image/jpeg",
+      "length": "329"
+    },
+    "decision": "toss",
+    "reason": "Rule: category \"Guides\"",
+    "decidedBy": "rule",
+    "firstSeen": "2026-12-28T19:57:00.243Z"
+  },
+  {
+    "guid": "https://www.polygon.com/best-metroidvanias-2026/",
+    "title": "The Best Metroidvanias of 2026",
+    "link": "https://www.polygon.com/best-metroidvanias-2026/",
+    "creator": "Giovanni Colantonio",
+    "pubDate": "Mon, 28 Dec 2026 14:01:17 GMT",
+    "categories": [
+      "Best of the Year"
+    ],
+    "description": "Metroidvania fans had a surprisingly great year in 2026 thanks to a slew of genre-bending adventure games.",
+    "contentEncoded": "<p>For as long as I live, I will always go to bat for the humble Metroidvania. The action-adventure format is a personal favorite of mine; there’s something supremely satisfying about a map gradually expanding as you gain new tools to bypass blocked paths. But how many ways can you make a lock-and-key game that’s been done to death in recent years? As 2026 proved, there are still plenty of ways to make a unique Metroidvania.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/castlevania-belmonts-curse-header-2.jpg",
+      "type": "image/jpeg",
+      "length": "1320"
+    },
+    "decision": "keep",
+    "reason": "Game recommendations and feature about notable genre games.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-28T19:57:00.243Z"
+  },
+  {
+    "guid": "https://www.polygon.com/disney-plus-im-away-request-single-household-controversy/",
+    "title": "Disney Under Fire After Plan Restrictions Block Streaming Away from Home",
+    "link": "https://www.polygon.com/disney-plus-im-away-request-single-household-controversy/",
+    "creator": "Ashely Claudino",
+    "pubDate": "Mon, 28 Dec 2026 13:30:24 GMT",
+    "categories": [
+      "News",
+      "Disney"
+    ],
+    "description": "Disney Plus's 'I'm away' option clashes with the service's single-household policy, rendering it useless.",
+    "contentEncoded": "<p>Disney Plus has introduced <a href=\"https://www.polygon.com/disney-plus-subscriber-agreement-ads-every-plan/\" target=\"_blank\">policies that prevent fans from escaping ads</a> regardless of their subscription plan and <a href=\"https://www.polygon.com/disney-plus-new-price-hike-september-2027/\" target=\"_blank\">raised its prices</a> several times. The streaming service has thousands of beloved shows and movies that scratch just about anyone's nostalgic itch, but sometimes it feels like that's all it has going for it, as fans become increasingly unhappy.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/muppets-kermit-miss-piggy.jpg",
+      "type": "image/jpeg",
+      "length": "735"
+    },
+    "decision": "toss",
+    "reason": "Generic streaming service news unrelated to gaming or horror.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-28T19:57:00.243Z"
+  },
+  {
     "guid": "https://www.polygon.com/star-trek-generations-streaming-free-december-2026/",
     "title": "32 Years Later, Star Trek's Most Important Movie Is Officially Free on Streaming",
     "link": "https://www.polygon.com/star-trek-generations-streaming-free-december-2026/",
@@ -13315,365 +13516,5 @@
     "reason": "Fortnite game update and event news.",
     "decidedBy": "claude",
     "firstSeen": "2026-11-28T21:40:06.719Z"
-  },
-  {
-    "guid": "https://www.polygon.com/well-dweller-silksong-replacement/",
-    "title": "2026's Best Silksong Replacement Is Officially A Hit On Steam",
-    "link": "https://www.polygon.com/well-dweller-silksong-replacement/",
-    "creator": "Austin Manchester",
-    "pubDate": "Sat, 28 Nov 2026 19:12:42 GMT",
-    "categories": [
-      "FYI",
-      "Well Dweller"
-    ],
-    "description": "Well Dweller has become one of the best Metroidvanias of 2026, and is a must-play for fans of the genre.",
-    "contentEncoded": "<p>After a long, <em>long</em> wait, <a href=\"https://www.polygon.com/game/hollow-knight-silksong/503731/\" target=\"_blank\"><em>Hollow Knight: Silksong</em></a> finally launched a year ago, and we're already getting DLC soon with December's <a href=\"https://www.polygon.com/hollow-knight-silksong-dlc-release-date-sea-of-sorrow/\" target=\"_blank\"><em>Sea of Sorrows</em> expansion</a>. But you shouldn't let your anticipation overlook one of the best Metroidvanias of 2026: <em>Well Dweller</em>, from developer Kyle Thompson. Following its September release, <em>Well Dweller</em> is currently sitting at 98% \"overwhelmingly positive\" reviews on Steam based on more than 2,000 reviews.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/silksong-1.jpg",
-      "type": "image/jpeg",
-      "length": "936"
-    },
-    "decision": "keep",
-    "reason": "Metroidvania game review and recommendation.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-28T21:40:06.719Z"
-  },
-  {
-    "guid": "https://www.polygon.com/godzilla-minus-zero-ghidorah-wrong-monster-biollante-opinion/",
-    "title": "Opinion: 'Godzilla Minus Zero' Features the Wrong Godzilla Monster",
-    "link": "https://www.polygon.com/godzilla-minus-zero-ghidorah-wrong-monster-biollante-opinion/",
-    "creator": "Francesco Cacciatore",
-    "pubDate": "Sat, 28 Nov 2026 19:00:17 GMT",
-    "categories": [
-      "Opinion",
-      "Godzilla",
-      "Godzilla Minus Zero",
-      "Godzilla vs. Biollante"
-    ],
-    "description": "Godzilla: Minus Zero was a disappointing, shallow sequel, but it could have been saved by featuring another monster from the franchise.",
-    "contentEncoded": "<p>Life is all about the choices you make. On Nov. 19, I chose to go to the cinema to watch <a href=\"https://www.polygon.com/godzilla-minus-zero-review/\" target=\"_blank\"><em>Godzilla: Minus Zero</em></a> instead of playing <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>GTA 6</em></a>. I regret it. I expected a sequel to Takashi Yamazaki’s somber, tragic reflection on loss, trauma, and violence in <a href=\"https://www.polygon.com/reviews/23940888/godzilla-minus-one-review-digital-release/\" target=\"_blank\"><em>Godzilla: Minus One</em></a>. Instead, I got the next entry in the Monsterverse franchise.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/images.jpg",
-      "type": "image/jpeg",
-      "length": "79"
-    },
-    "decision": "toss",
-    "reason": "Generic film review/opinion, not prestige or genuinely anticipated.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-28T21:40:06.719Z"
-  },
-  {
-    "guid": "https://www.polygon.com/best-eevee-evolutions-ranked/",
-    "title": "Every Eevee Evolution, Ranked From Worst To Best",
-    "link": "https://www.polygon.com/best-eevee-evolutions-ranked/",
-    "creator": "Chris Guest",
-    "pubDate": "Sat, 28 Nov 2026 18:48:26 GMT",
-    "categories": [
-      "Polygon Lists",
-      "Pokemon"
-    ],
-    "description": "Eevee and its evolutions are some of the most debated Pokémon of all time. Here we rank the Eeveelutions from worst to best.",
-    "contentEncoded": "<p><a id=\"pwos-start-1370\" target=\"_blank\"></a>Eevee, the adorable Normal-type <a href=\"https://www.polygon.com/pokemon/\" target=\"_blank\">Pokémon</a> first introduced in <em>Pokémon Red and Blue</em>, has become something of an unofficial second mascot for the franchise, thanks to its supreme cuteness and near-ubiquity throughout the mainline games. Beyond that, Eevee's ability to evolve into a whopping eight distinct forms (or Eeveelutions, as they're affectionately known), each with a different typing, makes it something of a blank canvas for exploring different battle styles and strategies.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/8-eevee-evolutions-eeveelutions-ranked.jpg",
-      "type": "image/jpeg",
-      "length": "1401"
-    },
-    "decision": "toss",
-    "reason": "Pokémon ranking list, not game news or reviews.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-28T21:40:06.719Z"
-  },
-  {
-    "guid": "https://www.polygon.com/best-games-with-permadeath/",
-    "title": "10 Games With Permadeath That Are 10/10 Masterpieces",
-    "link": "https://www.polygon.com/best-games-with-permadeath/",
-    "creator": "Jason Venter",
-    "pubDate": "Sat, 28 Nov 2026 18:31:46 GMT",
-    "categories": [
-      "Polygon Lists"
-    ],
-    "description": "Games with a permadeath mechanic can be punishing, but they find interesting ways to make up for it. Here are some of the best ones around.",
-    "contentEncoded": "<p>There’s something reassuring about knowing you can pick up some extra lives in a video game, ever since the days of <a href=\"https://www.polygon.com/game/super-mario-bros/36482/\" target=\"_blank\"><em>Super Mario Bros.</em></a> and <a href=\"https://www.polygon.com/game/pac-man/2422/\" target=\"_blank\"><em>Pac-Man</em></a>. When your character dies, the action resumes right where you left off — or pretty close to it. You don’t lose much progress. Things can continue largely as they were.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/18957246/Switch_FEThreeHouses_E3_screen_11_png_jpgcopy.jpg",
-      "type": "image/jpeg",
-      "length": "196266"
-    },
-    "decision": "keep",
-    "reason": "Game recommendations and feature analysis.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-28T21:40:06.719Z"
-  },
-  {
-    "guid": "https://www.polygon.com/shrek-5-teaser-animation-fans-divided/",
-    "title": "Shrek 5 Teaser Officially Reveals New Look, and Fans Are Divided",
-    "link": "https://www.polygon.com/shrek-5-teaser-animation-fans-divided/",
-    "creator": "Ashely Claudino",
-    "pubDate": "Sat, 28 Nov 2026 18:10:07 GMT",
-    "categories": [
-      "Entertainment",
-      "Shrek 5",
-      "Shrek"
-    ],
-    "description": "The latest Shrek 5 teaser has revealed more characters, but not everyone is happy with the redesign.",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/24195236/shrek-5-teaser-release-date-mike-myers-eddie-murphy-cameron-diaz/\" target=\"_blank\"><em>Shrek 5</em> was announced</a> in the summer of 2024 and initially scheduled to release in July 2026. After a couple of delays, DreamWorks settled on a summer 2027 launch for <em>Shrek 5</em>. With only a few months to go until its release, fans are eager to learn more about how life has been treating the inhabitants of the swamp.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/shrek-5.jpg",
-      "type": "image/jpeg",
-      "length": "152"
-    },
-    "decision": "toss",
-    "reason": "Generic film teaser, not prestige or genuinely anticipated.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-28T21:40:06.719Z"
-  },
-  {
-    "guid": "https://www.polygon.com/fire-emblem-fortunes-weave-dietrich-vampire/",
-    "title": "Fire Emblem: Fortune’s Weave’s Fan-Favorite Hero Is Definitely a Secret Vampire",
-    "link": "https://www.polygon.com/fire-emblem-fortunes-weave-dietrich-vampire/",
-    "creator": "Jen Glennon",
-    "pubDate": "Sat, 28 Nov 2026 18:01:18 GMT",
-    "categories": [
-      "Fangsgiving",
-      "Fire Emblem: Fortune's Weave"
-    ],
-    "description": "Dietrich’s got long hair, is universally considered to be sexy, and talks about blood a lot. What more evidence do you need?",
-    "contentEncoded": "<p>Ever since the release of <a href=\"https://www.polygon.com/fire-emblem-fortunes-weave/\" target=\"_blank\"><em>Fire Emblem: Fortune’s Weave</em></a><em></em>back in September, fans of the series have been arguing about which of the Four Flame Lords they like best. For my money, it’s Dietrich. That’s mostly because his route features the best supporting cast (i.e. Fabio and Esmeralda) and includes the most lore that connects to <em>Three Houses</em>. I also prefer Dietrich because I’m 100% convinced that he is a vampire, even if <em>Fortune’s Weave</em> never comes out and says so explicitly. In honor of Polygon’s annual Fangsgiving extravaganza, here are five reasons why Dietrich is totally a vampire.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/fire-emblem-fortune-s-weave-outfits.jpg",
-      "type": "image/jpeg",
-      "length": "287"
-    },
-    "decision": "keep",
-    "reason": "Fire Emblem game analysis and character feature.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-28T21:40:06.719Z"
-  },
-  {
-    "guid": "https://www.polygon.com/persona-6-next-generation-of-devs/",
-    "title": "Persona Studio Director Wants Younger Developers To Help Shape Persona 6",
-    "link": "https://www.polygon.com/persona-6-next-generation-of-devs/",
-    "creator": "Tomas Franzese",
-    "pubDate": "Sat, 28 Nov 2026 17:21:43 GMT",
-    "categories": [
-      "Gaming",
-      "Persona 6",
-      "Persona 4 Revival"
-    ],
-    "description": "Kazuhisa Wada hopes future generations of developers can give Persona 6 and other titles 'their own spin and their own flavor'",
-    "contentEncoded": "<p>P-Studio chief director Kazuhisa Wada shared his hopes for the future of the Persona series, including <a href=\"https://www.polygon.com/persona-6-super-live-2027-announced-atlus-rpg/\" target=\"_blank\"><em>Persona 6</em></a>, in a new <a href=\"https://www.ign.com/articles/the-past-present-and-future-of-persona-with-kazuhisa-wada-ign30-interview\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">interview with IGN.</a> After reflecting on his own journey as a developer, Wada voiced his openness to letting Atlus and P-Studio's next generation of developers influence the direction of <em>Persona 6</em> and the future of the popular RPG franchise.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/screenshot-2026-06-07-at-1-58-16-pm.png",
-      "type": "image/jpeg",
-      "length": "2047468"
-    },
-    "decision": "keep",
-    "reason": "Video game development news and industry insight.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-28T21:40:06.719Z"
-  },
-  {
-    "guid": "https://www.polygon.com/blade-runner-2099-showrunner-interview/",
-    "title": "58-Years Later, 'Blade Runner' Finally Adapts Philip K. Dick’s Weirdest Idea From the Book",
-    "link": "https://www.polygon.com/blade-runner-2099-showrunner-interview/",
-    "creator": "Sam Nelson",
-    "pubDate": "Sat, 28 Nov 2026 17:01:18 GMT",
-    "categories": [
-      "Interview",
-      "Blade Runner 2099",
-      "Sci-Fi"
-    ],
-    "description": "“His mind was so incredible and so rich”",
-    "contentEncoded": "<p>More than half a century later, that detail finally made it to the screen in Prime Video’s <a href=\"https://www.polygon.com/blade-runner-2099-review/\" target=\"_blank\"><em>Blade Runner 2099</em></a>. Hints of Mercerism pop up early on signs and billboards in showrunner Silka Luisa's sequel series. But episode six fully delves into the concept as Cora (Hunter Schafer), a human fugitive pretending to be a Replicant Blade Runner, returns to the abandoned Mercerite monastery where she grew up in search of a memory hidden by her mother Helena (Sheila Atim). There she encounters a Mercerite looking to spread the faith by restarting the broadcast of Mercer’s ordeal.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/blade-runner-2099-skyline.png",
-      "type": "image/jpeg",
-      "length": "2617"
-    },
-    "decision": "keep",
-    "reason": "Prestige sci-fi TV adaptation news with substance.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-28T21:40:06.719Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-rockstar-questioning-launch/",
-    "title": "GTA 6's Long Development Cycle Even Made Rockstar Question If It Would Ever Launch",
-    "link": "https://www.polygon.com/gta-6-rockstar-questioning-launch/",
-    "creator": "Tomas Franzese",
-    "pubDate": "Sat, 28 Nov 2026 16:40:06 GMT",
-    "categories": [
-      "Grand Theft Auto",
-      "Grand Theft Auto 6"
-    ],
-    "description": "Rockstar's Rob Nelson admitted that some within studio felt like GTA 6's launch day would never come",
-    "contentEncoded": "<p>While <em><a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\">Grand Theft Auto 6</a></em>is real, out now, and breaking all sorts of records <a href=\"https://www.polygon.com/gta-6-how-much-sold-week-one-rockstar-games/\" target=\"_blank\">with how well it's selling</a>, it felt like the game might never be released at some points during its lengthy 13-year development. In a recent interview, Rockstar co-studio head Rob Nelson revealed that even those within Rockstar sometimes felt that way about <a href=\"https://www.polygon.com/gta-6-review/\" target=\"_blank\"><em>GTA 6</em></a>.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/cal_hampton_03.jpg",
-      "type": "image/jpeg",
-      "length": "594"
-    },
-    "decision": "keep",
-    "reason": "GTA 6 development news and industry insight.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-28T21:40:06.719Z"
-  },
-  {
-    "guid": "https://www.polygon.com/blood-plus-anime-vampires/",
-    "title": "21 Years Later, Anime’s Forgotten 50-Episode Vampire Masterpiece Deserves a Second Look",
-    "link": "https://www.polygon.com/blood-plus-anime-vampires/",
-    "creator": "Ryan Epps",
-    "pubDate": "Sat, 28 Nov 2026 14:00:18 GMT",
-    "categories": [
-      "Feature"
-    ],
-    "description": "Blood+ is an overlooked anime vampire epic that blends brutal monster hunting with a surprisingly moving story about family and immortality.",
-    "contentEncoded": "<p>Vampires are among horror's most enduring monsters, yet in <a href=\"https://www.polygon.com/anime/\" target=\"_blank\">anime, they </a>remain surprisingly underrepresented. That's not to say there aren't excellent examples, of course. <a href=\"https://www.polygon.com/vampire-hunter-d-bloodlust-still-looks-better-than-most-anime-25-years-later/\" target=\"_blank\"><em>Vampire Hunter D: Bloodlust</em></a> is one of the most gorgeous <span>early-2000s anime films</span> ever made, while the original 1985 <em>Vampire Hunter D</em> also remains an all-timer. <span>Later series like <em>Shiki</em> and <em>Kizumonogatari</em></span> similarly dove into the bloodthirsty realm of vampires in their own fascinating ways, while the more recent <a href=\"https://www.polygon.com/tv/2017/7/29/16062578/netflix-castlevania-religion-corruption-warren-ellis/\" target=\"_blank\"><em>Castlevania</em></a> brought one of the most infamous video game vampires to animation.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/blood-plus-3-1.jpg",
-      "type": "image/jpeg",
-      "length": "271"
-    },
-    "decision": "toss",
-    "reason": "Anime nostalgia retrospective; matches toss profile.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-28T14:03:40.148Z"
-  },
-  {
-    "guid": "https://www.polygon.com/007-first-lights-tutorial-interview-io-interactive/",
-    "title": "007 First Light's Brilliant Tutorial Is a Game Direction Miracle",
-    "link": "https://www.polygon.com/007-first-lights-tutorial-interview-io-interactive/",
-    "creator": "Ari Notis",
-    "pubDate": "Sat, 28 Nov 2026 13:00:18 GMT",
-    "categories": [
-      "GOTY Watch",
-      "007 First Light"
-    ],
-    "description": "The 007 First Light tutorial is the platonic ideal of a perfect video game tutorial. IO Interactive reveals how it came together.",
-    "contentEncoded": "<p>How did <a href=\"https://www.polygon.com/tag/james-bond/\" target=\"_blank\">James Bond</a> become James Bond? Through a 1980s movie montage, of course! Come on. Everyone knows that one.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ss_43c8cf3875cb6643ac7d8244e9fd39381609814a-1920x1080.jpg",
-      "type": "image/jpeg",
-      "length": "163"
-    },
-    "decision": "keep",
-    "reason": "Video game analysis and design feature; keeps game articles.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-28T14:03:40.148Z"
-  },
-  {
-    "guid": "https://www.polygon.com/castle-rock-leaving-netflix/",
-    "title": "Stephen King's Near-Perfect 2-Part Thriller Is Officially Being Removed From Netflix",
-    "link": "https://www.polygon.com/castle-rock-leaving-netflix/",
-    "creator": "Maria Loreto",
-    "pubDate": "Sat, 28 Nov 2026 12:00:18 GMT",
-    "categories": [
-      "What to Watch",
-      "Castle Rock",
-      "TV",
-      "Widow's Bay"
-    ],
-    "description": "Castle Rock, Hulu's overlooked Stephen King anthology, is the darker small-town horror to watch before it leaves Netflix on Dec. 14.",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/7-questions-with-widows-bay-director-hiro-murai/\" target=\"_blank\"><em>Widow’s Bay</em></a><em></em>was one of the most discussed shows of the year. Set on a small island, the series is a mix of seemingly opposing genres, following Mayor Tom Loftis (Matthew Rhys) as he tries to reshape the cursed town of Widow’s Bay into a worthwhile vacation spot. Throughout its episodes, the series straddles the line between comedy and horror, pairing hilarious workplace banter with a horrifying cursed party. It’s a show that owes equally to <em>Parks and Rec</em> and the mythos of<em></em><a href=\"https://www.polygon.com/five-stephen-king-books-that-are-better-than-their-adaptations/\" target=\"_blank\">Stephen King</a>.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/tcdcaro_ec088.jpg",
-      "type": "image/jpeg",
-      "length": "1188"
-    },
-    "decision": "keep",
-    "reason": "Stephen King horror series with substance; horror anything kept.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-28T14:03:40.148Z"
-  },
-  {
-    "guid": "https://www.polygon.com/true-blood-series-finale-look-back/",
-    "title": "12 Years Later, Hbo's Near-Perfect Vampire Series Still Has an Unwatchable Ending",
-    "link": "https://www.polygon.com/true-blood-series-finale-look-back/",
-    "creator": "Corey Plante",
-    "pubDate": "Sat, 28 Nov 2026 11:00:17 GMT",
-    "categories": [
-      "Fangsgiving",
-      "true blood",
-      "Horror",
-      "TV"
-    ],
-    "description": "Twelve years after HBO’s True Blood ended, we revisit why Bill’s death fell flat when the vampire series had already given Godric a perfect goodbye.",
-    "contentEncoded": "<p>My passion for HBO’s <em>True Blood</em> eventually led me to visit an alleged vampire’s grave in real life. I started watching the summer before my senior year of college in 2010, and by the time I visited Mercy Brown’s grave in Exeter, Rhode Island, <span>I was into vampires enough to get college credit for it.</span></p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/tcdtrbl_ec130.jpg",
-      "type": "image/jpeg",
-      "length": "653"
-    },
-    "decision": "keep",
-    "reason": "Horror TV analysis; horror content always kept.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-28T14:03:40.148Z"
-  },
-  {
-    "guid": "https://www.polygon.com/alan-ritchson-reacher-prime-streaming-milestone/",
-    "title": "Alan Ritchson's Reacher Officially Hits Major Milestone Ahead of Season 5",
-    "link": "https://www.polygon.com/alan-ritchson-reacher-prime-streaming-milestone/",
-    "creator": "Ashley Potter",
-    "pubDate": "Sat, 28 Nov 2026 10:30:18 GMT",
-    "categories": [
-      "FYI",
-      "Reacher"
-    ],
-    "description": "Alan Ritchson, as Jack Reacher, is dominating the Prime streaming charts ahead of the fifth season of Reacher.",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/alan-ritchson-best-movies-tv-shows-ranked/\" target=\"_blank\">Alan Ritchson</a> has had a busy year. <span>Between seasons of Prime Video's <em>Reacher</em>, he's taken starring roles</span> in <span>numerous film and TV projects</span>, including <span>Netflix's</span> sci-fi thriller <em>War Machine </em>and the action comedy <em>Runner.</em> But of course, his <span>best-known</span> role is the wandering renegade Jack Reacher, <span>and the role has earned him praise from Amazon and MGM Studios' top executives</span>. In a 2024 interview, Jennifer Salke, head of Amazon and MGM Studios, told<em><a href=\"https://www.hollywoodreporter.com/movies/movie-features/alan-ritchson-interview-reacher-faith-stardom-mental-health-1235864260/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">The Hollywood Reporter<span>, “</span></a></em>We’ll have Alan as long as he will play Jack Reacher. No end in sight for that, hopefully that’s for a very, very, very long time.”</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/asa.jpg",
-      "type": "image/jpeg",
-      "length": "1061"
-    },
-    "decision": "toss",
-    "reason": "Generic TV renewal/milestone; not substantial.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-28T14:03:40.148Z"
-  },
-  {
-    "guid": "https://www.polygon.com/star-trek-first-contact-best-next-generation-movie/",
-    "title": "30 Years Later, Star Trek's Greatest 'Next Generation' Movie Is Officially Free to Stream",
-    "link": "https://www.polygon.com/star-trek-first-contact-best-next-generation-movie/",
-    "creator": "Terry Terrones",
-    "pubDate": "Sat, 28 Nov 2026 10:00:17 GMT",
-    "categories": [
-      "Star Trek",
-      "Streaming",
-      "Star trek"
-    ],
-    "description": "Star Trek: First Contact is streaming free on Pluto TV. Here's why the 30-year-old adventure remains the best Next Generation movie.",
-    "contentEncoded": "<p>Turning a successful television series into a movie isn't as easy as just giving the cast a bigger budget and adding in more explosions. What works on the small screen doesn't always translate to theaters, especially when filmmakers lose sight of what made audiences fall in love with the characters in the first place. Fortunately, <a href=\"https://www.polygon.com/tag/star-trek/\" target=\"_blank\"><em>Star Trek</em></a><em>: First Contact</em> understood that bigger could be better, provided the spectacle didn't come at the expense of the characters.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/msdsttr_ec019.jpg",
-      "type": "image/jpeg",
-      "length": "2911"
-    },
-    "decision": "toss",
-    "reason": "Streaming clickbait; 30-year nostalgia piece without new sequel.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-28T14:03:40.148Z"
-  },
-  {
-    "guid": "https://www.polygon.com/sci-fi-books-better-second-time/",
-    "title": "8 Sci-Fi Books That Get Even Better the Second Time You Read Them",
-    "link": "https://www.polygon.com/sci-fi-books-better-second-time/",
-    "creator": "Ryan Epps",
-    "pubDate": "Sat, 28 Nov 2026 09:00:18 GMT",
-    "categories": [
-      "Polygon Lists",
-      "Books"
-    ],
-    "description": "Eight unforgettable sci-fi books packed with hidden clues and twists worth reading more than once.",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/sci-fi/\" target=\"_blank\">Science fiction</a> is a genre built on far-out ideas, strange new worlds, and scientific possibilities that can fundamentally change how we understand our own. Some of the most unforgettable sci-fi novels offer just as much intrigue on a second reading <span>as they do on the first.</span> Whether it's a carefully constructed mystery, an intricate timeline, or a seemingly insignificant detail that takes on entirely new meaning once you know the ending, such books reward readers willing to go back for another speculative look.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/kurt-vonnegut-sirens-of-titan.jpg",
-      "type": "image/jpeg",
-      "length": "404"
-    },
-    "decision": "toss",
-    "reason": "Book promotion list; not game or horror content.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-28T14:03:40.148Z"
   }
 ]
