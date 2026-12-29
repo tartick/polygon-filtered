@@ -1,5 +1,83 @@
 [
   {
+    "guid": "https://www.polygon.com/the-muppet-show-2026-special-reboot-announcement/",
+    "title": "Disney Is in Danger of Wasting One of Its Biggest TV Wins of 2026",
+    "link": "https://www.polygon.com/the-muppet-show-2026-special-reboot-announcement/",
+    "creator": "Brian VanHooker",
+    "pubDate": "Tue, 29 Dec 2026 09:00:20 GMT",
+    "categories": [
+      "Opinion",
+      "The Muppets",
+      "TV"
+    ],
+    "description": "The Muppet Show special frokm February 2026 was a huge success, so why hasn't Disney greenlit a reboot yet?",
+    "contentEncoded": "<p>It's time to play the music. It's time to light the lights. And it's time for Disney to greenlight the <em>Muppet Show</em> reboot already.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/screen-shot-2026-02-03-at-3-34-53-pm.jpg",
+      "type": "image/jpeg",
+      "length": "108"
+    },
+    "decision": "toss",
+    "reason": "Generic TV renewal/reboot speculation without game relevance.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-29T10:44:09.319Z"
+  },
+  {
+    "guid": "https://www.polygon.com/best-science-fiction-fantasy-movies-2026/",
+    "title": "10 Best Science Fiction and Fantasy Movies of 2026, Ranked",
+    "link": "https://www.polygon.com/best-science-fiction-fantasy-movies-2026/",
+    "creator": "Sam Nelson",
+    "pubDate": "Tue, 29 Dec 2026 09:00:20 GMT",
+    "categories": [
+      "Polygon Lists",
+      "Fantasy",
+      "Sci-Fi",
+      "The End of Oak Street",
+      "Forgotten Island",
+      "Wildwood",
+      "Spider-Man: Brand New Day",
+      "Disclosure Day",
+      "Avatar Aang: The Last Airbender",
+      "Dune: Part Three",
+      "Godzilla Minus Zero",
+      "Project Hail Mary",
+      "The Odyssey"
+    ],
+    "description": "Genre epics and superhero films broke box office records this year",
+    "contentEncoded": "<p>Ever since COVID-19 shuttered movie theaters and hastened home video releases, there has been endless handwringing about the fate of the movie industry. When even the hit machine of the <a href=\"https://www.polygon.com/2025-marvel-cinematic-universe-box-office/\" target=\"_blank\">Marvel Cinematic Universe faltered</a> in 2025, some speculated that the age of the Hollywood blockbuster had ended, and the future would be dominated by streaming movies written to be simple enough to follow while viewers <a href=\"https://variety.com/2026/film/news/matt-damon-netflix-movies-restate-plot-viewers-on-phones-1236633939/\" target=\"_blank\">scroll on their phones</a>.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/the-odyssey-odysseus-athena.jpg",
+      "type": "image/jpeg",
+      "length": "617"
+    },
+    "decision": "toss",
+    "reason": "Broad film list includes Spider-Man; lacks prestige substance.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-29T10:44:09.319Z"
+  },
+  {
+    "guid": "https://www.polygon.com/dnd-dungeons-dragons-2026-releases-review-new-era/",
+    "title": "D&D’s 2026 Releases Review: The Promise and Problems of 5.5e’s New Era",
+    "link": "https://www.polygon.com/dnd-dungeons-dragons-2026-releases-review-new-era/",
+    "creator": "Francesco Cacciatore",
+    "pubDate": "Tue, 29 Dec 2026 04:00:20 GMT",
+    "categories": [
+      "Opinion",
+      "Dungeons & Dragons"
+    ],
+    "description": "2026 was a turning point for D&D's 5.5 edition, with a new release model and books highlighting both the game's strengths and issues.",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/dnd-dungeons-dragons/\" target=\"_blank\">Dungeons & Dragons</a> spent much of 2026 figuring out what it wanted to be. The game’s <a href=\"https://www.polygon.com/dnd-55e-dungeons-dragons-beyond-update-2026/\" target=\"_blank\">revised fifth edition</a> rolled out in late 2024, while 2025 marked a major restructuring of its creative team under the guidance of the new Senior Vice President of Dungeons & Dragons, Dan Ayoub, resulting in only <a href=\"https://www.polygon.com/dungeons-dragons-dnd-forgotten-realms-adventures-heroes-review-impressions/\" target=\"_blank\">one major release</a> that year. In 2026, Wizards of the Coast embarked on an ambitious new release strategy that redefined how players engage with \"the world's most popular tabletop role-playing game.\"</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/dungeons-dragons-world-of-warcraft-bronze-dragons.jpg",
+      "type": "image/jpeg",
+      "length": "1998"
+    },
+    "decision": "keep",
+    "reason": "D&D system analysis and game release review relevant to gaming.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-29T10:44:09.319Z"
+  },
+  {
     "guid": "https://www.polygon.com/brad-pitt-cliff-booth-netflix-streaming-success-december-2026/",
     "title": "Brad Pitt's Return to an Oscar-Winning Role Is the Biggest Movie on Netflix Right Now",
     "link": "https://www.polygon.com/brad-pitt-cliff-booth-netflix-streaming-success-december-2026/",
@@ -13346,97 +13424,6 @@
     },
     "decision": "keep",
     "reason": "Horror content about comics and vampires fits taste profile.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-29T11:46:36.724Z"
-  },
-  {
-    "guid": "https://www.polygon.com/from-dusk-till-dawn-streaming-free-tubi-november-2026/",
-    "title": "Quentin Tarantino and George Clooney’s Action Thriller Masterpiece Is Free on Streaming",
-    "link": "https://www.polygon.com/from-dusk-till-dawn-streaming-free-tubi-november-2026/",
-    "creator": "Ryan Epps",
-    "pubDate": "Sun, 29 Nov 2026 10:00:17 GMT",
-    "categories": [
-      "Polygon Lists",
-      "From Dusk Till Dawn",
-      "Movies",
-      "Horror",
-      "Action"
-    ],
-    "description": "This gritty crime thriller takes a gloriously bloody turn into one wild vampire nightmare.",
-    "contentEncoded": "<p>Vampire <a href=\"https://www.polygon.com/movies/\" target=\"_blank\">movies</a> have taken just about every approach imaginable to bringing undying <span>bloodsuckers</span> to the big screen. We've seen gothic romances, blood-soaked horror stories, supernatural thrillers, and even the occasional comedy that treats the whole business of drinking human blood as an amusing inconvenience. Every so often, filmmakers find new ways to reinvent the genre by blending vampire mythology with unexpected storytelling styles or specific cultural backdrops, as seen in films like Stephen Norrington's <a href=\"https://www.polygon.com/2019/11/28/20984425/wesley-snipes-blade-movies-reboot-marvel/\" target=\"_blank\"><em>Blade</em></a> and Ryan Coogler’s <a href=\"https://www.polygon.com/movies/561718/sinners-analysis-sammie-power-problem-ryan-coogler/\" target=\"_blank\"><em>Sinners</em></a>. But one of the sharpest genre mashups of the '90s is undoubtedly Robert Rodriguez's <a href=\"https://www.polygon.com/from-dusk-till-dawn-anniversary-30-years-ryan-coogler-sinners/\" target=\"_blank\"><em>From Dusk Till Dawn</em></a>, a gritty crime thriller that slowly devolves into full-blown vampire carnage.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/fdrom-dusk-till-dawn.jpg",
-      "type": "image/jpeg",
-      "length": "983"
-    },
-    "decision": "toss",
-    "reason": "Streaming clickbait despite horror tag; matches toss pattern.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-29T11:46:36.724Z"
-  },
-  {
-    "guid": "https://www.polygon.com/calvin-and-hobbes-best-quote-about-friendship/",
-    "title": "37 Years Later, the Best ‘Calvin and Hobbes’ Quote About Friendship Is Still a Heartwarming Classic",
-    "link": "https://www.polygon.com/calvin-and-hobbes-best-quote-about-friendship/",
-    "creator": "Brian VanHooker",
-    "pubDate": "Sun, 29 Nov 2026 09:00:17 GMT",
-    "categories": [
-      "Analysis",
-      "comic strip"
-    ],
-    "description": "Bill Watterson’s comic strip Calvin and Hobbes starred a boy and a stuffed tigetr that were best friends. This is its best quote about freindship",
-    "contentEncoded": "<p>I’ve been reading <a href=\"https://www.polygon.com/calvin-and-hobbes-moe-best-quote/\" target=\"_blank\"><em>Calvin and Hobbes</em></a> since I was a little kid. I have the complete collected books and still read through them on a regular basis, yet every once in a while, I stumble upon a <a href=\"https://www.polygon.com/comics/\" target=\"_blank\">comic strip</a> that I’d forgotten about and I get to experience it for what feels like the first time all over again. That happened recently with this touching Sunday strip from Oct. 3, 1993.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/calvin-and-hobbes-yukon-ho.jpg",
-      "type": "image/jpeg",
-      "length": "578"
-    },
-    "decision": "toss",
-    "reason": "Nostalgia retrospective about old comic strip, not Polygon's usual content.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-29T11:46:36.724Z"
-  },
-  {
-    "guid": "https://www.polygon.com/anya-taylor-joy-fantasy-epic-the-northman/",
-    "title": "Anya Taylor-Joy's Dark Fantasy Masterpiece Is Officially Being Removed From Netflix",
-    "link": "https://www.polygon.com/anya-taylor-joy-fantasy-epic-the-northman/",
-    "creator": "Aimee Hart",
-    "pubDate": "Sun, 29 Nov 2026 08:00:17 GMT",
-    "categories": [
-      "What to Watch",
-      "The Northman"
-    ],
-    "description": "Anya Taylor-Joy never fails to deliver a captivating performance, but that is especially true in Robert Eggers's 'The Northman.'",
-    "contentEncoded": "<p>If there’s one thing we can say for certain, it’s that <a href=\"https://www.polygon.com/anya-taylor-joy-sci-fi-netflix-super-mario-galaxy-movie/\" target=\"_blank\">Anya Taylor-Joy</a> has incredible range as an actor. She enthralled audiences worldwide as chess prodigy Beth Harmon in Netflix’s 2020 miniseries <em>The Queen’s Gambit</em>, then brought families together as the kickass Princess Peach in Nintendo and Illumination’s <em>The Super Mario Bros. Movie</em> and <em>The Super Mario Galaxy Movie</em>.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/the-northman-anya-taylor-joy.jpg",
-      "type": "image/jpeg",
-      "length": "170"
-    },
-    "decision": "toss",
-    "reason": "Film leaving streaming; borderline but not horror-specific enough.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-29T11:46:36.724Z"
-  },
-  {
-    "guid": "https://www.polygon.com/perfect-thriller-books-that-hook-you-in-the-first-10-pages/",
-    "title": "8 Perfect Thriller Books That Hook You in the First 10 Pages",
-    "link": "https://www.polygon.com/perfect-thriller-books-that-hook-you-in-the-first-10-pages/",
-    "creator": "Ryan Epps",
-    "pubDate": "Sun, 29 Nov 2026 05:00:18 GMT",
-    "categories": [
-      "Polygon Lists",
-      "Books"
-    ],
-    "description": "Looking for an instant page-turner? These fast-paced thriller books hook you in the first ten minutes and refuse to let up on the intrigue.",
-    "contentEncoded": "<p>The best kinds of thriller <a href=\"https://www.polygon.com/books/\" target=\"_blank\">books</a> waste little time dropping you into the thick of their burgeoning mysteries. Whether it's a missing child, a mysterious murder, a cold case with renewed insight, or a bizarre situation that defies logical explanation, such stories grab you through a combination of <span>compelling characters and mounting intrigue</span>. Before you know it, you’re 50 pages deep and have completely forgotten all of your other responsibilities.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/shutter-island-1.jpg",
-      "type": "image/jpeg",
-      "length": "875"
-    },
-    "decision": "toss",
-    "reason": "Book listicle; outside gaming and core interests.",
     "decidedBy": "claude",
     "firstSeen": "2026-11-29T11:46:36.724Z"
   }
