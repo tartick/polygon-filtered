@@ -1,5 +1,233 @@
 [
   {
+    "guid": "https://www.polygon.com/the-martian-matt-damon-leaving-tubi-january-2027/",
+    "title": "Matt Damon's Blockbuster Space Survival Story Is About to Leave Free Streaming",
+    "link": "https://www.polygon.com/the-martian-matt-damon-leaving-tubi-january-2027/",
+    "creator": "Sam Hill",
+    "pubDate": "Wed, 30 Dec 2026 19:49:05 GMT",
+    "categories": [
+      "Movies",
+      "The Martian"
+    ],
+    "description": "Matt Damon's The Martian is about to leave Tubi, giving you one last chance to stream Ridley Scott's space survival hit for free.",
+    "contentEncoded": "<p>Matt Damon has a habit of ending up a very long way from home. He waited on a frozen, distant planet in <a href=\"https://www.polygon.com/interstellar-2001-space-odyssey-influence-project-hail-mary/\" target=\"_blank\"><em>Interstellar</em></a>, strapped into an exoskeleton to fight his way off a ravaged Earth in <a href=\"https://www.polygon.com/matt-damon-elysium-netflix-august-2026/\" target=\"_blank\"><em>Elysium</em></a>, and spent this year battling his way back from Troy in <a href=\"https://www.polygon.com/the-odyssey-2026/\" target=\"_blank\"><em>The Odyssey</em></a>. But only one of his adventures left him alone on Mars, armed with science, stubbornness, and some very important potatoes.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/the-martian-matt-damon.jpg",
+      "type": "image/jpeg",
+      "length": "107"
+    },
+    "decision": "toss",
+    "reason": "Streaming departure clickbait about non-horror film.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-30T21:13:53.400Z"
+  },
+  {
+    "guid": "https://www.polygon.com/marvels-ghost-rider-reboot-officialy-casts-its-villain/",
+    "title": "Marvel's Ghost Rider Reboot Officially Casts Its Villain",
+    "link": "https://www.polygon.com/marvels-ghost-rider-reboot-officialy-casts-its-villain/",
+    "creator": "Willa Rowe",
+    "pubDate": "Wed, 30 Dec 2026 19:25:29 GMT",
+    "categories": [
+      "News",
+      "Ghost Rider",
+      "Marvel"
+    ],
+    "description": "Marvel's Ghost Rider reboot with Ryan Gosling confirms Heated Rivalry star in villain role after months of rumors",
+    "contentEncoded": "<p>After <a href=\"https://www.polygon.com/marvel-ghost-rider-ryan-gosling-heated-rivalry-connor-storrie-villain/\" target=\"_blank\">months of rumors</a>, it is now confirmed that <span>Connor Storrie will play the villain opposite Ryan Gosling in <a href=\"https://www.polygon.com/ghost-rider-ryan-gosling-2028-release-date/\" target=\"_blank\">Marvel's <em>Ghost Rider</em> reboot</a></span>. Storrie shot to stardom in 2025 thanks to his leading role as Ilya Rozanov in the Canadian sports romance series <a href=\"https://www.polygon.com/heated-rivalry-season-2-first-look-2027-release-window/\" target=\"_blank\"><em>Heated Rivalry</em></a>. While we know Storrie is attached, <span>much about <em>Ghost Rider </em>remains under wraps</span>, including who Storrie will play.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/heated-rivalry-2-copy.jpg",
+      "type": "image/jpeg",
+      "length": "211"
+    },
+    "decision": "toss",
+    "reason": "Marvel casting gossip; big-franchise churn.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-30T21:13:53.400Z"
+  },
+  {
+    "guid": "https://www.polygon.com/all-delisted-games-2026/",
+    "title": "Every Delisted Game in 2026",
+    "link": "https://www.polygon.com/all-delisted-games-2026/",
+    "creator": "Jason Venter",
+    "pubDate": "Wed, 30 Dec 2026 19:00:21 GMT",
+    "categories": [
+      "Polygon Lists",
+      "Too Human"
+    ],
+    "description": "It's never easy to say goodbye to games we never got to play, but like most years, 2026 has required many players to do precisely that.",
+    "contentEncoded": "<p>The move toward a digital future means one thing: Every year, a whole bunch of games are removed from platforms, unable to purchased (or, in many cases, played) again. 2026 was no different. Though we end the year with <a href=\"https://www.polygon.com/best-games-2026/\" target=\"_blank\">tons of new beloved games</a>, we also lost some old friends along the way. They’re gone because intellectual rights expired, storefronts folded, servers went dark, and policies changed. Most of them are unlikely to ever return, the way <a href=\"https://www.polygon.com/game/too-human/5471/\" target=\"_blank\"><em>Too Human</em></a> once did.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/too-human-cover-art-cropped.jpg",
+      "type": "image/jpeg",
+      "length": "174"
+    },
+    "decision": "keep",
+    "reason": "Video game news about delisted games; industry impact.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-30T21:13:53.400Z"
+  },
+  {
+    "guid": "https://www.polygon.com/video/werwulf-s-physical-transformation-is-not-cg/",
+    "title": "Werwulf's physical transformation is NOT CG",
+    "link": "https://www.polygon.com/video/werwulf-s-physical-transformation-is-not-cg/",
+    "creator": "Simone de Rochefort",
+    "pubDate": "Wed, 30 Dec 2026 18:34:24 GMT",
+    "categories": [
+      "No social",
+      "Werwulf"
+    ],
+    "description": "It's all Aaron Taylor-Johnson.",
+    "contentEncoded": "<p>It's all Aaron Taylor-Johnson.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-link-between-werwulf-and-nosferatu-c306ee7c6ba5b05624f0c06e3c83f5bc.png",
+      "type": "image/jpeg",
+      "length": "1001"
+    },
+    "decision": "toss",
+    "reason": "Generic film production trivia; not substantial.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-30T21:13:53.400Z"
+  },
+  {
+    "guid": "https://www.polygon.com/pokemon-valentines-day-tcg-price-release-mew-card-real-fake-holofoil/",
+    "title": "The 'Pokémon' Card Valentine's Day Situation Is Totally Out Of Control",
+    "link": "https://www.polygon.com/pokemon-valentines-day-tcg-price-release-mew-card-real-fake-holofoil/",
+    "creator": "Patricia Hernandez",
+    "pubDate": "Wed, 30 Dec 2026 18:07:48 GMT",
+    "categories": [
+      "News",
+      "Pokemon Trading Card Game",
+      "Pokemon"
+    ],
+    "description": "Pokémon TCG fans want a Mew card that doesn't exist in the Valentine's Day Box that releases in January 2027",
+    "contentEncoded": "<p>The <a href=\"https://www.polygon.com/pokemon/\" target=\"_blank\">Pokémon</a> Company will debut its <a href=\"https://www.polygon.com/pokemon-tcg-valentines-day-set-2027-cards/\" target=\"_blank\">first-ever Valentine's Day collection</a> starting in January 2027. The set, which comes with mini booster packs, stickers, and labels, is clearly aimed at children in a school-like setting <a href=\"https://www.pokemon.com/us/pokemon-tcg/product-gallery/valentines-box\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">based on the product's official description</a>. The release entirely comprises reprinted cards. One box is supposed to cost $14.99. Guess how much it's actually selling for?</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/sylveon.jpg",
+      "type": "image/jpeg",
+      "length": "594"
+    },
+    "decision": "toss",
+    "reason": "Pokémon TCG retail/scalper story; toss category.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-30T21:13:53.400Z"
+  },
+  {
+    "guid": "https://www.polygon.com/marvel-cinematic-universe-complicated-canon-map-database-lore-bible/",
+    "title": "The MCU Is So Complicated That Marvel Officially Needs a Database to Track It",
+    "link": "https://www.polygon.com/marvel-cinematic-universe-complicated-canon-map-database-lore-bible/",
+    "creator": "Elijah Gonzalez",
+    "pubDate": "Wed, 30 Dec 2026 17:59:12 GMT",
+    "categories": [
+      "Marvel",
+      "Avengers: Doomsday"
+    ],
+    "description": "Marvel Studios is developing a lore database to help its writers keep track of the sprawling MCU.",
+    "contentEncoded": "<p>With 39 movies and dozens of TV shows, it's an understatement to say the Marvel Cinematic Universe has become convoluted. The MCU's sprawling nature came to a head in <a href=\"https://www.polygon.com/avengers-doomsday/\" target=\"_blank\"><em>Avengers: Doomsday</em></a>, which, according to <a href=\"https://www.polygon.com/avengers-doomsday-watchlist/\" target=\"_blank\">Marvel’s official watch list</a>, requires viewers to have watched 14 movies and a two-season TV show to fully understand its plot. While the film’s directors, Anthony and Joe Russo, insisted that audiences only need to have seen <a href=\"https://www.polygon.com/avengers-endgame-home-alone-disney-plus-top-10/\" target=\"_blank\"><em>Avengers: Endgame</em></a> and <em>Loki</em>, the <a href=\"https://www.polygon.com/avengers-doomsday-review/\" target=\"_blank\">bloated <em>Doomsday</em></a> is packed with endless references to far more than those two works.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/doomsday-poster.jpg",
+      "type": "image/jpeg",
+      "length": "465"
+    },
+    "decision": "toss",
+    "reason": "Marvel business news; big-franchise churn.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-30T21:13:53.400Z"
+  },
+  {
+    "guid": "https://www.polygon.com/playstation-plus-january-2027-games-announced-ps4-ps5-free-essential/",
+    "title": "PlayStation Plus January 2027 Free Games Lineup Officially Revealed",
+    "link": "https://www.polygon.com/playstation-plus-january-2027-games-announced-ps4-ps5-free-essential/",
+    "creator": "Austin Manchester",
+    "pubDate": "Wed, 30 Dec 2026 17:31:37 GMT",
+    "categories": [
+      "News",
+      "PlayStation",
+      "Ghost of Yotei",
+      "Ghost of Yotei: Legends",
+      "Kena: Bridge of Spirits"
+    ],
+    "description": "Sony's free PlayStation Plus Essential games for January 2027 have been announced, and include four wildly different games.",
+    "contentEncoded": "<p><a href=\"https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Sony Interactive Entertainment revealed</a> January 2027's free Essential games for <a href=\"https://www.polygon.com/playstation/\" target=\"_blank\">PlayStation Plus</a> subscribers on Wednesday. There's a little something for everyone to kick off the new year: <em>Ghost of Yōtei Legends</em>, <em>Kena: Bridge of Spirits</em>, <em>Party Animals</em>, and <em>Tails of Iron 2: Whiskers of Winter</em> will be available for subscribers at every tier of PlayStation Plus.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/ghost-of-yotei-legends.jpg",
+      "type": "image/jpeg",
+      "length": "552"
+    },
+    "decision": "keep",
+    "reason": "PlayStation Plus game lineup; video game news.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-30T21:13:53.400Z"
+  },
+  {
+    "guid": "https://www.polygon.com/queens-domain-sequel-plans/",
+    "title": "Queen’s Domain 2 May Not Happen, As Creators Have Bigger Plans",
+    "link": "https://www.polygon.com/queens-domain-sequel-plans/",
+    "creator": "Matt Patches",
+    "pubDate": "Wed, 30 Dec 2026 17:11:40 GMT",
+    "categories": [
+      "News",
+      "Queen's Domain"
+    ],
+    "description": "A Queen's Domain \"sequel\" may happen in a different form, as Freshly Baked Games envisions a shared universe vs direct sequel.",
+    "contentEncoded": "<p>The team behind <a href=\"https://www.polygon.com/queens-domain-fromsoftware-interview/\" target=\"_blank\"><em>Queen’s Domain</em></a> isn't necessarily interested in making a sequel to its breakout indie hit. But as Eric Berger, one half of developer Freshly Baked Games, told Polygon in November <a href=\"https://www.polygon.com/2026-games-of-the-year-how-were-made/\" target=\"_blank\">as part of our GOTY Talks series</a>, they do have an idea of what they'd like to make next: a survival-action game inspired by less-revered Resident Evil games.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/qdmimic-1793982869153-bdf581ca8d0ecccd9967687dd8b2ac54.png",
+      "type": "image/jpeg",
+      "length": "1610"
+    },
+    "decision": "keep",
+    "reason": "Video game sequel/studio plans; game news.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-30T21:13:53.400Z"
+  },
+  {
+    "guid": "https://www.polygon.com/avengers-doomsday-fantastic-four-1994-movie-release-petition/",
+    "title": "Doctor Doom Actor Officially Calls for Shelved Fantastic Four Movie to Be Released",
+    "link": "https://www.polygon.com/avengers-doomsday-fantastic-four-1994-movie-release-petition/",
+    "creator": "Willa Rowe",
+    "pubDate": "Wed, 30 Dec 2026 17:04:39 GMT",
+    "categories": [
+      "News",
+      "Marvel",
+      "Avengers: Doomsday",
+      "Doomed! The Untold Story of Roger Corman's The Fantastic Four"
+    ],
+    "description": "Doctor Doom actor that cameos in Avengers: Doomsday encourages fans to petition for the release of Roger Corman’s shelved Fantastic Four movie",
+    "contentEncoded": "<p>Marvel fans can see Robert Downey Jr. in theaters right now, making his villainous return to the MCU as Doctor Doom in <a href=\"https://www.polygon.com/avengers-doomsday/\" target=\"_blank\"><em>Avengers: Doomsday</em></a>. While this is the character's first major appearance in the MCU (not counting a post-credits scene in <a href=\"https://www.polygon.com/marvel/615093/fantastic-four-first-steps-mcu-review/\" target=\"_blank\"><em>The Fantastic Four: First Steps</em></a>), it is <span>by no means</span> Doom's first appearance on the big screen. <span>Fans have seen two live-action Dooms before Downey Jr.</span>, but the very first actor to portray Doom never saw his film released in theaters. Now, he's trying to change that.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-doctor-doom.jpeg",
+      "type": "image/jpeg",
+      "length": "216"
+    },
+    "decision": "toss",
+    "reason": "Marvel/Avengers casting and petitions; big-franchise churn.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-30T21:13:53.400Z"
+  },
+  {
+    "guid": "https://www.polygon.com/coyote-vs-acme-looney-tunes-eric-bauza-legacy/",
+    "title": "‘Coyote vs. ACME’ Proved Warner Bros. Was Wrong About Looney Tunes",
+    "link": "https://www.polygon.com/coyote-vs-acme-looney-tunes-eric-bauza-legacy/",
+    "creator": "Brian VanHooker",
+    "pubDate": "Wed, 30 Dec 2026 17:00:22 GMT",
+    "categories": [
+      "Opinion",
+      "Coyote Vs. Acme",
+      "Looney Tunes"
+    ],
+    "description": "Coyote vs. ACME proved audiences still love Looney Tunes. Warner Bros. should build on the late Eric Bauza’s extraordinary legacy.",
+    "contentEncoded": "<p>On Aug. 28, 2026, <a href=\"https://www.polygon.com/coyote-vs-acme-movie-review/\" target=\"_blank\"><em>Coyote vs. ACME</em></a> proved itself to be as resilient as the cartoon canine that stars in it. Filming had wrapped on the film about Wile E. Coyote suing the ACME corporation back in 2022, and the extensive post-production work for the live-action/animated hybrid film was finished in the fall of 2023. Then, on Nov. 9, 2023, Warner Bros. announced that, despite the <a href=\"https://www.polygon.com/movies/\" target=\"_blank\">film</a> being completed, it would never be released. Instead, it would be shelved and used as a <span>tax write-off</span>.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/coyote-vs-acme-bugs-bunny.jpg",
+      "type": "image/jpeg",
+      "length": "5525"
+    },
+    "decision": "toss",
+    "reason": "Nostalgic retrospective about legacy film; toss category.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-30T21:13:53.400Z"
+  },
+  {
     "guid": "https://www.polygon.com/worst-game-discourses-2026/",
     "title": "The Dumbest Video Game Discourses of 2026",
     "link": "https://www.polygon.com/worst-game-discourses-2026/",
@@ -13273,74 +13501,6 @@
     },
     "decision": "keep",
     "reason": "Game-to-film adaptation release news with concrete details.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-12-01T03:02:16.595Z"
-  },
-  {
-    "guid": "https://www.polygon.com/phantom-blade-zero-dlc-in-development/",
-    "title": "Phantom Blade Zero Developer Officially Confirms DLC Is on the Way",
-    "link": "https://www.polygon.com/phantom-blade-zero-dlc-in-development/",
-    "creator": "Austin Manchester",
-    "pubDate": "Mon, 30 Nov 2026 20:28:59 GMT",
-    "categories": [
-      "News",
-      "Phantom Blade Zero",
-      "xbox",
-      "PlayStation"
-    ],
-    "description": "Phantom Blade Zero developer S-Game is working on more content for the wuxia action game as it's launch is just the beginning.",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/phantom-blade-zero/\" target=\"_blank\"><em>Phantom Blade Zero</em></a> DLC is in the works, developer S-Game announced on Monday. In a lengthy message posted to <a href=\"https://x.com/pbzero_official/status/2127459391305842811\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">X</a>, creative director and CEO Soulframe Liang said, \"New gameplay content is already in development, and the stories of Phantom Blade will continue to unfold.\"</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/phantombladezero_review_pose_11.jpg",
-      "type": "image/jpeg",
-      "length": "209"
-    },
-    "decision": "keep",
-    "reason": "Video game DLC news and development update.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-12-01T03:02:16.595Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-dlc-sideways-expansion-rockstar-games/",
-    "title": "GTA 6 Will Be Getting ‘Sideways Expansion’ DLC Sooner Than You Think",
-    "link": "https://www.polygon.com/gta-6-dlc-sideways-expansion-rockstar-games/",
-    "creator": "Jen Glennon",
-    "pubDate": "Mon, 30 Nov 2026 20:14:23 GMT",
-    "categories": [
-      "News",
-      "Grand Theft Auto 6"
-    ],
-    "description": "Bloomberg's Jason Schreier has revealed that Rockstar isn't moving on to a new game just yet",
-    "contentEncoded": "<p>It's only been a little more than a week since the launch of <a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a>, but that hasn't stopped members of the gaming media from asking the team at Rockstar Games what they've got planned next. During a recent episode of the podcast <a href=\"https://www.youtube.com/watch?v=ImuDu4rda5Q\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Pablo Torre Finds Out</a>, Bloomberg reporter Jason Schreier told Torre that senior Rockstar staff told him they have no plans to <span>move on to an entirely new game</span> at this stage.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-with-helmet.jpg",
-      "type": "image/jpeg",
-      "length": "1814"
-    },
-    "decision": "keep",
-    "reason": "GTA 6 DLC expansion announcement from reliable source.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-12-01T03:02:16.595Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-no-crime-treasure-hunting/",
-    "title": "Sorry, GTA 6 Will Never Be a Great RPG",
-    "link": "https://www.polygon.com/gta-6-no-crime-treasure-hunting/",
-    "creator": "Francesco Cacciatore",
-    "pubDate": "Mon, 30 Nov 2026 19:01:21 GMT",
-    "categories": [
-      "Opinion",
-      "Grand Theft Auto 6"
-    ],
-    "description": "GTA 6 may feature a huge open world, but it still forces players into a life of crime, even when alternatives exist.",
-    "contentEncoded": "<p><a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\"><em>Grand Theft Auto 6</em></a> was already the game of the decade before it even launched. Rockstar Games promised the game’s world would feature a never-before-seen level of depth and detail, and as the millions of players who have visited Leonida during the past week can say, the developer delivered.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-jason-and-lucia-2.jpg",
-      "type": "image/jpeg",
-      "length": "9531"
-    },
-    "decision": "keep",
-    "reason": "GTA 6 opinion essay analyzing game design and mechanics.",
     "decidedBy": "claude",
     "firstSeen": "2026-12-01T03:02:16.595Z"
   }
