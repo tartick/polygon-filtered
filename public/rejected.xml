@@ -6,7 +6,19 @@
     <description>Articles the Polygon filter tossed, with reasons.</description>
     <atom:link href="https://tartick.github.io/polygon-filtered/rejected.xml" rel="self" type="application/rss+xml"/>
     <language>en-US</language>
-    <lastBuildDate>Wed, 30 Dec 2026 04:03:42 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:00:20 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[5 Hilariously Dark ‘Far Side’ Comics Starring Polar Bears]]></title>
+      <link>https://www.polygon.com/best-far-side-polar-bear-comics/</link>
+      <guid isPermaLink="true">https://www.polygon.com/best-far-side-polar-bear-comics/</guid>
+      <dc:creator><![CDATA[Brian VanHooker]]></dc:creator>
+      <pubDate>Wed, 30 Dec 2026 09:00:20 GMT</pubDate>
+      <category><![CDATA[Polygon Lists]]></category>
+      <category><![CDATA[comic strip]]></category>
+      <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-29-at-4-50-00-pm-ce6fb552c9f73613ce866f3d247703e7.jpg" length="41" type="image/jpeg"/>
+      <description><![CDATA[[Filtered: Comic strip retrospective unrelated to gaming or horror.] Gary Larson gave polar bears a wonderfully sinister sense of humor in The Far Side. Here are five of his funniest polar bear comics.]]></description>
+      <content:encoded><![CDATA[<p>If you read <em>The Far Side</em> with any regularity, you begin to notice certain <span>patterns in</span> Gary Larson's classic <a href="https://www.polygon.com/comics/" target="_blank">comic strip</a>. <span>Although The Far Side had no central characters and each day’s strip featured a new non sequitur, Larson used certain running gags for different types of characters.</span><a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7OtB1_isRtJFrgVXhip-MooRGWnBg_3hPLmyBeGhRag&s=10" target="_blank">Scientists</a>, for example, were often portrayed as overgrown children who play pranks on one another or who are eager to chase after a nearby ice cream truck. <a href="https://www.polygon.com/10-funniest-far-side-comics-starring-cavemen-and-early-inventions/" target="_blank">Cavemen</a>, unsurprisingly, were depicted as idiots with generally useless primitive inventions.</p>]]></content:encoded>
+    </item>
     <item>
       <title><![CDATA[6 Modern Fantasy Books That Rival The Lord of the Rings]]></title>
       <link>https://www.polygon.com/6-modern-fantasy-books-like-lord-of-the-rings/</link>
@@ -657,20 +669,6 @@
       <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fantastic-four-doomsday.avif" length="220" type="image/jpeg"/>
       <description><![CDATA[[Filtered: Marvel/Avengers box office churn; filler without substance.] Christmas was a great time for movie theaters. And 'Avengers: Doomsday' led the holiday box office charge.]]></description>
       <content:encoded><![CDATA[<p>The holiday season ushered in a lot of new movies at the theater. <em>Mr. Irrelevant, Werwulf, </em>and <em>Artificial </em>all hit theaters on Christmas Day and it was still an exciting time to head into theaters because of <em>Dune: Part Three </em>and <em><a href="https://www.polygon.com/avengers-doomsday/" target="_blank">Avengers: Doomsday.</a></em>And the holiday box office was a big one for the season, with one film nearly tying with pre-pandemic numbers at the cinema. All of this just shows that when there is a huge slate of movies out, people will go to the theaters and even the Christmas holiday isn't going to change that! And this year's was impressive. </p>]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[7 Marvel Universes That Could Make ‘Avengers: Secret Wars’ the MCU’s Wildest Movie Yet]]></title>
-      <link>https://www.polygon.com/avengers-secret-wars-battleworld-domains-map/</link>
-      <guid isPermaLink="true">https://www.polygon.com/avengers-secret-wars-battleworld-domains-map/</guid>
-      <dc:creator><![CDATA[Thomas Hindmarch]]></dc:creator>
-      <pubDate>Sat, 26 Dec 2026 16:00:18 GMT</pubDate>
-      <category><![CDATA[Polygon Lists]]></category>
-      <category><![CDATA[Marvel]]></category>
-      <category><![CDATA[Avengers: Doomsday]]></category>
-      <category><![CDATA[Avengers: Secret Wars]]></category>
-      <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/secret-wars-alex-ross.jpg" length="738" type="image/jpeg"/>
-      <description><![CDATA[[Filtered: Marvel/Avengers speculative churn; alternate universe fan speculation.] From Marvel Zombies to Marvel 2099, these seven alternate universes could become Battleworld domains in Avengers: Secret Wars.]]></description>
-      <content:encoded><![CDATA[<p>Back in 2015, Jonathan Hickman and Esad Ribic destroyed not just one <a href="https://www.polygon.com/marvel/" target="_blank">Marvel</a> Universe but every one of them. Over the course of the setting's 64-year history, generations of creators had made contributions to Marvel's lore, which included dozens of dark timelines, bad futures, and alternate dimensions.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
