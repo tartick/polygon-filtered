@@ -6,7 +6,19 @@
     <description>Polygon.com minus the shovelware.</description>
     <atom:link href="https://tartick.github.io/polygon-filtered/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-US</language>
-    <lastBuildDate>Tue, 29 Dec 2026 18:00:21 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:51:07 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[Every kid had this experience]]></title>
+      <link>https://www.polygon.com/video/every-kid-had-this-experience/</link>
+      <guid isPermaLink="true">https://www.polygon.com/video/every-kid-had-this-experience/</guid>
+      <dc:creator><![CDATA[Simone de Rochefort]]></dc:creator>
+      <pubDate>Tue, 29 Dec 2026 21:51:07 GMT</pubDate>
+      <category><![CDATA[No social]]></category>
+      <category><![CDATA[Shelf Quest]]></category>
+      <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/every-kid-had-this-experience-f991722debc18d12b0337f9ca59530b6.png" length="2297" type="image/jpeg"/>
+      <description><![CDATA[Sometimes you just want to be included.]]></description>
+      <content:encoded><![CDATA[<p>Sometimes you just want to be included.</p>]]></content:encoded>
+    </item>
     <item>
       <title><![CDATA[Robert Eggers Reveals the Secret Behind ‘Werwulf’s Brutal Opening Scene]]></title>
       <link>https://www.polygon.com/werwulf-robert-eggers-aaron-taylor-johnson-transformation/</link>
@@ -627,19 +639,6 @@
       <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/final-fantasy-resonance-future-of-final-fantasy.jpg" length="290" type="image/jpeg"/>
       <description><![CDATA[In retrospect, one character seems like a natural fit for Final Fantasy Resonance, but he only made the cut late in the process.]]></description>
       <content:encoded><![CDATA[<p>When Square Enix announced <em>Final Fantasy Resonance</em>, it was difficult to know just what to expect. Based on the long-running mobile game <a href="https://www.polygon.com/game/final-fantasy-brave-exvius/40371/" target="_blank"><em>Final Fantasy Brave Exvius</em></a>, the new release incorporates the HD-2D visuals made popular by the likes of <em>Octopath Traveler</em> and <em>Dragon Quest 3 HD-2D Remake</em>. Despite that visual style's proven appeal, some console diehards worried that the game would be a basic experience that rewarded fandom with exploitative gacha mechanics.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[Overwatch Had Its Boldest Year in 2026 — Its Creators Explain How]]></title>
-      <link>https://www.polygon.com/overwatch-2026-blizzard-interview-aaron-keller-alec-dawson/</link>
-      <guid isPermaLink="true">https://www.polygon.com/overwatch-2026-blizzard-interview-aaron-keller-alec-dawson/</guid>
-      <dc:creator><![CDATA[Michael McWhertor]]></dc:creator>
-      <pubDate>Thu, 24 Dec 2026 18:31:19 GMT</pubDate>
-      <category><![CDATA[Overwatch]]></category>
-      <category><![CDATA[Overwatch]]></category>
-      <category><![CDATA[Overwatch]]></category>
-      <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/ow_s1_herolineup_keyart.jpg" length="490" type="image/jpeg"/>
-      <description><![CDATA[2026 was a radical year of change for Blizzard Entertainment's Overwatch. Game directors Aaron Keller and Alec Dawson explain how it happened.]]></description>
-      <content:encoded><![CDATA[<p>Ten years into the life of <a href="https://www.polygon.com/overwatch/" target="_blank"><em>Overwatch</em></a>, Blizzard Entertainment managed to revitalize the hero shooter in new and unexpected ways. That included the surprising choice to <a href="https://www.polygon.com/overwatch-spotlight-news-roundup-2026-season-1/" target="_blank">release 10 new heroes in a single year</a> — <a href="https://www.polygon.com/overwatch-2026-new-heroes/" target="_blank">five of them all at once</a> — and undo the notion that <em>Overwatch 2</em> was a sequel to <em>Overwatch</em>. Blizzard <a href="https://www.polygon.com/overwatch-2-name-change-blizzard-explains/" target="_blank">removed the "2" from <em>Overwatch 2</em></a> in February, a decision that somehow managed to feel like a step forward, not backward.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>

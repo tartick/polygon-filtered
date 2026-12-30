@@ -1,5 +1,94 @@
 [
   {
+    "guid": "https://www.polygon.com/video/every-kid-had-this-experience/",
+    "title": "Every kid had this experience",
+    "link": "https://www.polygon.com/video/every-kid-had-this-experience/",
+    "creator": "Simone de Rochefort",
+    "pubDate": "Tue, 29 Dec 2026 21:51:07 GMT",
+    "categories": [
+      "No social",
+      "Shelf Quest"
+    ],
+    "description": "Sometimes you just want to be included.",
+    "contentEncoded": "<p>Sometimes you just want to be included.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/every-kid-had-this-experience-f991722debc18d12b0337f9ca59530b6.png",
+      "type": "image/jpeg",
+      "length": "2297"
+    },
+    "decision": "keep",
+    "reason": "Likely a nostalgic gaming or pop culture video piece worth reviewing.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-30T00:22:35.296Z"
+  },
+  {
+    "guid": "https://www.polygon.com/uncharted-movie-leaving-hulu-january-2027/",
+    "title": "Tom Holland's Blockbuster Video Game Adaptation Is About to Be Pulled From Streaming",
+    "link": "https://www.polygon.com/uncharted-movie-leaving-hulu-january-2027/",
+    "creator": "Sam Hill",
+    "pubDate": "Tue, 29 Dec 2026 20:06:31 GMT",
+    "categories": [
+      "Movies",
+      "Uncharted"
+    ],
+    "description": "Tom Holland's Uncharted movie is leaving Hulu soon, so here's what to know before it goes and where you can rent the video game adaptation afterward.",
+    "contentEncoded": "<p>Tom Holland has had a huge 2026. He journeyed across ancient Greece as Telemachus in Christopher Nolan's <a href=\"https://www.polygon.com/the-odyssey-2026/\" target=\"_blank\"><em>The Odyssey</em></a>, then swung back into theaters as Peter Parker in <a href=\"https://www.polygon.com/spider-man-brand-new-day/\" target=\"_blank\"><em>Spider-Man: Brand New Day</em></a> just weeks later. If that double feature has you in the mood for more Holland heroics, there's another adventure you'll want to catch soon.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23243771/uncharted_action_scene.jpg",
+      "type": "image/jpeg",
+      "length": "1602895"
+    },
+    "decision": "toss",
+    "reason": "Streaming departure clickbait; not substantive game-to-film adaptation news.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-30T00:22:35.296Z"
+  },
+  {
+    "guid": "https://www.polygon.com/pokemon-go-new-years-2027-timed-research-aipom-abra-popplio/",
+    "title": "Pokémon Go 'New Year's 2027' event and Timed Research guide",
+    "link": "https://www.polygon.com/pokemon-go-new-years-2027-timed-research-aipom-abra-popplio/",
+    "creator": "Julia Lee",
+    "pubDate": "Tue, 29 Dec 2026 18:58:43 GMT",
+    "categories": [
+      "Guides",
+      "Pokemon GO"
+    ],
+    "description": "Should you choose Aipom, Abra, or Popplio for the Pokémon Go \"New Year's 2027\" event Timed Research? We detail the rewards in our guide.",
+    "contentEncoded": "<p><em><a href=\"https://www.polygon.com/game/pokemon-go/38713/\" target=\"_blank\">Pokémon Go</a>'</em>s<strong> \"New Year's 2027\"</strong> event has kicked off, running from <strong>Dec. 29 until Jan. 4</strong>. This event doesn't have any boosted spawns, but there are specific egg hatches that feature baby Pokémon, as well as branching Timed Research that will have you focus on <strong>Aipom, Abra, </strong>or <strong>Popplio</strong>.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/unnamed2.jpg",
+      "type": "image/jpeg",
+      "length": "1236"
+    },
+    "decision": "toss",
+    "reason": "Rule: category \"Guides\"",
+    "decidedBy": "rule",
+    "firstSeen": "2026-12-30T00:22:35.296Z"
+  },
+  {
+    "guid": "https://www.polygon.com/visionquest-showrunner-teases-more-marvel-projects-terry-matalas/",
+    "title": "Visionquest Showrunner Says He’s Far From Done With Marvel",
+    "link": "https://www.polygon.com/visionquest-showrunner-teases-more-marvel-projects-terry-matalas/",
+    "creator": "Willa Rowe",
+    "pubDate": "Tue, 29 Dec 2026 18:46:58 GMT",
+    "categories": [
+      "News",
+      "Marvel",
+      "VisionQuest"
+    ],
+    "description": "VisionQuest showrunner Terry Matalas teases more Marvel projects on the horizon in a post-Doomsday MCU",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/avengers-doomsday/\" target=\"_blank\"><em>Avengers: Doomsday</em></a> may be the biggest Marvel film ever, breaking box-office records left and right, but it hasn't been <span>the MCU’s best release of 2026</span>. That honor arguably goes to <a href=\"https://www.polygon.com/visionquest/\" target=\"_blank\"><em>VisionQuest</em></a>, the DisneyPlus series that concluded a trilogy focused on the story of Wanda Maximoff / The Scarlet Witch and Vision. While it served as the end of a trilogy, <em>VisionQuest </em>was showrunner <a href=\"https://www.polygon.com/visionquest-showrunner-interview-terry-matalas/\" target=\"_blank\">Terry Matalas</a>' first foray into the MCU. <span>Even if Vision and Wanda's story is done—which <a href=\"https://www.polygon.com/visionquest-post-credits-scene-doomsday/\" target=\"_blank\">hardly seems to be the case</a>—Matalas seems to be just getting started with Marvel.</span></p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/visionquest-1.jpg",
+      "type": "image/jpeg",
+      "length": "8268"
+    },
+    "decision": "toss",
+    "reason": "Marvel franchise churn and set gossip; classic toss category.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-30T00:22:35.296Z"
+  },
+  {
     "guid": "https://www.polygon.com/werwulf-robert-eggers-aaron-taylor-johnson-transformation/",
     "title": "Robert Eggers Reveals the Secret Behind ‘Werwulf’s Brutal Opening Scene",
     "link": "https://www.polygon.com/werwulf-robert-eggers-aaron-taylor-johnson-transformation/",
@@ -13334,119 +13423,5 @@
     "reason": "Generic TV series news about Reacher adaptation talk, not game-related.",
     "decidedBy": "claude",
     "firstSeen": "2026-11-30T02:09:57.707Z"
-  },
-  {
-    "guid": "https://www.polygon.com/star-wars-orca-game-canceled-leaked-footage/",
-    "title": "Canceled EA Star Wars Game Revealed in Huge New Leak",
-    "link": "https://www.polygon.com/star-wars-orca-game-canceled-leaked-footage/",
-    "creator": "Michael McWhertor",
-    "pubDate": "Sun, 29 Nov 2026 23:53:09 GMT",
-    "categories": [
-      "News"
-    ],
-    "description": "EA Vancouver's Star Wars game, Project Orca, leaks in new footage of the canceled project.",
-    "contentEncoded": "<p><a href=\"http://polygon.com/star-wars\" target=\"_blank\">Star Wars</a> fans got an unexpected look at a promising, in-development video game from Electronic Arts this weekend as part of a major leak. Footage of the apparently canceled project, codenamed <em>Star Wars: Orca</em>, was unofficially released via the <a href=\"https://www.reddit.com/r/GamingLeaksAndRumours/comments/1y80rp6/cancelled_star_wars_orca_gameplay_concept/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Gaming Leaks and Rumours subreddit</a> on Saturday, showing a promising third-person action-adventure game featuring a Han Solo-like protagonist and some impressive-looking combat mechanics.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/10841865/han_two.jpg",
-      "type": "image/jpeg",
-      "length": "7851386"
-    },
-    "decision": "keep",
-    "reason": "Video game news about canceled Star Wars game leak, substantive development.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-30T02:09:57.707Z"
-  },
-  {
-    "guid": "https://www.polygon.com/super-mario-galaxy-movie-streaming-netflix-release-date/",
-    "title": "Chris Pratt and Anya Taylor-Joy's $1B Animated Hit Officially Lands New Streaming Home",
-    "link": "https://www.polygon.com/super-mario-galaxy-movie-streaming-netflix-release-date/",
-    "creator": "Polygon Staff",
-    "pubDate": "Sun, 29 Nov 2026 22:58:53 GMT",
-    "categories": [
-      "Movies",
-      "The Super Mario Galaxy Movie"
-    ],
-    "description": "Nintendo and Illumination's The Super Mario Galaxy Movie officially sets its new streaming home, leaving Peacock for Netflix through 2027.",
-    "contentEncoded": "<p>Chris Pratt and Anya Taylor-Joy lead an all-star cast in one of 2026's biggest animated hits: <a href=\"https://www.polygon.com/super-mario-galaxy-movie/\" target=\"_blank\"><em>The Super Mario Galaxy Movie</em></a><a href=\"https://www.polygon.com/super-mario-galaxy-movie-1-billion-box-office-numbers/\" target=\"_blank\">grossed more than $1 billion at the global box office</a>, all but ensuring a third outing for Mario, Luigi, Peach, and Bowser. While <a href=\"http://polygon.com/nintendo\" target=\"_blank\">Nintendo</a> and Illumination's sequel to <em>The Super Mario Bros. Movie</em> drew a huge audience during its theatrical run, it's about to find an even bigger audience on streaming. </p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/the-super-mario-galaxy-movie-wart.jpg",
-      "type": "image/jpeg",
-      "length": "1807"
-    },
-    "decision": "toss",
-    "reason": "Streaming availability news (where something lands on streaming service).",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-30T02:09:57.707Z"
-  },
-  {
-    "guid": "https://www.polygon.com/bioware-games-real-life-schedules/",
-    "title": "7 Must-Play BioWare Games for People With Real-Life Schedules",
-    "link": "https://www.polygon.com/bioware-games-real-life-schedules/",
-    "creator": "Rebecca Corgan",
-    "pubDate": "Sun, 29 Nov 2026 22:00:18 GMT",
-    "categories": [
-      "Polygon Lists",
-      "MDK2 HD",
-      "Shattered Steel",
-      "Jade Empire",
-      "Mass Effect",
-      "Baldur's Gate"
-    ],
-    "description": "From a robot-dog platformer to Baldur’s Gate, these seven BioWare games fit a long weekend, with game plans for the longer ones.",
-    "contentEncoded": "<p>BioWare has a reputation for space operas and fantasy sagas that can swallow an entire season of your life. Which is incredible — if you have time for an epic experience. If you’re hunting for a game you can reasonably finish with a real-life schedule or perhaps even over a long weekend, <a href=\"https://www.polygon.com/bioware-games-ranked/\" target=\"_blank\">BioWare’s back catalog</a> might not immediately come to mind.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/dragon_age_2_hawke.jpg",
-      "type": "image/jpeg",
-      "length": "191"
-    },
-    "decision": "toss",
-    "reason": "Generic game recommendation list, not substantive news or reviews.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-30T02:09:57.707Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gladiator-ridley-scott-leaving-netflix/",
-    "title": "One of the Greatest Historical Epics Ever Made Is Leaving Netflix",
-    "link": "https://www.polygon.com/gladiator-ridley-scott-leaving-netflix/",
-    "creator": "Brian VanHooker",
-    "pubDate": "Sun, 29 Nov 2026 21:00:17 GMT",
-    "categories": [
-      "What to Watch",
-      "Gladiator"
-    ],
-    "description": "Ridley Scott's 2000 epic Gladiator, atrring Russell Crowe, is leaving Netflix on Dec. 21",
-    "contentEncoded": "<p>When <a href=\"https://www.polygon.com/memento-leaving-netflix-december-2026/\" target=\"_blank\">Christopher Nolan</a> was developing the look for his take on the Joker, <span>he was influenced by the paintings of Francis Bacon</span>. As Nolan once explained in an interview, “Heath [Ledger] and John Caglione, his makeup artist, and myself were trying to figure out a way to take the clown makeup, but make it more threatening somehow, more real-world, and texture it, really. I wound up taking a book of Bacon’s paintings and showing them a lot of the different distortions of the way that the paint would run together, and the colors would mix.”</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/mcdglad_ec008.jpg",
-      "type": "image/jpeg",
-      "length": "1146"
-    },
-    "decision": "toss",
-    "reason": "Rule: streaming clickbait headline",
-    "decidedBy": "rule",
-    "firstSeen": "2026-11-30T02:09:57.707Z"
-  },
-  {
-    "guid": "https://www.polygon.com/interview-with-the-vampire-ttrpg-interview/",
-    "title": "Immortal Universe Is Made for Vampire: The Masquerade Players who Live for Drama",
-    "link": "https://www.polygon.com/interview-with-the-vampire-ttrpg-interview/",
-    "creator": "Sam Nelson",
-    "pubDate": "Sun, 29 Nov 2026 19:00:18 GMT",
-    "categories": [
-      "Fangsgiving",
-      "Tabletop Games",
-      "Interview with the Vampire"
-    ],
-    "description": "“You are the protagonists in this Anne Rice story.”",
-    "contentEncoded": "<p>White Wolf’s <a href=\"https://www.polygon.com/tabletop-games/\" target=\"_blank\">tabletop role-playing game</a><em>Vampire: The Masquerade </em>and its sequel <em>Vampire: The Requiem </em>let players take on the role of creatures of the night with a wide variety of supernatural powers they can use to charm, dominate, or kill their enemies. But while some players love showing off their abilities in mass combats at live-action role-playing events, Renegade Game Studios producer Rachel J. Wilkinson believed that “if you pulled out your character sheet, you had already lost.”</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23970752/interview.png",
-      "type": "image/jpeg",
-      "length": "887194"
-    },
-    "decision": "keep",
-    "reason": "Tabletop games content; Interview with the Vampire is horror-adjacent",
-    "decidedBy": "claude",
-    "firstSeen": "2026-11-29T20:23:21.668Z"
   }
 ]
