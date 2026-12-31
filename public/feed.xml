@@ -6,7 +6,22 @@
     <description>Polygon.com minus the shovelware.</description>
     <atom:link href="https://tartick.github.io/polygon-filtered/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-US</language>
-    <lastBuildDate>Wed, 30 Dec 2026 19:00:21 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:47:54 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[The Blood of Dawnwalker’s Timer Is Here To Stay, but It Could Look Very Different in Future Games]]></title>
+      <link>https://www.polygon.com/the-blood-of-dawnwalker-timer-mechnic-rebel-wolves-interview-goty-talks/</link>
+      <guid isPermaLink="true">https://www.polygon.com/the-blood-of-dawnwalker-timer-mechnic-rebel-wolves-interview-goty-talks/</guid>
+      <pubDate>Wed, 30 Dec 2026 22:47:54 GMT</pubDate>
+      <category><![CDATA[Interview]]></category>
+      <category><![CDATA[The Blood of Dawnwalker]]></category>
+      <category><![CDATA[The Witcher 3: Wild Hunt]]></category>
+      <category><![CDATA[PlayStation]]></category>
+      <category><![CDATA[xbox]]></category>
+      <category><![CDATA[PC]]></category>
+      <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-blood-of-dawnwalker-key-art-cropped-c8c4fe705a6e6419aeadd7b25e9aa1f9.jpg" length="225" type="image/jpeg"/>
+      <description><![CDATA[The Blood of Dawnwalker director Konrad Tomaszkiewicz chats with Polygon about crafting the RPG's controversial time mechanic.]]></description>
+      <content:encoded><![CDATA[<p>You have to find your adoptive daughter, but you’d rather just play <a href="https://www.polygon.com/game/gwent-the-witcher-card-game/39309/" target="_blank">Gwent</a>.</p>]]></content:encoded>
+    </item>
     <item>
       <title><![CDATA[Every Delisted Game in 2026]]></title>
       <link>https://www.polygon.com/all-delisted-games-2026/</link>
@@ -634,20 +649,6 @@
       <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ss_3ca2aae60b48796a57582034ff98c2e0ac0ca0b4-1920x1080.jpg" length="211" type="image/jpeg"/>
       <description><![CDATA[Toem 2 built on the hit original with a jump button and climbing. But a level dedicated to the mechanic had to go.]]></description>
       <content:encoded><![CDATA[<p><a href="https://www.polygon.com/toem-2-review/" target="_blank"><em>Toem 2</em></a> took one of the delicate leaps of the year as it leveled up from <a href="https://www.polygon.com/22696875/toem-photography-game-mode-nintendo-switch/" target="_blank">the 2021 original</a>. The simple but seismic question at the heart of the sequel: What happens when you can go <em>up</em>? A jump button and a ladder opened up a world of possibilities.</p>]]></content:encoded>
-    </item>
-    <item>
-      <title><![CDATA[The Witcher 3 Creators Reveal Why Their Biggest Games Won't Ever Be Truly Finished]]></title>
-      <link>https://www.polygon.com/witcher-3-ongoing-game-interview-cdpr/</link>
-      <guid isPermaLink="true">https://www.polygon.com/witcher-3-ongoing-game-interview-cdpr/</guid>
-      <dc:creator><![CDATA[Ari Notis]]></dc:creator>
-      <pubDate>Fri, 25 Dec 2026 16:00:17 GMT</pubDate>
-      <category><![CDATA[Interview]]></category>
-      <category><![CDATA[The Witcher]]></category>
-      <category><![CDATA[The Witcher 3: Wild Hunt - Remastered]]></category>
-      <category><![CDATA[The Witcher 3: Wild Hunt]]></category>
-      <enclosure url="https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/tw3re_launch_character_close_up_geralt_pc_16x9_clean.png" length="9814" type="image/jpeg"/>
-      <description><![CDATA[The Witcher 3: Wild Hunt won Best Ongoing Game at the 2026 Game Awards. CDPR tells Polygon how the studio approaches always-on development.]]></description>
-      <content:encoded><![CDATA[<p>First released in 2015, <a href="https://www.polygon.com/game/the-witcher-3-wild-hunt/9333/" target="_blank"><em>The Witcher 3</em></a> is still widely regarded as one of the best open-world games ever made. In September of this year, CDPR released <a href="https://www.polygon.com/the-witcher-3-remastered-review-impressions/" target="_blank"><em>The Witcher 3: Wild Hunt — Remastered</em></a>, a version of the game built for PlayStation 5 and Xbox Series X that included both expansions and added a whole bunch of other improvements. For a minute there, before the <em>Zelda: Ocarina of Time</em> and <em>Grand Theft Auto 6</em> double-header, <em>The Witcher 3</em>’s remaster was the <a href="https://www.polygon.com/witcher-3-wild-hunt-remastered-review-roundup/" target="_blank">highest-reviewed game of 2026</a>.</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
