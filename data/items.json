@@ -1,5 +1,49 @@
 [
   {
+    "guid": "https://www.polygon.com/calvin-and-hobbes-best-quote-ever/",
+    "title": "31 Years Later, One 'Calvin and Hobbes' Line Remains The Greatest Quote In Comic Strip History",
+    "link": "https://www.polygon.com/calvin-and-hobbes-best-quote-ever/",
+    "creator": "Thomas Hindmarch",
+    "pubDate": "Thu, 31 Dec 2026 09:04:21 GMT",
+    "categories": [
+      "Opinion",
+      "comic strip"
+    ],
+    "description": "What's your pick for your favorite Calvin and Hobbes strip? Here's ours",
+    "contentEncoded": "<p>If you were reading <a href=\"https://www.polygon.com/comics/\" target=\"_blank\">comics</a> 31 years ago, then <em>Calvin and Hobbes</em> likely found some way to crawl into your brain. At a moment when newspaper comics were beginning their headlong dive into functional irrelevance, <span>Watterson insisted on keeping</span> his work creative, fresh, creator-owned, <span>and, perhaps most importantly, at a legible size</span>.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/ch_reading_2.jpeg",
+      "type": "image/jpeg",
+      "length": "136"
+    },
+    "decision": "toss",
+    "reason": "Nostalgia retrospective about old comic strip, not new content.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-31T09:14:31.761Z"
+  },
+  {
+    "guid": "https://www.polygon.com/9-best-peanuts-new-years-eve-comics/",
+    "title": "9 Perfect ‘Peanuts’ Comics That Capture the Spirit of New Year’s Eve",
+    "link": "https://www.polygon.com/9-best-peanuts-new-years-eve-comics/",
+    "creator": "Brian VanHooker",
+    "pubDate": "Thu, 31 Dec 2026 09:00:20 GMT",
+    "categories": [
+      "Polygon Lists",
+      "comic strip"
+    ],
+    "description": "These are some of Charles Schulz’s best Peanuts comics that ran on New Years Eve, showcasing a range of feelings about the holiday.",
+    "contentEncoded": "<p>People have a wide variety of feelings when it comes to New Year’s Eve. Some are indifferent to the occasion, treating it like just another day. Others are optimistic about the upcoming year, thinking it's full of opportunity. Still others find it depressing to look back on a year they feel like they’ve wasted and that the approach of a new year is daunting. Is it an opportunity for a fresh start? Or just another depressing reminder that some things never change even as time passes?</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-30-at-2-46-20-pm-7d14bc9320bcf9378292da600bd3e0bb.jpg",
+      "type": "image/jpeg",
+      "length": "33"
+    },
+    "decision": "toss",
+    "reason": "Nostalgia retrospective list about vintage comic strips.",
+    "decidedBy": "claude",
+    "firstSeen": "2026-12-31T09:14:31.761Z"
+  },
+  {
     "guid": "https://www.polygon.com/zelda-ocarina-of-time-remake-oot-water-temple-dungeon-walkthrough/",
     "title": "Water Temple dungeon walkthrough in Ocarina of Time",
     "link": "https://www.polygon.com/zelda-ocarina-of-time-remake-oot-water-temple-dungeon-walkthrough/",
@@ -13452,30 +13496,5 @@
     "reason": "Rule: category \"Guides\"",
     "decidedBy": "rule",
     "firstSeen": "2026-12-01T20:50:16.790Z"
-  },
-  {
-    "guid": "https://www.polygon.com/avatar-the-last-airbender-zuko-arc-day-of-black-sun-anniversary/",
-    "title": "19 Years Later, the Best Fantasy Series of the Century Still Has the Ultimate Redemption Arc",
-    "link": "https://www.polygon.com/avatar-the-last-airbender-zuko-arc-day-of-black-sun-anniversary/",
-    "creator": "Corey Plante",
-    "pubDate": "Tue, 01 Dec 2026 02:30:17 GMT",
-    "categories": [
-      "Analysis",
-      "The Last Airbender",
-      "Animation",
-      "Fantasy",
-      "TV"
-    ],
-    "description": "In Avatar: The Last Airbender’s “The Day of Black Sun,” Zuko confronts Fire Lord Ozai and makes the choice that defines his redemption arc.",
-    "contentEncoded": "<p>Vegeta has one of my favorite redemption arcs in anime. After appearing as a villain in one of <a href=\"https://www.polygon.com/tag/dragon-ball/\" target=\"_blank\"><em>Dragon Ball Z</em></a>’s earliest story arcs, he gradually develops into one of Earth’s greatest protectors. He spends all of that time furious that Goku, a low-born Saiyan, keeps getting stronger than him. That rivalry is hilariously one-sided. Goku loves a good fight, but Vegeta <span>treats every new transformation as a personal insult</span>. Then you learn the proud prince of the Saiyans grew up serving Frieza, a tyrant who wiped out his people, and it’s easier to see why he clings so hard to his pride. Over time, Vegeta's rivalry with Goku and his love for Bulma and Trunks give him reasons to fight for somebody besides himself.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/day-of-black-sun-art-avatar-the-last-airbender-373-f42f6bd4-dc1d-4b5f-9489-2cb109a68904-art.jpg",
-      "type": "image/jpeg",
-      "length": "62"
-    },
-    "decision": "toss",
-    "reason": "Nostalgia retrospective about 19-year-old series, not new announcement.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-12-01T03:02:16.595Z"
   }
 ]
