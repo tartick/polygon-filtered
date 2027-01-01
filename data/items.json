@@ -142,6 +142,28 @@
     "firstSeen": "2026-12-31T22:49:05.113Z"
   },
   {
+    "guid": "https://www.polygon.com/asus-rog-nebula-zephyrus-g14-g16-laptop-next-evolution-screen/",
+    "title": "The Next Evolution in Laptop Tech Starts With Your Screen",
+    "link": "https://www.polygon.com/asus-rog-nebula-zephyrus-g14-g16-laptop-next-evolution-screen/",
+    "creator": "Polygon Advertiser Content",
+    "pubDate": "Thu, 31 Dec 2026 18:30:21 GMT",
+    "categories": [
+      "Advertiser Content",
+      "Advertiser Content"
+    ],
+    "description": "ASUS ROG’s evolving Nebula display technology and Zephyrus G14 and G16 make the case for a more complete kind of performance.",
+    "contentEncoded": "<p><em>This article was produced in collaboration with our sponsor, ASUS ROG.</em></p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/asus-rog-4-9b9031eeb651ffa60dd75845d1e7555f.jpg",
+      "type": "image/jpeg",
+      "length": "146"
+    },
+    "decision": "toss",
+    "reason": "Advertiser content about laptop hardware, not gaming-related content.",
+    "decidedBy": "claude",
+    "firstSeen": "2027-01-01T03:43:27.658Z"
+  },
+  {
     "guid": "https://www.polygon.com/worst-movies-2026-metacritic/",
     "title": "10 Worst Movies of 2026, According to Metacritic",
     "link": "https://www.polygon.com/worst-movies-2026-metacritic/",
