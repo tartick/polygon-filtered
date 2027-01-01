@@ -1,5 +1,70 @@
 [
   {
+    "guid": "https://www.polygon.com/most-anticipated-games-2027/",
+    "title": "The 50 Most Anticipated Games of 2027",
+    "link": "https://www.polygon.com/most-anticipated-games-2027/",
+    "creator": "Ari Notis",
+    "pubDate": "Fri, 01 Jan 2027 11:00:21 GMT",
+    "categories": [
+      "Previews"
+    ],
+    "description": "The most anticipated games of 2027 include new AAA hits like God of War Laufey and FF7 Revelation in addition to plenty of breakout indies.",
+    "contentEncoded": "<p>And as much of a cliché as it is to say, there really is something for everyone: puzzle-platformers that fire up your brain, action roguelikes that let you turn it off, a genuinely impressive Zelda clone sandwiched between remakes of beloved JRPGs. Plus, there are at least two steampunk shooters vying to be the next BioShock. And this is to say nothing of the various new entries in Nintendo’s, PlayStation’s, and Xbox’s biggest series. It’s gonna be a big year. Here are the 50 most anticipated games of 2027.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fable-key-art-79ae275c0bbdd48876f07a89c69ee792.jpg",
+      "type": "image/jpeg",
+      "length": "224"
+    },
+    "decision": "keep",
+    "reason": "Game announcements and release date news for major upcoming titles.",
+    "decidedBy": "claude",
+    "firstSeen": "2027-01-01T12:34:46.529Z"
+  },
+  {
+    "guid": "https://www.polygon.com/calvin-and-hobbes-new-years-resolutions/",
+    "title": "37 Years Later, 'Calvin and Hobbes' Still Has the Perfect Response to New Year’s Resolutions",
+    "link": "https://www.polygon.com/calvin-and-hobbes-new-years-resolutions/",
+    "creator": "Brian VanHooker",
+    "pubDate": "Fri, 01 Jan 2027 09:00:20 GMT",
+    "categories": [
+      "Analysis",
+      "comic strip"
+    ],
+    "description": "Two classic Calvin and Hobbes comics from 1989 reveal Bill Watterson’s hilariously cynical take on New Year’s resolutions.",
+    "contentEncoded": "<p>Calvin is a kid with a lot of opinions. Throughout the 10-year run of <a href=\"https://www.polygon.com/calvin-and-hobbes-moe-best-quote-most-clever/\" target=\"_blank\"><em>Calvin and Hobbes</em></a>, cartoonist Bill Watterson often <span>used his six-year-old character to deliver thoughtful rants</span> about issues such as the environment, human nature, fate, and even life and death. While it sometimes made Calvin sound older than his years, fans of the strip embraced these <a href=\"https://www.polygon.com/comics/\" target=\"_blank\">comics</a> because they knew <a href=\"https://www.polygon.com/calvin-and-hobbes-best-quote-meaning-of-life/\" target=\"_blank\">Calvin was always a deep thinker</a>, as many kids are, and it gave Calvin a sense of depth and realism. Sure, he loved to jump in a red wagon and ride down a hillside, but his brain might be focused on just how quickly life passes us by.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/calvin-and-hobbes.jpg",
+      "type": "image/jpeg",
+      "length": "6281"
+    },
+    "decision": "toss",
+    "reason": "Nostalgia retrospective about old comic strip, not substantial content.",
+    "decidedBy": "claude",
+    "firstSeen": "2027-01-01T12:34:46.529Z"
+  },
+  {
+    "guid": "https://www.polygon.com/best-peanuts-new-years-day-comics/",
+    "title": "10 Perfect 'Peanuts' Comics to Help You Ring in the New Year",
+    "link": "https://www.polygon.com/best-peanuts-new-years-day-comics/",
+    "creator": "Brian VanHooker",
+    "pubDate": "Fri, 01 Jan 2027 05:00:22 GMT",
+    "categories": [
+      "Polygon Lists",
+      "comic strip"
+    ],
+    "description": "Celebrate New Year’s Day with 10 classic Peanuts comics from Charles Schulz, starring Snoopy, Charlie Brown, Lucy, and the rest of the gang.",
+    "contentEncoded": "<p>Charles Schulz’s <a href=\"https://www.polygon.com/comics/\" target=\"_blank\">comic strip</a><em>Peanuts</em> ran for 50 years. It began on <span>Oct. 2, 1950, and concluded</span> on Feb. 13, 2000. Over that time, Charlie Brown, Lucy, <a href=\"https://www.polygon.com/best-christmas-day-peanuts-comics-starring-snoopy-and-woodstock/\" target=\"_blank\">Snoopy</a>, and the rest of the <a href=\"https://www.polygon.com/5-best-peanuts-snoopy-ice-skating/\" target=\"_blank\"><em>Peanuts</em></a> gang saw the arrival of 50 different years, even if they didn’t seem to age a single day in that time. And despite their permanent adolescence, the characters often pointed out <a href=\"https://www.polygon.com/9-best-peanuts-new-years-eve-comics/\" target=\"_blank\">the passing of the previous year</a> and the arrival of a new one.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-30-at-3-14-12-pm-9aaf95039239fa92077f076e80ea04e3.jpg",
+      "type": "image/jpeg",
+      "length": "28"
+    },
+    "decision": "toss",
+    "reason": "Nostalgia list of classic comics, not substantial game or film content.",
+    "decidedBy": "claude",
+    "firstSeen": "2027-01-01T12:34:46.529Z"
+  },
+  {
     "guid": "https://www.polygon.com/fortnite-infinite-eye-sauron-one-ring-location-live-event/",
     "title": "Eye of Sauron and The One Ring location in Fortnite Infinite Season 1",
     "link": "https://www.polygon.com/fortnite-infinite-eye-sauron-one-ring-location-live-event/",
@@ -13668,28 +13733,6 @@
     },
     "decision": "keep",
     "reason": "Major video game announcement from renowned developer.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-12-02T16:42:57.765Z"
-  },
-  {
-    "guid": "https://www.polygon.com/critical-role-new-soldiers-table-campaign-4/",
-    "title": "Meet the New Critical Role Characters Officially Joining Campaign 4",
-    "link": "https://www.polygon.com/critical-role-new-soldiers-table-campaign-4/",
-    "creator": "Aimee Hart",
-    "pubDate": "Wed, 02 Dec 2026 11:37:30 GMT",
-    "categories": [
-      "News",
-      "Critical Role"
-    ],
-    "description": "The new Critical Role characters joining Campaign 4 have fans speculating about their roles and relationship to the cast.",
-    "contentEncoded": "<p>It’s hard to believe only a couple of in-game days have passed since the Soldiers, Seekers, and Schemers tables split — especially for Critters, who last saw <a href=\"http://polygon.com/critical-role\" target=\"_blank\">Critical Role</a> cast members like Aabria Iyengar and Travis Willingham <a href=\"https://www.polygon.com/critical-role-campaign-4-new-tables/\" target=\"_blank\">back in June</a>.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/critical-role-soldier-s-table-new.jpg",
-      "type": "image/jpeg",
-      "length": "354"
-    },
-    "decision": "keep",
-    "reason": "Critical Role campaign news already kept in past decisions.",
     "decidedBy": "claude",
     "firstSeen": "2026-12-02T16:42:57.765Z"
   }
