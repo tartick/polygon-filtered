@@ -1,5 +1,157 @@
 [
   {
+    "guid": "https://www.polygon.com/3-sci-fi-masterpieces-netflix-watch-january-2027/",
+    "title": "3 Underrated Sci-Fi Movies on Netflix That Are 10/10 Masterpieces",
+    "link": "https://www.polygon.com/3-sci-fi-masterpieces-netflix-watch-january-2027/",
+    "creator": "Maria Loreto",
+    "pubDate": "Fri, 01 Jan 2027 19:00:21 GMT",
+    "categories": [
+      "Polygon Lists",
+      "Movies",
+      "Sci-Fi",
+      "Looper",
+      "Nope",
+      "Godzilla Minus One"
+    ],
+    "description": "A time-traveling hitman, a city-leveling monster, and a hungry UFO: stream these three sci-fi masterpieces on Netflix in January 2027.",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/sci-fi/\" target=\"_blank\">Science fiction</a> is one of my favorite genres. From novels to films, <span>from hard sci-fi to soft sci-fi</span>, the genre has a long history, steadily growing from the fringes into the mainstream, becoming one of the most popular genres <span>across media</span>. Like horror, science fiction likely got its hooks into you as a kid, when you stumbled into a Robert Heinlein novel or a late-night Steven Spielberg movie.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23055440/image_w1280__1_.jpg",
+      "type": "image/jpeg",
+      "length": "651734"
+    },
+    "decision": "toss",
+    "reason": "Streaming clickbait list; not horror or prestige project.",
+    "decidedBy": "claude",
+    "firstSeen": "2027-01-01T20:25:03.774Z"
+  },
+  {
+    "guid": "https://www.polygon.com/public-domain-list-2027/",
+    "title": "‘Dracula,’ ‘Frankenstein,’ and More Classics Officially Enter the Public Domain in 2027",
+    "link": "https://www.polygon.com/public-domain-list-2027/",
+    "creator": "Aimee Hart",
+    "pubDate": "Fri, 01 Jan 2027 17:00:22 GMT",
+    "categories": [
+      "FYI",
+      "Dracula",
+      "frankenstein"
+    ],
+    "description": "Discover the movies, books, and characters entering the U.S. public domain in 2027, including the 1931 films Dracula and Frankenstein.",
+    "contentEncoded": "<p>It’s the most wonderful time of year, and we’re not talking about it being <span>New Year’s Day</span>. While Jan. 1 usually marks a day of rest after a long year, it's also an important time for creatives everywhere because of Public Domain Day. On this day, <span>copyright expires for older creative works</span> such as books, films, and sound recordings, making it legal for anyone to share, copy, or adapt them without worrying about pesky license fees or, hell, even permission.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/dracula_-prince-of-darkness-1966-original-trailer-hd-1080p-2-10-screenshot.jpg",
+      "type": "image/jpeg",
+      "length": "270"
+    },
+    "decision": "toss",
+    "reason": "Generic list; not substantive game/horror/prestige film news.",
+    "decidedBy": "claude",
+    "firstSeen": "2027-01-01T20:25:03.774Z"
+  },
+  {
+    "guid": "https://www.polygon.com/best-science-fiction-fantasy-tv-shows-2026/",
+    "title": "10 Best Sci-Fi and Fantasy TV Shows of 2026, Ranked",
+    "link": "https://www.polygon.com/best-science-fiction-fantasy-tv-shows-2026/",
+    "creator": "Sam Nelson",
+    "pubDate": "Fri, 01 Jan 2027 16:00:21 GMT",
+    "categories": [
+      "Best of the Year",
+      "Fantasy",
+      "Sci-Fi",
+      "A Knight Of The Seven Kingdoms",
+      "Lanterns",
+      "VisionQuest",
+      "House of the Dragon",
+      "X-Men '97",
+      "Wonder Man",
+      "My Adventures With Superman",
+      "Blade Runner 2099",
+      "Star Wars: Maul - Shadow Lord",
+      "Avatar: Seven Havens",
+      "TV"
+    ],
+    "description": "From epic fantasy adventures to ambitious sci-fi dramas, these are the 10 best science fiction and fantasy TV shows of 2026, ranked.",
+    "contentEncoded": "<p>What makes someone a hero or a villain? All the best <a href=\"https://www.polygon.com/sci-fi/\" target=\"_blank\">sci-fi</a> and <a href=\"https://www.polygon.com/fantasy/\" target=\"_blank\">fantasy</a><a href=\"https://www.polygon.com/tv/\" target=\"_blank\">TV</a> shows of the year were grappling with variations of that question. What price are you willing to pay for power? Is it better to live quietly in fear, or should you fight for your future? Do you need some greater authority to legitimize you, or can you forge your own destiny? Can you find compassion for those who have wronged you?</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/01/peter-claffey-dexter-sol-ansell-1.jpg",
+      "type": "image/jpeg",
+      "length": "311"
+    },
+    "decision": "toss",
+    "reason": "Includes Star Wars and big-franchise churn; generic TV rankings.",
+    "decidedBy": "claude",
+    "firstSeen": "2027-01-01T20:25:03.774Z"
+  },
+  {
+    "guid": "https://www.polygon.com/onslaught-2026-streaming-release-hbo-max/",
+    "title": "2026’s Most Overlooked R-Rated Sci-Fi Thriller Is Now Streaming on HBO Max",
+    "link": "https://www.polygon.com/onslaught-2026-streaming-release-hbo-max/",
+    "creator": "Aimee Hart",
+    "pubDate": "Fri, 01 Jan 2027 15:00:21 GMT",
+    "categories": [
+      "What to Watch",
+      "Onslaught",
+      "Action",
+      "Horror",
+      "Sci-Fi"
+    ],
+    "description": "Director Adam Wingard's most recent horror-thriller may still find its footing.",
+    "contentEncoded": "<p>If the frenzy surrounding the releases of <a href=\"https://www.polygon.com/dune-part-3/\" target=\"_blank\"><em>Dune: Part Three</em></a> and <a href=\"https://www.polygon.com/avengers-doomsday/\" target=\"_blank\"><em>Avengers: Doomsday</em></a> proved anything, it’s that movies still matter.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/onslaught-4.jpg",
+      "type": "image/jpeg",
+      "length": "3298"
+    },
+    "decision": "keep",
+    "reason": "Horror thriller with director pedigree; horror content kept.",
+    "decidedBy": "claude",
+    "firstSeen": "2027-01-01T20:25:03.774Z"
+  },
+  {
+    "guid": "https://www.polygon.com/vindictus-defying-fate-open-beta-details/",
+    "title": "How to Join the Vindictus: Defying Fate Open Beta Test",
+    "link": "https://www.polygon.com/vindictus-defying-fate-open-beta-details/",
+    "creator": "Polygon Advertiser Content",
+    "pubDate": "Fri, 01 Jan 2027 14:30:21 GMT",
+    "categories": [
+      "Advertiser Content",
+      "Vindictus: Defying Fate"
+    ],
+    "description": "PC and PS5 players can dive into Vindictus: Defying Fate via its open beta test, starting on January 6, 2027.",
+    "contentEncoded": "<p><em>This article was produced in collaboration with our sponsor, NEXON.</em></p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2027/01/untitled-design---2027-01-01t125655-077-97704529765738f8c43708ab9c2e03c3.jpg",
+      "type": "image/jpeg",
+      "length": "836"
+    },
+    "decision": "keep",
+    "reason": "Game beta announcement; video game news and updates.",
+    "decidedBy": "claude",
+    "firstSeen": "2027-01-01T20:25:03.774Z"
+  },
+  {
+    "guid": "https://www.polygon.com/baldurs-gate-3-romance-mod-romantic-pursuits/",
+    "title": "BG3's Romances Finally Get a Fan-Demanded Update After 3 Years",
+    "link": "https://www.polygon.com/baldurs-gate-3-romance-mod-romantic-pursuits/",
+    "creator": "Rebecca Corgan",
+    "pubDate": "Fri, 01 Jan 2027 14:00:21 GMT",
+    "categories": [
+      "FYI",
+      "Baldur's Gate 3"
+    ],
+    "description": "Romantic Pursuits lets you share a bedroll with your Baldur’s Gate 3 partner during long rests, with approval checks and new companion lines.",
+    "contentEncoded": "<p>Be honest: How many hours did you spend in <a href=\"https://www.polygon.com/game/baldurs-gate-3/40577/\" target=\"_blank\"><em>Baldur's Gate 3</em></a> doing reconnaissance on a crush? Plenty of players treated Larian's 2023 <a href=\"https://www.polygon.com/dnd-dungeons-dragons/\" target=\"_blank\">D&D</a> RPG as a dating sim with a teensy, oh-so-distracting mind flayer problem, scrubbing every camp night for one more conversation with Astarion, one more scrap of softness from Shadowheart, or one more moment with Karlach. Then the scripted romance scenes ran out. Lots of us wanted more. A new mod might just be delivering exactly what we seek.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/08/bg3-love.jpg",
+      "type": "image/jpeg",
+      "length": "1675"
+    },
+    "decision": "keep",
+    "reason": "BG3 game update; substantive game news and mod feature.",
+    "decidedBy": "claude",
+    "firstSeen": "2027-01-01T20:25:03.774Z"
+  },
+  {
     "guid": "https://www.polygon.com/most-anticipated-games-2027/",
     "title": "The 50 Most Anticipated Games of 2027",
     "link": "https://www.polygon.com/most-anticipated-games-2027/",
@@ -13527,213 +13679,5 @@
     "reason": "Rule: category \"Guides\"",
     "decidedBy": "rule",
     "firstSeen": "2026-12-03T18:44:16.711Z"
-  },
-  {
-    "guid": "https://www.polygon.com/pokemon-pokopia-dlc-2-dazzling-decorations-nintendo-release-date-announced/",
-    "title": "Pokémon Pokopia DLC Officially Reveals Brand-New Pokémon Design",
-    "link": "https://www.polygon.com/pokemon-pokopia-dlc-2-dazzling-decorations-nintendo-release-date-announced/",
-    "creator": "Willa Rowe",
-    "pubDate": "Wed, 02 Dec 2026 16:26:32 GMT",
-    "categories": [
-      "News",
-      "Nintendo",
-      "Pokemon",
-      "Pokemon Pokopia"
-    ],
-    "description": "Pokémon Pokopia’s second DLC, Dazzling Decorations, gets a release date that is just around the corner",
-    "contentEncoded": "<p>Just before the year comes to a close, <a href=\"http://polygon.com/nintendo\" target=\"_blank\">Nintendo</a> is giving<em><a href=\"https://www.polygon.com/pokemon-pokopia/\" target=\"_blank\">Pokémon Pokopia</a></em>players a big treat. <em>Dazzling Decorations</em>, the second part of the <a href=\"http://polygon.com/nintendo-switch-2/\" target=\"_blank\">Nintendo Switch 2</a> life-sim's expansion pass, finally has a <a href=\"https://www.polygon.com/pokemon-pokopia-expansion-2-dlc-dazzling-decorations-release-date/\" target=\"_blank\">release date</a> and it's just around the corner. The second piece of DLC will be released in a matter of days, on Dec. 9.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pokemon_pokopia_expansion_pass_dazzling_decorations_screenshot_1.jpg",
-      "type": "image/jpeg",
-      "length": "671"
-    },
-    "decision": "keep",
-    "reason": "Pokémon video game DLC news and release date announcement.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-12-02T16:42:57.765Z"
-  },
-  {
-    "guid": "https://www.polygon.com/fields-of-mistria-romance-options-cozy-farming-rpg/",
-    "title": "Forget Stardew Valley, This Magical Farming RPG Has 12 Romance Options and a Town Full of Secrets",
-    "link": "https://www.polygon.com/fields-of-mistria-romance-options-cozy-farming-rpg/",
-    "creator": "Rebecca Corgan",
-    "pubDate": "Wed, 02 Dec 2026 16:06:29 GMT",
-    "categories": [
-      "Cozy Gaming",
-      "Fields of Mistria",
-      "Cozy Gaming Week"
-    ],
-    "description": "Fields of Mistria packs 12 romance options, a magic-fueled mystery, and one suspicious trapdoor into a cozy farming RPG",
-    "contentEncoded": "<p>I started <a href=\"https://www.polygon.com/game/fields-of-mistria/444058/\" target=\"_blank\"><em>Fields of Mistria</em></a> convinced I'd romance Juniper. She’s perfect — by which I mean, she’s a bathhouse owner slash sorceress whose love language is being kinda mean to you while being the gatekeeper to stamina-refilling baths. I could so easily picture our lives together: Juniper brewing her concoctions, her dog snoozing on the tile, me arriving with random herbs for her to critique. But then I met Valen. This quiet, capable doctor with short lilac hair scolds you for overworking and cares for you with weary warmth. Her clinic has a tea set (charming!) and a trapdoor in the corner (less charming!). I refuse to open it. If Valen has Bluebeard-esque secrets to hide, I don’t care. The doctor and I are going to live happily in Mistria forever, no matter what’s in her basement.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/fields-of-mistria.png",
-      "type": "image/jpeg",
-      "length": "402"
-    },
-    "decision": "keep",
-    "reason": "Game review/impression highlighting features of cozy farming RPG.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-12-02T16:42:57.765Z"
-  },
-  {
-    "guid": "https://www.polygon.com/pokemon-tcg-pocket-legend-of-the-silver-ocean-lugia-update/",
-    "title": "Pokémon TCG Pocket’s New Set Officially Reveals Return of Beloved Legendary",
-    "link": "https://www.polygon.com/pokemon-tcg-pocket-legend-of-the-silver-ocean-lugia-update/",
-    "creator": "Elijah Gonzalez",
-    "pubDate": "Wed, 02 Dec 2026 16:05:39 GMT",
-    "categories": [
-      "Gaming",
-      "Pokemon Trading Card Game Pocket",
-      "Pokemon"
-    ],
-    "description": "Pokémon TCG Pocket's new set, Legends of the Silver Ocean, has been officially revealed, and it’s out in two weeks.",
-    "contentEncoded": "<p>Just a day after <em><a href=\"https://www.polygon.com/pokemon-tcg-pocket-new-set-legend-of-the-silver-ocean-lugia/\" target=\"_blank\">Pokémon TCG Pocket</a>'</em>s next set was accidentally <a href=\"https://www.polygon.com/pokemon-tcg-pocket-new-set-legend-of-the-silver-ocean-lugia/\" target=\"_blank\">leaked early</a> through its official YouTube channel, the game’s next big update has been officially revealed. The Legend of the Silver Ocean set will launch on Dec. 15, at 8 p.m. EST, and centers on the Gen 2 Legendary bird Lugia.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/lugia-tcg-pocket-c-set-2-screengrab.jpg",
-      "type": "image/jpeg",
-      "length": "878"
-    },
-    "decision": "keep",
-    "reason": "Pokémon video game news about new content update and release.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-12-02T16:42:57.765Z"
-  },
-  {
-    "guid": "https://www.polygon.com/michael-caine-christopher-nolan-sci-fi-inception-streaming/",
-    "title": "16 Years Later, Christopher Nolan’s Sci-Fi Masterpiece Is Worth Revisiting for Michael Caine",
-    "link": "https://www.polygon.com/michael-caine-christopher-nolan-sci-fi-inception-streaming/",
-    "creator": "Ryan Epps",
-    "pubDate": "Wed, 02 Dec 2026 16:00:18 GMT",
-    "categories": [
-      "What to Watch",
-      "Inception",
-      "Sci-Fi",
-      "Movies"
-    ],
-    "description": "Revisit Michael Caine’s understated performance in Christopher Nolan’s Inception and find out where to stream, rent, or buy the 2010 sci-fi movie.",
-    "contentEncoded": "<p>Christopher Nolan's <a href=\"https://www.polygon.com/movies/\" target=\"_blank\">movies</a> often feel like intricate puzzle boxes that demand to be solved, from the interlocking timelines of <a href=\"https://www.polygon.com/23752833/dunkirk-review-netflix-streaming-christopher-nolan-best-movie/\" target=\"_blank\"><em>Dunkirk</em></a> to the structural sleight-of-hand in <a href=\"https://www.polygon.com/2016/10/20/13349770/christopher-nolan-the-prestige-anniversary/\" target=\"_blank\"><em>The Prestige</em></a>. Looking back at his filmography reveals a director who consistently shatters genre tropes and redefines action cinema, anchoring his most mind-bending concepts in practical filmmaking. The film that forged Nolan’s identity as an auteur is inarguably <em>Inception</em>. Released in 2010, it takes the cerebral energy he cultivated in movies like <a href=\"https://www.polygon.com/christopher-nolan-memento-25th-anniversary/\" target=\"_blank\"><em>Memento</em></a> and <em>Batman Begins</em> and channels it into a cinematic event unlike any other. <em>Inception</em> is a unique mesh of film noir, mystery, high-stakes thriller, and hard sci-fi. Nolan invited audiences into a dream world.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/michael-caine-inception.avif",
-      "type": "image/jpeg",
-      "length": "685"
-    },
-    "decision": "toss",
-    "reason": "Streaming clickbait about where to watch an old movie.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-12-02T16:42:57.765Z"
-  },
-  {
-    "guid": "https://www.polygon.com/petit-planet-release-time-est-pst/",
-    "title": "What time does Petit Planet release in your time zone?",
-    "link": "https://www.polygon.com/petit-planet-release-time-est-pst/",
-    "creator": "Josh Broadwell",
-    "pubDate": "Wed, 02 Dec 2026 15:56:59 GMT",
-    "categories": [
-      "Guides",
-      "Petit Planet"
-    ],
-    "description": "Petit Planet's release times mean you can play a bit earlier than the Dec. 4 launch date depending on your time zone",
-    "contentEncoded": "<p><strong><a href=\"https://www.polygon.com/petit-planet-life-sim-farming-animal-crossing-hoyoverse/\" target=\"_blank\"><em>Petit Planet</em></a>'s release time</strong> is rolling up fast, as <em>Genshin Impact</em>-maker Hoyoverse prepares to launch its first cozy life-sim. It's a very Animal Crossing-adjacent game with <a href=\"https://www.polygon.com/petit-planet-beta-impressions-cozy-gaming/\" target=\"_blank\">shades of other cozy hits</a>, with a big focus on letting you figure out how you want to spend each day and make the game your own. Hoyoverse set Dec. 4 as <em>Petit Planet</em>'s release date, but the official release time means you can get started the night before, depending on your time zone.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/petit-planet-release-time.jpg",
-      "type": "image/jpeg",
-      "length": "641"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-12-02T16:42:57.765Z"
-  },
-  {
-    "guid": "https://www.polygon.com/gta-6-standout-vehicles-vice-city-north-locations-list-grand-theft-auto/",
-    "title": "All north Vice City standout vehicles in GTA 6",
-    "link": "https://www.polygon.com/gta-6-standout-vehicles-vice-city-north-locations-list-grand-theft-auto/",
-    "creator": "Ford James",
-    "pubDate": "Wed, 02 Dec 2026 15:33:26 GMT",
-    "categories": [
-      "Guides",
-      "Grand Theft Auto 6"
-    ],
-    "description": "Standout vehicles are one of one cars in GTA 6, and there are a lot of them. Here's where every standout vehicle is located in north Vice City.",
-    "contentEncoded": "<p>There are over 20 <em><a href=\"https://www.polygon.com/game/grand-theft-auto-6/40846/\" target=\"_blank\">Grand Theft Auto 6</a></em><strong><em></em></strong><strong>standout vehicles in north Vice City </strong>— that is, the part of the city above the highway running east to west, encompassing Crosstown, Rockridge, Balsero, La Perle, Bayside, Stockyard, and the Decor District — making it one of the most densely packed areas in all of Leonida.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-standout-vehicles-north-vice-city-header.jpg",
-      "type": "image/jpeg",
-      "length": "273"
-    },
-    "decision": "toss",
-    "reason": "Rule: category \"Guides\"",
-    "decidedBy": "rule",
-    "firstSeen": "2026-12-02T16:42:57.765Z"
-  },
-  {
-    "guid": "https://www.polygon.com/xbox-elite-series-3-controller-leak/",
-    "title": "Xbox’s New Hardware Seemingly Leaks on Facebook Marketplace",
-    "link": "https://www.polygon.com/xbox-elite-series-3-controller-leak/",
-    "creator": "Elijah Gonzalez",
-    "pubDate": "Wed, 02 Dec 2026 15:29:48 GMT",
-    "categories": [
-      "News",
-      "Xbox Series X/S",
-      "xbox"
-    ],
-    "description": "The Xbox Elite Series 3 Controller has seemingly leaked early.",
-    "contentEncoded": "<p>The latest premium <a href=\"https://www.polygon.com/xbox/\" target=\"_blank\">Xbox</a> controller may have found its way into consumer hands yet again. After a previous leak <span style=\"box-sizing:border-box; margin:0px; padding:0px\">in which a Redditor said they <a href=\"https://www.tweaktown.com/news/113121/xbox-elite-series-3-controller-gets-leaked-with-a-built-in-screen-quickly-gets-taken-down/index.html\" target=\"_blank\">bought a prototype</a> of the unannounced <a href=\"https://www.polygon.com/xbox-elite-controller-3-specs-features-leak-buttons-hall-effect/\" target=\"_blank\">Xbox Elite Series 3 Controller</a>, it seems to have happened again.</span></p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/assets_2024_08_1724246842_xbox-series-x_2tb-galaxy-black-special-edition_16x9_03_notext-1.jpg",
-      "type": "image/jpeg",
-      "length": "3529"
-    },
-    "decision": "keep",
-    "reason": "Gaming hardware news and product leak announcement.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-12-02T16:42:57.765Z"
-  },
-  {
-    "guid": "https://www.polygon.com/south-park-hbo-max-paramount-plus-streaming/",
-    "title": "South Park Officially Lands a New Streaming Home Today",
-    "link": "https://www.polygon.com/south-park-hbo-max-paramount-plus-streaming/",
-    "creator": "Willa Rowe",
-    "pubDate": "Wed, 02 Dec 2026 15:11:29 GMT",
-    "categories": [
-      "News",
-      "South Park",
-      "Animation",
-      "Comedy",
-      "TV"
-    ],
-    "description": "HBO is once again the streaming home of South Park, following the Paramount Skydance and Warner Bros. Discovery merger.",
-    "contentEncoded": "<p>Starting Dec. 2, <a href=\"https://www.polygon.com/south-park-america-season-29-episode-1-teaser/\" target=\"_blank\"><em>South Park</em></a> is available to stream on more than just Paramount Plus. Comedy Central's long-running animated series <span>will get another streaming home</span><span>following the merger of <a href=\"https://www.polygon.com/james-gunn-dc-studio-exit-skydance/\" target=\"_blank\">Paramount Skydance and Warner Bros. Discovery</a>, which created the company now known simply as Skydance</span>. The company <a href=\"https://www.hollywoodreporter.com/tv/tv-news/south-park-hbo-max-stream-co-exclusively-paramount-1236766567/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">announced</a> on Tuesday that <em>South Park </em>will be returning to HBO Max.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/south-park-1.jpg",
-      "type": "image/jpeg",
-      "length": "1133"
-    },
-    "decision": "toss",
-    "reason": "Generic TV renewal/streaming news, not horror or prestige content.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-12-02T16:42:57.765Z"
-  },
-  {
-    "guid": "https://www.polygon.com/rockstar-games-dan-houser-new-open-world-game-absurdaverse/",
-    "title": "Rockstar Co-Founder Announces New Satirical Open-World Adventure Game",
-    "link": "https://www.polygon.com/rockstar-games-dan-houser-new-open-world-game-absurdaverse/",
-    "creator": "Ashely Claudino",
-    "pubDate": "Wed, 02 Dec 2026 14:00:18 GMT",
-    "categories": [
-      "News",
-      "Grand Theft Auto"
-    ],
-    "description": "Dan Houser, co-founder of Rockstar Games, just announced a new AAA open-world satirical game packed with unhinged characters.",
-    "contentEncoded": "<p>Dan Houser co-founded Rockstar Games alongside his brother, Sam Houser. After more than two decades working as a lead writer and creative director on acclaimed franchises such as Red Dead Redemption, GTA, and Bully, he left the company in 2020 to <a href=\"https://www.polygon.com/dan-houser-absured-ventures-open-world-game/\" target=\"_blank\">focus on Absurd Ventures</a>, a company devoted to story-driven entertainment.</p>",
-    "enclosure": {
-      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/01/ABSURDAVERSE_Characters.jpg",
-      "type": "image/jpeg",
-      "length": "2662862"
-    },
-    "decision": "keep",
-    "reason": "Major video game announcement from renowned developer.",
-    "decidedBy": "claude",
-    "firstSeen": "2026-12-02T16:42:57.765Z"
   }
 ]
