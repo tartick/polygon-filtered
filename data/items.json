@@ -1,5 +1,187 @@
 [
   {
+    "guid": "https://www.polygon.com/aliens-james-cameron-peacock-streaming/",
+    "title": "James Cameron’s R-Rated 137-Minute Sci-Fi Action Masterpiece Officially Lands on Peacock",
+    "link": "https://www.polygon.com/aliens-james-cameron-peacock-streaming/",
+    "creator": "Brian VanHooker",
+    "pubDate": "Sat, 02 Jan 2027 04:47:56 GMT",
+    "categories": [
+      "What to Watch",
+      "Aliens",
+      "Alien",
+      "Sci-Fi",
+      "New to Streaming"
+    ],
+    "description": "James Cameron’s 1986 film Aliens is now on Peacock. Watch it and relive the epic final battle with the alien queen.",
+    "contentEncoded": "<p>In an action movie, there’s nothing worse than an underwhelming final battle. While <a href=\"https://www.polygon.com/reviews/22633102/shang-chi-review/\" target=\"_blank\"><em>Shang-Chi and the Legend of the Ten Rings</em></a> was one of the best post-<em>Avengers: Endgame</em> movies of the <a href=\"https://www.polygon.com/marvel/\" target=\"_blank\">Marvel Cinematic Universe</a>, its final battle became a disconnected CGI fest that was hard to follow. For <em>Teenage Mutant Ninja Turtles: The Secret of the Ooze</em>, the sequel’s fun energy was undermined when a mutated Shredder died after collapsing a dock onto himself <span>before a fight could even begin</span>.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/bishop-the-android-from-aliens.jpg",
+      "type": "image/jpeg",
+      "length": "42"
+    },
+    "decision": "toss",
+    "reason": "Rule: streaming clickbait headline",
+    "decidedBy": "rule",
+    "firstSeen": "2027-01-02T08:22:55.982Z"
+  },
+  {
+    "guid": "https://www.polygon.com/blade-runner-2049-streaming-netflix-january-2027/",
+    "title": "Ryan Gosling’s R-Rated 164-Minute Sci-Fi Flop Officially Lands on Netflix",
+    "link": "https://www.polygon.com/blade-runner-2049-streaming-netflix-january-2027/",
+    "creator": "Jenna Anderson",
+    "pubDate": "Sat, 02 Jan 2027 04:28:31 GMT",
+    "categories": [
+      "FYI",
+      "Blade Runner 2049",
+      "Blade Runner",
+      "Movies",
+      "New to Streaming"
+    ],
+    "description": "Ryan Gosling and Harrison Ford’s Blade Runner 2049 struggled in theaters but found a second life on streaming. Now, Denis Villeneuve’s sci-fi epic is",
+    "contentEncoded": "<p>Ridley Scott's impact on the world of <a href=\"https://www.polygon.com/movies/\" target=\"_blank\">movies</a> can't be overstated. The director has defined genre storytelling for the past few decades with franchises like <em>Gladiator</em> and <em>Alien</em>, <a href=\"https://www.polygon.com/ridley-scott-american-gangster-streaming-free-tubi-september-2026/\" target=\"_blank\">while also delivering emotional dramas</a> like <em>Thelma & Louise </em>and <em>House of Gucci</em>. This month, <span>one of the most beloved films he has been associated with</span> has found a whole new life on streaming.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/blade-runner-2049-ryan-gosling.png",
+      "type": "image/jpeg",
+      "length": "1584"
+    },
+    "decision": "toss",
+    "reason": "Rule: streaming clickbait headline",
+    "decidedBy": "rule",
+    "firstSeen": "2027-01-02T08:22:55.982Z"
+  },
+  {
+    "guid": "https://www.polygon.com/classic-nintendo-games-no-remakes/",
+    "title": "5 Classic Nintendo Games That Are So Good They Never Need a Remake",
+    "link": "https://www.polygon.com/classic-nintendo-games-no-remakes/",
+    "creator": "Jason Venter",
+    "pubDate": "Sat, 02 Jan 2027 04:07:17 GMT",
+    "categories": [
+      "Polygon Lists",
+      "Nintendo"
+    ],
+    "description": "Remakes and remasters are all the rage, but five classics from Nintendo are good enough that no one ever needs to bother trying to improve them.",
+    "contentEncoded": "<p>Nintendo's excellent <em>The Legend of Zelda: Ocarina of Time</em> remake stoked waves of nostalgia among Zelda fans. The original version of that game offered no shortage of spectacular moments, from the journey into the Great Deku Tree at the very beginning (Link’s first foray into a genuinely 3D dungeon), to the twisting corridors of the Forest Temple, to the shadowy ledges and false security of the Shadow Temple. And the remake provided a reason to revisit all of <em>Ocarina</em>'s best moments.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zelda-ocarina-4.jpg",
+      "type": "image/jpeg",
+      "length": "770"
+    },
+    "decision": "toss",
+    "reason": "Nostalgia retrospective list of old games; not a new announcement.",
+    "decidedBy": "claude",
+    "firstSeen": "2027-01-02T08:22:55.982Z"
+  },
+  {
+    "guid": "https://www.polygon.com/star-trek-beyond-streaming-tubi-january-2027/",
+    "title": "10 Years Later, J.J. Abrams' Near-Perfect Space Sci-Fi is Officially Free to Stream",
+    "link": "https://www.polygon.com/star-trek-beyond-streaming-tubi-january-2027/",
+    "creator": "Rachel Leishman",
+    "pubDate": "Sat, 02 Jan 2027 04:03:35 GMT",
+    "categories": [
+      "FYI",
+      "Star Trek Beyond",
+      "Star Trek"
+    ],
+    "description": "There are plenty of 'Star Trek' films to watch. But there is one that stands apart as one of the best and it is now streaming on Tubi!",
+    "contentEncoded": "<p><span>Some franchises inspire strong, specific opinions among their fans.</span><a href=\"/star-trek-beyond-streaming-tubi/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Star Trek</a><em></em>is one of those franchises. <span>Whether fans are debating which show is the franchise's best or unpacking the <a href=\"https://www.polygon.com/movies/\" target=\"_blank\">films</a> set in Gene Roddenberry's idyllic future, there is a lot to love (and fight over) about Star Trek.</span><span>The original series, set in the 23rd century, let fans imagine a future in which we could explore the universe, accept each other without hatred, and discover new worlds that no man has explored before.</span> But one of the best films within the <em>Star Trek </em>franchise is now streaming on Tubi, and it is time that it gets the respect it deserves.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/star-trek-beyond-1.jpg",
+      "type": "image/jpeg",
+      "length": "475"
+    },
+    "decision": "toss",
+    "reason": "Streaming clickbait: \"free to stream\" announcement for old film.",
+    "decidedBy": "claude",
+    "firstSeen": "2027-01-02T08:22:55.982Z"
+  },
+  {
+    "guid": "https://www.polygon.com/mewgenics-radical-rat-rain-bug-combat/",
+    "title": "A Ridiculous Weather-Related Bug Helped Define the Combat in Mewgenics",
+    "link": "https://www.polygon.com/mewgenics-radical-rat-rain-bug-combat/",
+    "creator": "",
+    "pubDate": "Sat, 02 Jan 2027 03:17:23 GMT",
+    "categories": [
+      "Interview",
+      "Mewgenics",
+      "Tyler Glaiel"
+    ],
+    "description": "Edmund McMillen and Tyler Glaiel explain how a rain bug left Mewgenics’ Radical Rat boss with nothing to throw, and what it taught them.",
+    "contentEncoded": "<p>Look, Radical Rat is <em>supposed</em> to be a menace. The sunglasses-wearing boss waits at the end of the Alley, the first area in <a href=\"https://store.steampowered.com/app/686060/Mewgenics/\" target=\"_blank\"><em>Mewgenics</em></a>. His whole act revolves around lobbing bombs at your cats. In an early build, though, a passing rain shower left him empty-handed. \"What if it's raining? Now what does he do?\" co-creator Edmund McMillen, who made <a href=\"https://www.polygon.com/game/the-binding-of-isaac/2768/\" target=\"_blank\"><em>The Binding of Isaac</em></a> and co-created <a href=\"https://www.polygon.com/game/super-meat-boy/2125/\" target=\"_blank\"><em>Super Meat Boy</em></a>, told Polygon during our GOTY Talks series from 2026. \"He does nothing.\"</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/mewgenics.JPG",
+      "type": "image/jpeg",
+      "length": "208389"
+    },
+    "decision": "keep",
+    "reason": "Game development interview/analysis about Mewgenics combat design.",
+    "decidedBy": "claude",
+    "firstSeen": "2027-01-02T08:22:55.982Z"
+  },
+  {
+    "guid": "https://www.polygon.com/legend-of-zelda-breath-of-the-wild-saved-the-series/",
+    "title": "Zelda: Breath of the Wild Officially Saved Nintendo's Franchise",
+    "link": "https://www.polygon.com/legend-of-zelda-breath-of-the-wild-saved-the-series/",
+    "creator": "Elijah Gonzalez",
+    "pubDate": "Sat, 02 Jan 2027 03:15:20 GMT",
+    "categories": [
+      "Gaming"
+    ],
+    "description": "Two former Nintendo marketing leads said that The Legend of Zelda series was in rough shape before Breath of the Wild.",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/the-legend-of-zelda-ocarina-of-time-remake/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><em>The Legend of Zelda: Ocarina of Time</em></a>’s remake is a huge success. Beyond receiving <a href=\"https://www.polygon.com/the-legend-of-zelda-ocarina-of-time-remake-switch-2-review-roundup/\" target=\"_blank\">effusive praise from critics</a>, who say this revamp<a href=\"https://www.polygon.com/the-legend-of-zelda-ocarina-of-time-switch-2-review/\" target=\"_blank\"> strengthens what made the original one of the best games ever made</a>, it has already <a href=\"https://www.polygon.com/zelda-ocarina-of-time-sales-second-best-selling-switch-2-game/\" target=\"_blank\">sold more than 5.2 million copies</a>, which Nintendo says gives it the \"highest global sales for any Nintendo-published Nintendo Switch 2 game in its first four days.\" It's also the system's highest-selling title after <em>Mario Kart World, </em>which has moved over 16 million copies.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/ar4sz-1.jpg",
+      "type": "image/jpeg",
+      "length": "2188"
+    },
+    "decision": "keep",
+    "reason": "Zelda news and industry analysis about franchise impact.",
+    "decidedBy": "claude",
+    "firstSeen": "2027-01-02T08:22:55.982Z"
+  },
+  {
+    "guid": "https://www.polygon.com/wolfenstein-3-doom-new-xbox-games/",
+    "title": "New Doom Team Game and Wolfenstein 3 Are Officially Coming From Xbox",
+    "link": "https://www.polygon.com/wolfenstein-3-doom-new-xbox-games/",
+    "creator": "Ashely Claudino",
+    "pubDate": "Sat, 02 Jan 2027 02:30:20 GMT",
+    "categories": [
+      "News"
+    ],
+    "description": "id Software and MachineGames are working on new games for Xbox, including a proper Wolfenstein 3.",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/xbox/\" target=\"_blank\">Xbox</a> celebrated its 25th anniversary in November, and it marked the occasion by spoiling fans left and right. Xbox games like <em>Minecraft</em>, <em>Microsoft Flight Simulator 2024</em>, <em>Gears E-Day</em>, and more received celebratory freebies. Beyond the free in-game items, players were lucky enough to get a few exciting announcements coming from Bethesda-owned studios, Doom developer Id Software and Wolfenstein developer MachineGames.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25487321/doom_dark_ages.jpg",
+      "type": "image/jpeg",
+      "length": "471659"
+    },
+    "decision": "keep",
+    "reason": "Major game announcements: new Doom and Wolfenstein 3 from Xbox.",
+    "decidedBy": "claude",
+    "firstSeen": "2027-01-02T08:22:55.982Z"
+  },
+  {
+    "guid": "https://www.polygon.com/pokemon-go-treecko-community-day-classic-sceptile-moveset/",
+    "title": "Pokémon Go Treecko Community Day Classic guide",
+    "link": "https://www.polygon.com/pokemon-go-treecko-community-day-classic-sceptile-moveset/",
+    "creator": "Julia Lee",
+    "pubDate": "Sat, 02 Jan 2027 02:01:21 GMT",
+    "categories": [
+      "Guides",
+      "Pokemon GO"
+    ],
+    "description": "Here's everything you need to know about Pokémon Go's Treecko Community Day Classic event, including Sceptile's best moveset and the event bonuses.",
+    "contentEncoded": "<p><a href=\"https://www.polygon.com/game/pokemon-go/38713\" target=\"_blank\"><em>Pokémon Go</em></a> is having a <strong>Treecko Community Day</strong> event on<strong> Saturday, Jan. 2 from 2-5 p.m. </strong>in your local time. This is a re-run of a Community Day event from 2019, so it's a pretty good time to evolve your Grovyle and seek out a shiny Treecko if you weren't playing the game eight years ago.</p>",
+    "enclosure": {
+      "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jlee_261221_1001_pogo_treeckocd.jpg",
+      "type": "image/jpeg",
+      "length": "1453"
+    },
+    "decision": "toss",
+    "reason": "Rule: category \"Guides\"",
+    "decidedBy": "rule",
+    "firstSeen": "2027-01-02T08:22:55.982Z"
+  },
+  {
     "guid": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-jan-1-7/",
     "title": "Every Free Game on Steam Right Now (Jan. 1-7)",
     "link": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-jan-1-7/",
